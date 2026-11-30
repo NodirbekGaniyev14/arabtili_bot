@@ -36,7 +36,7 @@ INVITE_TEXT = (
     "🔹 O'qish matnlari, rol o'yin va yozuv mashqlari\n\n"
     "📣 Bir bosishda do'stingizga yuboring — birga o'rganish "
     "qiziqarliroq va natija tezroq keladi!\n\n"
-    "<i>Bot butunlay bepul. Telefon yoki planshet — istalgan qurilmadan "
+    "<i>Asosiy darslar bepul. Telefon yoki planshet — istalgan qurilmadan "
     "ishlaydi.</i>\n\n"
     f"{BOT_LINK}\n\n"
     "👇 Quyidagi tugmani bosing"
