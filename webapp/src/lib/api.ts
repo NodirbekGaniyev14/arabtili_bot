@@ -1500,11 +1500,6 @@ export const api = {
       method: "POST",
       body: JSON.stringify({ ar, uz }),
     }),
-  liveReview: (session_id: number) =>
-    request<LiveReview>("/api/v2/live/review", {
-      method: "POST",
-      body: JSON.stringify({ session_id }),
-    }),
 
   // ── K31 Statistika + VIP shaxsiy tahlil ──
   getStats: (period: StatsPeriod = "month") => request<StatsData>(`/api/v2/stats?period=${period}`),
@@ -1658,20 +1653,6 @@ export interface TutorTopics {
   ai: boolean;
   /** STT kaliti sozlangan — mikrofon ishlaydi */
   voice: boolean;
-  /** K30 jonli ovozli suhbat (Gemini Live) yoqilgan */
-  live?: boolean;
-}
-
-/** K30 jonli suhbatdan keyingi tahlil (Claude) */
-export interface LiveReview {
-  summary_uz: string;
-  mistakes: { said: string; fixed_ar: string; note_uz: string }[];
-  words: { ar: string; translit: string; uz: string }[];
-  xp: number;
-  seconds: number;
-  user_turns: number;
-  topic: string;
-  transcript: { role: "user" | "model"; text: string }[];
 }
 
 export interface TutorNewWord {
@@ -1869,7 +1850,7 @@ export interface RoleplayReply {
 // ── K31 Statistika (services/insights.py) ──
 export type StatsPeriod = "week" | "month" | "3m" | "all";
 export type SkillId = "reading" | "listening" | "writing" | "speaking";
-export type InsightAction = "lesson" | "listen" | "writing" | "live" | "mistakes" | "review" | "";
+export type InsightAction = "lesson" | "listen" | "writing" | "speak" | "mistakes" | "review" | "";
 
 export interface SkillStat {
   score: number | null;

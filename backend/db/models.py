@@ -621,9 +621,9 @@ class AiUsage(Base):
 
 
 class LiveSession(Base):
-    """K30 jonli ovozli suhbat (services/live_voice.py, Gemini Live): davomiylik, tokenlar, $ va matn.
+    """TARIXIY: K30 jonli ovozli suhbat (Gemini Live) 2026-11-30 da olib tashlandi — yangi qator yozilmaydi.
 
-    Matn (`transcript`) suhbatdan keyingi tahlil (xatolar daftari, yangi so'zlar) uchun saqlanadi."""
+    Jadval saqlanadi: o'tgan suhbatlar o'quvchining statistikasi/tarixida ko'rinadi (services/insights.py)."""
 
     __tablename__ = "live_sessions"
 

@@ -57,13 +57,13 @@ const SKILL_ACTION: Record<SkillId, InsightAction> = {
   reading: "lesson",
   listening: "listen",
   writing: "writing",
-  speaking: "live",
+  speaking: "speak",
 };
 const ACTION_LABEL: Record<string, string> = {
   lesson: "Darsni boshlash",
   listen: "Tinglash mashqi",
   writing: "Yozuv mashqi",
-  live: "Jonli AI suhbat",
+  speak: "AI ustoz suhbati",
   mistakes: "Xatolar daftari",
   review: "Takrorlash",
 };

@@ -190,7 +190,7 @@ export default function App() {
     if (a === "lesson") {
       if (stats.next_lesson) setActiveLessonV2(stats.next_lesson.id);
       else setTab("lessons");
-    } else if (a === "listen" || a === "live") {
+    } else if (a === "listen" || a === "speak") {
       setTutorTab(a === "listen" ? "listen" : "chat");
       setShowTutor(true);
     } else if (a === "writing") setShowWriting(true);

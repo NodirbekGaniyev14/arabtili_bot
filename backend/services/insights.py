@@ -540,9 +540,9 @@ SKILL_TIP = {
     "reading": "Har kuni 1 ta dars — mikro-testdagi xatolar avtomatik takrorga tushadi.",
     "listening": "Kuniga 1 ta tinglash mashqi (10 jumla) bu farqni 2–3 haftada yopadi.",
     "writing": "Har 2 kunda yozuv mashqi + harf chizish: qo'l harflarni tez «eslaydi».",
-    "speaking": "Haftasiga 3 marta 5 daqiqalik jonli AI suhbat — eng tez o'sadigan ko'nikma.",
+    "speaking": "Haftasiga 3 marta AI ustoz bilan suhbat — gapirish shunda eng tez o'sadi.",
 }
-SKILL_ACTION = {"reading": "lesson", "listening": "listen", "writing": "writing", "speaking": "live"}
+SKILL_ACTION = {"reading": "lesson", "listening": "listen", "writing": "writing", "speaking": "speak"}
 
 INSIGHT_META: dict[str, tuple[str, str, str]] = {
     # id: (sarlavha, belgi, VIP bo'lmaganga tavsif — nimani ochadi)
@@ -645,7 +645,7 @@ def build_insights(*, vip: bool, pos: dict, skills90: dict, mistakes: dict, fc: 
             "text": {"reading": "Darslarni qayta ishlash — 2 marta",
                      "listening": "Tinglash mashqi — 3 marta",
                      "writing": "Yozuv mashqi — 2 marta",
-                     "speaking": "Jonli AI suhbat — 3 × 5 daqiqa"}[weak],
+                     "speaking": "AI ustoz bilan suhbat — haftasiga 3 marta"}[weak],
             "action": SKILL_ACTION[weak],
         })
     if top:
