@@ -389,7 +389,7 @@ export default function Home({
           />
           <ModeCard
             ar="حوار"
-            label="Jonli suhbat"
+            label="Suhbat"
             desc="🇸🇦 rol o'yini"
             onClick={onOpenRolePlay}
           />

@@ -75,7 +75,7 @@ export default function RolePlay({ onClose }: RolePlayProps) {
       <div className="flex items-center justify-between px-4 py-3 border-b border-cardline bg-card">
         <div className="min-w-0">
           <div className="text-[11px] font-extrabold tracking-[0.14em] text-ink-soft">
-            🗣 JONLI SUHBAT
+            🗣 SUHBAT
           </div>
           <div className="font-extrabold truncate">
             {active ? `${active.emoji} ${active.title_uz}` : "Rol o'yini"}

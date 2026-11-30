@@ -521,7 +521,7 @@ export default function Tutor({ onClose, initialTopicId, initialTab }: TutorProp
                 ? `${mock.emoji} ${mock.title_uz}`
                 : topic
                   ? `${topic.emoji} ${topic.title_uz}`
-                  : "Jonli suhbat"}
+                  : "Suhbat"}
           </div>
         </div>
         <div className="flex items-center gap-2 shrink-0">

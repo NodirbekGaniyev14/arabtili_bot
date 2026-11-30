@@ -56,7 +56,7 @@ function featuresFor(info: PayInfo | null) {
   return [
     {
       icon: "🤖",
-      title: "AI ustoz bilan jonli suhbat",
+      title: "AI ustoz bilan suhbat",
       desc: `${topics} mavzu: Umra va Makka, safar, ish, shifokor… — har xatoni yumshoq tuzatadi`,
     },
     {

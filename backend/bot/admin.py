@@ -28,7 +28,7 @@ INVITE_TEXT = (
     "<b>✅ Botda nima bor:</b>\n"
     "🔹 <b>223 ta dars</b> — A0 dan B2 gacha to'liq kurs\n"
     "🔹 <b>6000 so'z</b> lug'at bo'limi, har biri audio bilan\n"
-    "🔹 🤖 <b>AI ustoz</b> — darajangizda jonli suhbat, speaking, mock imtihon\n"
+    "🔹 🤖 <b>AI ustoz</b> — darajangizda suhbat mashqi, speaking, mock imtihon\n"
     "🔹 O'zak–vazn tahlili — bitta o'zakdan o'nlab so'z\n"
     "🔹 Aqlli takrorlash (SRS) — o'rgangan so'z unutilmaydi\n"
     "🔹 Har daraja oxirida imtihon va <b>sertifikat</b> 🎓\n"

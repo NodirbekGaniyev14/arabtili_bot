@@ -90,7 +90,7 @@ def message(stage: int, user: User, st: dict, days: int) -> tuple[str, list[tupl
             f"{name}, bir hafta o'tdi. Shu orada yangi bo'limlar qo'shildi:\n\n"
             "✍️ <b>Yozuv mashqi</b> — matnni qog'ozga yozing, suratga oling, AI tekshiradi\n"
             "🎧 <b>Tinglab tushunish</b> va 🎤 <b>talaffuz</b> — bepul\n"
-            "🤖 <b>AI ustoz</b> — darajangizda jonli suhbat\n\n"
+            "🤖 <b>AI ustoz</b> — darajangizda suhbat mashqi\n\n"
             f"O'rganganingiz joyida: {st.get('words', 0)} so'z, {st.get('lessons', 0)} dars. "
             "Bugun bittasini sinab ko'ring 👇"
         )

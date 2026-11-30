@@ -420,7 +420,7 @@ const HELP: Array<{ icon: string; title: string; text: string }> = [
   { icon: "📚", title: "Darslar", text: "A0 dan B2 gacha bosqichma-bosqich. Har dars: yangi so'zlar, mashqlar va mikro-test. 60% dan o'tsangiz, keyingisi ochiladi." },
   { icon: "🔁", title: "Takrorlash", text: "O'rgangan so'zlaringiz aqlli takrorlash (SRS) bilan unutilishidan oldin qaytib keladi. Kuniga bir necha daqiqa yetarli." },
   { icon: "📖", title: "Lug'at", text: "6000 so'z darajalar va mavzular bo'yicha: 5 talik fleshkarta, keyin 10 savollik test va XP." },
-  { icon: "🤖", title: "AI ustoz", text: "Darajangizda jonli suhbat, speaking va mock imtihon. Ovozli javobingiz tekshiriladi, xatolar tushuntiriladi." },
+  { icon: "🤖", title: "AI ustoz", text: "Darajangizda suhbat mashqi, speaking va mock imtihon. Ovozli javobingiz tekshiriladi, xatolar tushuntiriladi." },
   { icon: "⚔️", title: "Oktagon", text: "1v1 lug'at jangi: 10 savol × 10 soniya. Tez va to'g'ri javob — ko'p ball, ligalar va haftalik jadval." },
   { icon: "🔥", title: "Streak va XP", text: "Har kungi mashq streakni oshiradi. Muzlatkich bir kunni o'tkazib yuborsangiz ham streakni saqlaydi." },
   { icon: "🏆", title: "Reyting va sertifikat", text: "Haftalik va oylik reytingda XP bo'yicha bellashasiz. Daraja imtihonidan o'tsangiz — sertifikat." },
