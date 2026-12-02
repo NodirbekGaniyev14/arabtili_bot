@@ -64,6 +64,8 @@ class Settings(BaseSettings):
     pay_old_price_3month: int = 240_000
     # Chegirma taymeri: paywall birinchi ochilganidan boshlab (soat)
     pay_discount_hours: int = 24
+    # Admin `/vip_sarf`: AI sarfini ($) so'mga aylantirish kursi (1 USD = shuncha so'm). Taxminiy — cbu.uz ga qarab yangilang.
+    usd_uzs: int = 11_800
     # Savollar uchun Telegram username (@ belgisisiz)
     support_username: str = ""
     # Avto to'lov (Telegram Payments) 2026-09-21 da olib tashlandi — faqat chek oqimi.

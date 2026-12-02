@@ -600,7 +600,7 @@ async def tutor_report(session: AsyncSession) -> str:
     per_call = u_month["cost"] / u_month["calls"] if u_month["calls"] else 0.0
     daily_avg = u_week["cost"] / 7
     by_feature = " · ".join(
-        f"{ai_usage.FEATURES.get(f, f)} {v['calls']} ({_usd(v['cost'])})"
+        f"{ai_usage.feature_label(f)} {v['calls']} ({_usd(v['cost'])})"
         for f, v in sorted(u_month["by"].items(), key=lambda kv: -kv[1]["cost"])
     ) or "—"
     # K23.4: model bo'yicha (30 kun) — VIP modeli sozlangan bo'lsa ulushi ko'rinsin
@@ -781,3 +781,209 @@ async def tutor_report(session: AsyncSession) -> str:
         "ℹ️ /payments /vip"
     )
 
+
+# ─────────────────── Sarf va to'lov — har VIP bo'yicha (2026-12-02) ───────────────────
+
+# Egasi: «90k bir oyga yetmayapti». /ustoz faqat umumiy $ ni ko'rsatadi — kim qancha AI ishlatgani va qancha
+# to'lagani yonma-yon ko'rinmasdi. Bu hisobot har VIP (va oyna ichida to'lagan har kim) uchun AI sarfini so'mda
+# to'lov bilan solishtiradi. Faqat Anthropic va Gemini (o'chirilgan, tarix) — server, STT kirmaydi.
+
+VIP_LIST_MAX = 25
+FREE_TOP = 5
+
+
+def _som(x: float) -> str:
+    return f"{round(x):,}".replace(",", " ")
+
+
+def _feature_icon(feature: str) -> str:
+    from services import ai_usage
+
+    label = ai_usage.feature_label(feature)
+    return label.split()[0] if label != feature else "•"  # noma'lum xususiyat — yorliq o'zi qaytadi
+
+
+async def ai_cost_by_user(session: AsyncSession, since: datetime) -> dict[int | None, dict]:
+    """{user_id: {"cost": $, "calls": n, "by": {feature: calls}}} — Anthropic (har qator o'z modeli narxida) va
+    Gemini jonli suhbati (o'chirilgan; oyna ichidagi tarixiy sarf «gemini» xususiyati sifatida)."""
+    from db.models import AiUsage, LiveSession
+    from services import ai_usage
+
+    out: dict[int | None, dict] = {}
+
+    def slot(uid):
+        return out.setdefault(uid, {"cost": 0.0, "calls": 0, "by": {}})
+
+    rows = (
+        await session.execute(
+            select(
+                AiUsage.user_id,
+                AiUsage.feature,
+                AiUsage.model,
+                func.count(),
+                func.coalesce(func.sum(AiUsage.tokens_in), 0),
+                func.coalesce(func.sum(AiUsage.tokens_out), 0),
+                func.coalesce(func.sum(AiUsage.cache_read), 0),
+                func.coalesce(func.sum(AiUsage.cache_write), 0),
+            )
+            .where(AiUsage.created_at >= since)
+            .group_by(AiUsage.user_id, AiUsage.feature, AiUsage.model)
+        )
+    ).all()
+    for uid, feature, model, n, t_in, t_out, c_read, c_write in rows:
+        s = slot(uid)
+        usage = {"in": t_in, "out": t_out, "cache_read": c_read, "cache_write": c_write}
+        s["cost"] += ai_usage.cost_usd(usage, model or "")
+        s["calls"] += n
+        s["by"][feature] = s["by"].get(feature, 0) + n
+
+    live = (
+        await session.execute(
+            select(LiveSession.user_id, func.count(), func.coalesce(func.sum(LiveSession.cost_usd), 0.0))
+            .where(LiveSession.created_at >= since)
+            .group_by(LiveSession.user_id)
+        )
+    ).all()
+    for uid, n, cost in live:
+        s = slot(uid)
+        s["cost"] += float(cost or 0)
+        s["calls"] += n
+        s["by"]["gemini"] = s["by"].get("gemini", 0) + n
+    return out
+
+
+async def cost_vs_payments(session: AsyncSession, days: int = 30, now: datetime | None = None) -> str:
+    """`/vip_sarf [kun]` — har VIP (va oynada to'lagan har kim): AI sarfi so'mda va to'lov; bepul o'quvchilar
+    sarfi; jami farq. Kurs — settings.usd_uzs."""
+    from config import settings
+    from db.models import LiveSession
+    from services import billing
+
+    now = now or utcnow()
+    days = max(1, min(days, 365))
+    since = now - timedelta(days=days)
+    rate = settings.usd_uzs or 1
+
+    costs = await ai_cost_by_user(session, since)
+
+    paid_rows = (
+        await session.execute(
+            select(PaymentRequest.user_id, PaymentRequest.amount, PaymentRequest.decided_at, PaymentRequest.created_at)
+            .where(PaymentRequest.status == "approved")
+            .order_by(PaymentRequest.id)
+        )
+    ).all()
+    paid_window: dict[int, int] = {}
+    last_paid: dict[int, tuple[int, datetime | None]] = {}
+    for uid, amount, decided, created in paid_rows:
+        when = decided or created
+        last_paid[uid] = (amount or 0, when)
+        if when and when >= since:
+            paid_window[uid] = paid_window.get(uid, 0) + (amount or 0)
+
+    vip_users = (
+        await session.execute(
+            select(User).where(User.vip_until.is_not(None), User.vip_until > now, User.is_demo == 0)
+        )
+    ).scalars().all()
+    missing = set(paid_window) - {u.id for u in vip_users}
+    others = (
+        (await session.execute(select(User).where(User.id.in_(missing)))).scalars().all() if missing else []
+    )
+    people = list(vip_users) + list(others)
+    people_ids = {u.id for u in people}
+
+    total_cost = sum(v["cost"] for v in costs.values())
+    vip_cost = sum(costs.get(uid, {}).get("cost", 0.0) for uid in people_ids)
+    anon_cost = costs.get(None, {}).get("cost", 0.0)
+    free_cost = total_cost - vip_cost - anon_cost
+    revenue = sum(paid_window.values())
+    margin = revenue - total_cost * rate
+    gemini_cost = float(
+        (
+            await session.execute(
+                select(func.coalesce(func.sum(LiveSession.cost_usd), 0.0)).where(LiveSession.created_at >= since)
+            )
+        ).scalar_one()
+        or 0
+    )
+
+    def money(usd: float) -> str:
+        return f"{_usd(usd)} ≈ {_som(usd * rate)}"
+
+    def uses(uid) -> str:
+        by = costs.get(uid, {}).get("by", {})
+        parts = [
+            ("📞" if f == "gemini" else _feature_icon(f)) + f" {n}"
+            for f, n in sorted(by.items(), key=lambda kv: -kv[1])
+        ]
+        return " ".join(parts) or "AI ishlatmagan"
+
+    def line(u: User) -> tuple[float, str]:
+        cost = costs.get(u.id, {}).get("cost", 0.0)
+        cost_som = cost * rate
+        status = f"{billing.vip_days_left(u)} kun" if billing.is_vip(u) else "VIP tugagan"
+        if u.id in paid_window:
+            paid = paid_window[u.id]
+            mark = "✅" if cost_som < paid * 0.5 else ("⚠️" if cost_som <= paid else "❌")
+            pay = f"to'lov <b>{_som(paid)}</b> {mark}"
+        elif u.id in last_paid:
+            amount, when = last_paid[u.id]
+            pay = f"oxirgi to'lov {_som(amount)} ({(when + TASHKENT_OFFSET):%d.%m})" if when else "to'lagan"
+        else:
+            pay = "to'lovsiz (sinov/taklif/admin)"
+        name = admin_show(u.name, u.username, u.tg_id)
+        return cost, f"• {name} — {status} · AI {money(cost)} · {uses(u.id)} · {pay}"
+
+    vip_lines = [text for _, text in sorted((line(u) for u in people), key=lambda x: -x[0])]
+    extra = len(vip_lines) - VIP_LIST_MAX
+    vip_lines = vip_lines[:VIP_LIST_MAX] + ([f"… yana {extra} ta"] if extra > 0 else [])
+
+    free_ids = sorted(
+        (uid for uid in costs if uid is not None and uid not in people_ids and costs[uid]["cost"] > 0),
+        key=lambda uid: -costs[uid]["cost"],
+    )
+    top = free_ids[:FREE_TOP]
+    free_users = (
+        {u.id: u for u in (await session.execute(select(User).where(User.id.in_(top)))).scalars().all()}
+        if top
+        else {}
+    )
+    free_lines = [
+        f"• {admin_show(free_users[uid].name, free_users[uid].username, free_users[uid].tg_id)} — "
+        f"AI {money(costs[uid]['cost'])} · {uses(uid)}"
+        for uid in top
+        if uid in free_users
+    ]
+
+    per_vip = vip_cost / len(people) if people else 0.0
+    sign = "+" if margin >= 0 else "−"
+    split = f"  — VIP va to'laganlar ({len(people)}): {money(vip_cost)} · bepul o'quvchilar ({len(free_ids)}): {money(free_cost)}"
+    if anon_cost:
+        split += f" · egasiz: {money(anon_cost)}"
+    lines = [
+        f"💸 <b>Sarf va to'lov</b> · oxirgi {days} kun",
+        f"Kurs: 1$ = {_som(rate)} so'm (.env USD_UZS)",
+        "",
+        "<b>Jami</b>",
+        f"• AI sarfi: <b>{money(total_cost)}</b> so'm",
+        split,
+    ]
+    if gemini_cost:
+        lines.append(f"  — shundan Gemini (o'chirilgan, tarix): {money(gemini_cost)}")
+    lines += [
+        f"• To'lovlar: {len(paid_window)} kishi · <b>{_som(revenue)}</b> so'm",
+        f"• Farq (to'lov − AI): <b>{sign}{_som(abs(margin))}</b> so'm",
+        f"• Bir VIP o'rtacha: AI {money(per_vip)} so'm",
+        "<i>Server va ovoz (STT) xarajati kirmaydi.</i>",
+        "",
+        f"<b>VIP va to'laganlar</b> ({len(people)}) — eng ko'p sarfdan",
+        *(vip_lines or ["• yo'q"]),
+        "",
+        f"<b>Eng ko'p sarflagan bepul o'quvchilar</b> (top {FREE_TOP})",
+        *(free_lines or ["• yo'q"]),
+        "",
+        "✅ AI to'lovning yarmidan kam · ⚠️ yarmidan ko'p · ❌ to'lovdan ko'p",
+        "ℹ️ /vip_sarf 7 — boshqa davr · /ustoz — umumiy holat",
+    ]
+    return "\n".join(lines)

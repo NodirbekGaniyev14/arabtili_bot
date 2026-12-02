@@ -55,6 +55,11 @@ FEATURES = {
 }
 
 
+def feature_label(feature: str) -> str:
+    """Bazada xususiyat nomi 12 belgigacha qisqartirilgan («lesson_writing» → «lesson_writi») — yorliq shunga ham topilsin."""
+    return FEATURES.get(feature) or next((v for k, v in FEATURES.items() if k[:12] == feature), feature)
+
+
 def usage_of(resp) -> dict:
     """Anthropic javobidan token hisobi (`parse` va `create` ikkalasida ham `usage`)."""
     u = getattr(resp, "usage", None)

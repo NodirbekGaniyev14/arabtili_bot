@@ -94,6 +94,18 @@ async def cmd_vip_funnel(message: Message):
     await message.answer(text, parse_mode="HTML")
 
 
+@router.message(Command("vip_sarf", "vipsarf", "sarf"))
+async def cmd_vip_cost(message: Message):
+    """Har VIP (va to'lagan har kim) bo'yicha AI sarfi so'mda va to'lov. `/vip_sarf [kun]` (standart 30)."""
+    if not _is_admin(message):
+        return
+    parts = (message.text or "").split(maxsplit=1)
+    days = int(parts[1]) if len(parts) > 1 and parts[1].strip().isdigit() else 30
+    async with SessionLocal() as session:
+        text = await admin.cost_vs_payments(session, days)
+    await message.answer(text, parse_mode="HTML")
+
+
 @router.message(Command("retention"))
 async def cmd_retention(message: Message):
     if not _is_admin(message):

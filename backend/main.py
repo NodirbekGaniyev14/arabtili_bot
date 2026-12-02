@@ -64,6 +64,7 @@ async def _setup_commands(bot: Bot):
                 BotCommand(command="taklif", description="👥 O'z taklif havolam"),
                 BotCommand(command="hisobot", description="🗣 Haftalik speaking hisobotim"),
                 BotCommand(command="ustoz", description="🎓 AI ustoz: sarf ($), VIP, holat"),
+                BotCommand(command="vip_sarf", description="💸 Har VIP: AI sarfi va to'lov (so'mda)"),
                 BotCommand(command="tekshir", description="🩺 Tizim tekshiruvi (kalitlar jonli)"),
                 BotCommand(command="zaxira", description="🗄 DB zaxira nusxasi hozir (hujjat keladi)"),
                 BotCommand(command="payments", description="💳 Kutayotgan cheklar"),
