@@ -44,9 +44,6 @@ const EMPTY_STATS: Stats = {
   next_lesson: null,
 };
 
-/** Yo'riqnoma faqat yangi o'quvchiga: hali bir necha dars o'tgan (eskilar ilovani biladi) */
-const isNewcomer = (s: Stats) => s.lessons <= 5;
-
 export default function App() {
   const [phase, setPhase] = useState<Phase>("boot");
   // Bot e'lonidagi tugma (#rating) — to'g'ri reytingga
@@ -89,7 +86,7 @@ export default function App() {
   const [showStats, setShowStats] = useState(() => window.location.hash === "#stats");
   // «Yangi so'zlarim» (K22.4) — #words
   const [showWords, setShowWords] = useState(() => window.location.hash === "#words");
-  // Bosh sahifa yo'riqnomasi (sariq tur) — yangi foydalanuvchiga bir marta; Profil › Ilova qanday ishlaydi — qayta
+  // Bosh sahifa yo'riqnomasi (sariq tur) — har foydalanuvchiga bir marta; Profil › Ilova qanday ishlaydi — qayta
   const [tourOn, setTourOn] = useState(false);
 
   useEffect(() => {
@@ -118,7 +115,8 @@ export default function App() {
       .then((m) => {
         setMe(m);
         setPhase(m.has_plan ? "app" : "onboarding");
-        if (m.has_plan && isNewcomer(m.stats)) shouldShowTour().then(setTourOn);
+        // Yo'riqnoma hammaga bir marta (eski o'quvchilar ham — bilmagan bo'limini ko'radi)
+        if (m.has_plan) shouldShowTour().then(setTourOn);
       })
       .catch(() => setPhase("offline"));
   };
