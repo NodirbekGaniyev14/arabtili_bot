@@ -115,7 +115,7 @@ export default function LessonWrite({ lesson, onNext }: { lesson: LessonV2Data; 
             }}
             dir="auto"
             rows={3}
-            className="mt-3 w-full rounded-2xl border-2 border-emerald-deep/50 bg-card px-4 py-3 text-xl font-bold outline-none focus:border-emerald-deep font-arabic"
+            className="mt-3 w-full rounded-2xl border-2 border-emerald-deep/50 bg-card px-4 py-3 text-2xl leading-relaxed font-bold outline-none focus:border-emerald-deep font-arabic"
             placeholder="Shu yerga arab harflarida yozing..."
           />
           <button

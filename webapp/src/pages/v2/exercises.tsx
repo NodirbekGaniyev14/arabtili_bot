@@ -419,7 +419,7 @@ function InputEx({
         <>
           <div
             dir="rtl"
-            className="mt-2 w-full min-h-14 rounded-2xl border-2 border-emerald-deep/50 bg-card px-4 py-3 text-xl font-bold font-arabic flex items-center justify-start"
+            className="mt-2 w-full min-h-16 rounded-2xl border-2 border-emerald-deep/50 bg-card px-4 py-2 text-[30px] leading-snug font-bold font-arabic flex items-center justify-start"
           >
             {value || (
               <span className="text-ink-soft text-sm font-semibold" dir="ltr">
