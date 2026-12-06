@@ -133,6 +133,7 @@ export default function Home({
       {/* Yangi foydalanuvchi: Jamal bilan 1 daqiqalik tanishuv (K20.4) */}
       {introPending && (
         <button
+          data-tour="intro"
           onClick={() => onOpenTutor(introTopic ?? "tanishish")}
           className="w-full flex items-center gap-3 rounded-3xl bg-gradient-to-r from-gold to-terracotta p-4 text-left text-white shadow-lg active:scale-[0.98] transition-transform"
         >
@@ -246,7 +247,7 @@ export default function Home({
 
       {/* Keyingi dars */}
       {next ? (
-        <section className="pulse-ring relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-deep to-emerald-dark p-5 text-white shadow-lg">
+        <section data-tour="next" className="pulse-ring relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-deep to-emerald-dark p-5 text-white shadow-lg">
           <span
             className="absolute -right-3 -bottom-8 font-arabic text-[110px] leading-none text-white/15 select-none pointer-events-none"
             aria-hidden
@@ -267,7 +268,7 @@ export default function Home({
           </button>
         </section>
       ) : (
-        <section className="rounded-3xl bg-gradient-to-br from-gold to-terracotta p-5 text-white shadow-lg text-center">
+        <section data-tour="next" className="rounded-3xl bg-gradient-to-br from-gold to-terracotta p-5 text-white shadow-lg text-center">
           <div className="text-3xl mb-1">🏆</div>
           <div className="font-extrabold text-lg">
             Barcha darslar tugatildi!
@@ -284,6 +285,7 @@ export default function Home({
       {/* K25 Oktagon — 1v1 lug'at jangi */}
       {onOpenBattle && (
         <button
+          data-tour="battle"
           onClick={onOpenBattle}
           className="w-full text-left rounded-3xl p-4 text-white shadow-lg active:scale-[0.98] transition-transform relative overflow-hidden"
           style={{ backgroundImage: "linear-gradient(135deg, #0e6b4e, #083f2f)" }}
@@ -328,6 +330,7 @@ export default function Home({
 
         {/* AI ustoz — darajaga mos jonli suhbat (speaking) */}
         <button
+          data-tour="tutor"
           onClick={() => onOpenTutor()}
           className="w-full flex items-center gap-3 rounded-2xl bg-card border-2 border-emerald-deep/30 p-3.5 mb-3 text-left active:scale-[0.98] transition-transform shadow-sm"
         >
@@ -352,7 +355,7 @@ export default function Home({
           <span className="font-arabic text-2xl text-emerald-dark/40">تكلّم</span>
         </button>
 
-        <div className="grid grid-cols-2 gap-3">
+        <div data-tour="modes" className="grid grid-cols-2 gap-3">
           <ModeCard
             ar="امتحان"
             label="Imtihon"
@@ -446,6 +449,7 @@ function VocabBanner({
 
   return (
     <button
+      data-tour="vocab"
       onClick={onOpen}
       className="w-full text-left rounded-3xl bg-gradient-to-br from-terracotta to-gold p-4 text-white shadow-lg active:scale-[0.98] transition-transform relative overflow-hidden"
     >

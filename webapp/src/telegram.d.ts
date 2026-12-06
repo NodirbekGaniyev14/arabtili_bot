@@ -38,6 +38,11 @@ interface TelegramWebApp {
     onClick?(cb: () => void): void;
     offClick?(cb: () => void): void;
   };
+  /** Bot API 6.9+: foydalanuvchi bo'yicha bulutli kalit-qiymat (yo'riqnoma ko'rildimi) */
+  CloudStorage?: {
+    getItem(key: string, callback: (error: string | null, value?: string) => void): void;
+    setItem(key: string, value: string, callback?: (error: string | null, ok?: boolean) => void): void;
+  };
   HapticFeedback?: {
     impactOccurred(
       style: "light" | "medium" | "heavy" | "rigid" | "soft"

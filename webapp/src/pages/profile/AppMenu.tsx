@@ -29,6 +29,7 @@ export default function AppMenu({
   onResetPlan,
   resetting,
   memberSince,
+  onReplayTour,
 }: {
   dailyMinutes: number;
   savingGoal: boolean;
@@ -37,6 +38,8 @@ export default function AppMenu({
   onResetPlan: () => void;
   resetting: boolean;
   memberSince?: string;
+  /** Bosh sahifa yo'riqnomasi (sariq tur) qayta */
+  onReplayTour?: () => void;
 }) {
   const [page, setPage] = useState<Page>(null);
   const open = (p: Page) => {
@@ -67,7 +70,7 @@ export default function AppMenu({
       )}
       {page === "help" && (
         <SubPage title="Ilova qanday ishlaydi" onBack={() => setPage(null)}>
-          <HelpBody />
+          <HelpBody onReplayTour={onReplayTour} />
         </SubPage>
       )}
       {page === "settings" && (
@@ -427,10 +430,27 @@ const HELP: Array<{ icon: string; title: string; text: string }> = [
   { icon: "⚠️", title: "Xatolik bormi?", text: "Har test savoli ostida bor. Bossangiz, savol jamoaga yetadi. Tuzatilgach, bot sizga xabar beradi." },
 ];
 
-function HelpBody() {
+function HelpBody({ onReplayTour }: { onReplayTour?: () => void }) {
   return (
     <>
       <p className="text-[13px] font-semibold text-ink-soft">Arabiy — arab tilini kuniga 10 daqiqada o'rganish uchun. Asosiy bo'limlar:</p>
+      {onReplayTour && (
+        <button
+          onClick={() => {
+            tap();
+            onReplayTour();
+          }}
+          className="mt-4 w-full flex items-center gap-3 rounded-2xl px-4 py-3.5 text-left active:scale-[0.98] transition-transform"
+          style={{ background: "#f5bf3a", color: "#1d1a12" }}
+        >
+          <span className="text-[22px]">🧭</span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-[15px] font-extrabold">Yo'riqnomani qayta ko'rish</span>
+            <span className="block text-[12px] font-semibold opacity-80">Bosh sahifa bo'limlari birma-bir</span>
+          </span>
+          <span className="font-extrabold text-xl">›</span>
+        </button>
+      )}
       <div className="mt-4 space-y-2.5">
         {HELP.map((h) => (
           <div key={h.title} className="flex gap-3 rounded-2xl bg-card border border-cardline px-4 py-3.5">

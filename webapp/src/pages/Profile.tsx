@@ -125,6 +125,7 @@ export default function Profile({
   onProfileChange,
   onOpenSpeaking,
   onOpenStats,
+  onReplayTour,
 }: {
   onOpenPlacement?: () => void;
   /** VIP tarif sahifasi (AI ustoz) */
@@ -138,6 +139,8 @@ export default function Profile({
   onOpenSpeaking?: (tab: "mistakes" | "results") => void;
   /** K31 Statistika + VIP shaxsiy tahlil */
   onOpenStats?: () => void;
+  /** Bosh sahifa yo'riqnomasini qayta ko'rsatish */
+  onReplayTour?: () => void;
 } = {}) {
   const [data, setData] = useState<ProfileData | null>(null);
   const [error, setError] = useState(false);
@@ -516,6 +519,7 @@ export default function Profile({
         onResetPlan={resetPlan}
         resetting={resetting}
         memberSince={data.member_since}
+        onReplayTour={onReplayTour}
       />
     </div>
   );

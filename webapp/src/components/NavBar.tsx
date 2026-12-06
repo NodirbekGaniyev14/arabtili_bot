@@ -24,6 +24,7 @@ interface NavBarProps {
 export default function NavBar({ tab, onChange, reviewBadge = 0 }: NavBarProps) {
   return (
     <nav
+      data-tour="nav"
       className="fixed bottom-0 left-0 right-0 z-20 bg-card/95 backdrop-blur border-t border-cardline"
       style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
     >

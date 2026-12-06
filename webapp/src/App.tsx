@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import ArabicBg from "./components/ArabicBg";
 import NavBar, { type Tab } from "./components/NavBar";
+import Tour from "./components/Tour";
+import { closeTour, shouldShowTour } from "./lib/tour";
 import { initTheme } from "./lib/theme";
 import { api, type InsightAction, type MeResponse, type PlanData, type Stats } from "./lib/api";
 import Home from "./pages/Home";
@@ -41,6 +43,9 @@ const EMPTY_STATS: Stats = {
   due_count: 0,
   next_lesson: null,
 };
+
+/** Yo'riqnoma faqat yangi o'quvchiga: hali bir necha dars o'tgan (eskilar ilovani biladi) */
+const isNewcomer = (s: Stats) => s.lessons <= 5;
 
 export default function App() {
   const [phase, setPhase] = useState<Phase>("boot");
@@ -84,6 +89,8 @@ export default function App() {
   const [showStats, setShowStats] = useState(() => window.location.hash === "#stats");
   // «Yangi so'zlarim» (K22.4) — #words
   const [showWords, setShowWords] = useState(() => window.location.hash === "#words");
+  // Bosh sahifa yo'riqnomasi (sariq tur) — yangi foydalanuvchiga bir marta; Profil › Ilova qanday ishlaydi — qayta
+  const [tourOn, setTourOn] = useState(false);
 
   useEffect(() => {
     const tg = window.Telegram?.WebApp;
@@ -111,6 +118,7 @@ export default function App() {
       .then((m) => {
         setMe(m);
         setPhase(m.has_plan ? "app" : "onboarding");
+        if (m.has_plan && isNewcomer(m.stats)) shouldShowTour().then(setTourOn);
       })
       .catch(() => setPhase("offline"));
   };
@@ -129,6 +137,8 @@ export default function App() {
     setPhase("app");
     // K22.1: «Birinchi darsni boshlash» — Home emas, darhol dars (voronka: 69% birinchi darsni ochmasdi)
     setActiveLessonV2(plan.start_lesson || "a0-01");
+    // Birinchi darsdan qaytgach bosh sahifada yo'riqnoma chiqadi (dars ochiqligida kutadi)
+    shouldShowTour().then(setTourOn);
     // Statistika va keyingi darsni serverdan olamiz
     api.getMe().then(setMe).catch(() => {});
   };
@@ -182,6 +192,11 @@ export default function App() {
   }
 
   const displayName = me?.name || tgName;
+  // Bosh sahifa ustida biror oyna ochiqmi — yo'riqnoma shu paytda chiqmaydi
+  const overlayOpen =
+    !!activeLessonV2 || showRootLab || showExam || checkpointPct !== null || showChallenge || showWeak ||
+    showRolePlay || showTutor || showPaywall || showReference || !!showSpeaking || showDaily || showWriting ||
+    showTrace || showBattle || showStats || showWords;
   const stats = me?.stats ?? EMPTY_STATS;
 
   /** Statistika / shaxsiy reja tugmalari → tegishli mashq (statistika yopiladi, mashqdan keyin Bosh sahifa) */
@@ -278,11 +293,23 @@ export default function App() {
             onProfileChange={refreshMe}
             onOpenSpeaking={setShowSpeaking}
             onOpenStats={() => setShowStats(true)}
+            onReplayTour={() => {
+              setTab("home");
+              setTourOn(true);
+            }}
           />
         )}
       </main>
 
       <NavBar tab={tab} onChange={setTab} reviewBadge={stats.due_count} />
+
+      <Tour
+        open={tourOn && tab === "home" && !overlayOpen}
+        onClose={(forever) => {
+          setTourOn(false);
+          closeTour(forever);
+        }}
+      />
 
       {showRootLab && <RootLab onClose={() => setShowRootLab(false)} />}
 

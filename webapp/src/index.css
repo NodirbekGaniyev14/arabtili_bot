@@ -140,3 +140,25 @@ body {
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* ── Yo'riqnoma (components/Tour.tsx): sariq karta har qadamda yumshoq chiqadi ── */
+@keyframes tour-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tour-pop {
+  animation: tour-pop 0.22s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-pop {
+    animation: none;
+  }
+}

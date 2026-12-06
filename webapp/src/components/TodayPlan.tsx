@@ -161,7 +161,7 @@ export default function TodayPlan({
         </div>
       )}
 
-      <section ref={cardRef} className="rounded-3xl bg-card border border-cardline p-4 shadow-sm">
+      <section ref={cardRef} data-tour="today" className="rounded-3xl bg-card border border-cardline p-4 shadow-sm">
         <div className="flex items-center gap-4">
           <XPRing value={stats.xp_today} goal={xpGoal} size={76} />
           <div className="min-w-0 flex-1">
