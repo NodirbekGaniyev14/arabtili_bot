@@ -847,8 +847,18 @@ async def cb_testimonial(cb: CallbackQuery, bot: Bot):
     """Fikr egasining javobi: ✅ — sharh nashr etiladi, ❌ — yo'q."""
     from db.models import Plan, Testimonial
 
-    _, action, fb_id_s = (cb.data or "").split(":")
-    fb_id = int(fb_id_s)
+    from bot.callbacks import from_real_button
+
+    parts = (cb.data or "").split(":")
+    if len(parts) != 3 or parts[1] not in ("ok", "no") or not parts[2].isdigit():
+        await cb.answer()
+        return
+    # K37: sharh FAQAT admin `/sharh` bilan so'ragan xabardagi tugmadan e'lon qilinadi — ilgari o'zgartirilgan
+    # Telegram mijozi istalgan xabarga «tst:ok:<o'z fikri>» yuborib, matnini VIP sahifasida hammaga chiqara olardi
+    if not from_real_button(cb):
+        await cb.answer("Bu tugma eskirgan.", show_alert=True)
+        return
+    action, fb_id = parts[1], int(parts[2])
     async with SessionLocal() as session:
         row = await feedback_svc.load_with_user(session, fb_id)
         if row is None or cb.from_user is None or row[1].tg_id != cb.from_user.id:

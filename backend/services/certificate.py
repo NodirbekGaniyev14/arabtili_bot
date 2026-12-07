@@ -5,7 +5,7 @@ qatori, QR kod bilan tekshirish (spec §12.3).
 """
 
 import json
-import random
+import secrets
 import string
 from datetime import datetime, timezone
 from pathlib import Path
@@ -47,7 +47,10 @@ def _font(size: int) -> ImageFont.FreeTypeFont:
 
 
 def new_cert_id(level: str) -> str:
-    suffix = "".join(random.choices(string.ascii_uppercase + string.digits, k=6))
+    # K37: kriptografik tasodif — `random` (Mersenne Twister) natijalari oldindan taxmin qilinishi mumkin;
+    # ID tekshirish sahifasi (/api/verify) va ochiq PNG manzili shu qo'shimchaga tayanadi
+    alphabet = string.ascii_uppercase + string.digits
+    suffix = "".join(secrets.choice(alphabet) for _ in range(6))
     return f"ARB-{level}-{suffix}"
 
 

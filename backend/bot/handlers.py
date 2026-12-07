@@ -16,6 +16,7 @@ from services.deploy_notify import webapp_url_versioned
 from db.models import User
 from db.session import SessionLocal
 from services import feedback as feedback_svc
+from bot.callbacks import from_real_button
 
 log = logging.getLogger(__name__)
 router = Router()
@@ -200,8 +201,14 @@ async def survey_write(cb: CallbackQuery):
     """«✍️ Fikr yozish» — keyingi xabar fikr sifatida qabul qilinadi."""
     from services import survey
 
+    if not from_real_button(cb):  # K37: soxta (qo'lda yasalgan) callback
+        await cb.answer()
+        return
     async with SessionLocal() as session:
         user = await _user_by_tg(session, cb.from_user.id)
+        if user is not None and not await survey.can_record(session, user):
+            await cb.answer(survey.LIMIT_TEXT, show_alert=True)
+            return
         if user is not None:
             user.survey_pending = 1
             await session.commit()
@@ -212,15 +219,25 @@ async def survey_write(cb: CallbackQuery):
 
 @router.callback_query(F.data == "sv:ok")
 async def survey_ok(cb: CallbackQuery, bot: Bot):
-    """«👍 Hammasi yaxshi» — tugma javobi ham fikr sifatida saqlanadi."""
+    """«👍 Hammasi yaxshi» — tugma javobi ham fikr sifatida saqlanadi (bir marta: tugmalar olib tashlanadi)."""
     from services import survey
 
+    if not from_real_button(cb):  # K37: soxta callback yoki allaqachon bosilgan tugma
+        await cb.answer()
+        return
     async with SessionLocal() as session:
         user = await _user_by_tg(session, cb.from_user.id)
-        if user is not None:
+        if user is not None and await survey.can_record(session, user):
             await survey.record(session, bot, user, survey.OK_TEXT, kind="button")
+            # «Yana taklif bo'lsa — shu yerga yozing» va'dasi ishlasin: keyingi matn ham fikr bo'lib saqlanadi
+            user.survey_pending = 1
+            await session.commit()
     await cb.answer("Rahmat! 🙏")
     if cb.message is not None:
+        try:  # qayta bosib, adminga bir xil xabar yog'dirib bo'lmasin
+            await cb.message.edit_reply_markup(reply_markup=None)
+        except Exception:
+            pass
         await cb.message.answer("Rahmat! 🙏 Yana biror taklif bo'lsa — shu yerga yozib qoldiring.")
 
 
@@ -234,6 +251,11 @@ async def survey_text(message: Message, bot: Bot):
     async with SessionLocal() as session:
         user = await _user_by_tg(session, message.from_user.id)
         if user is None or not user.survey_pending:
+            return
+        if not await survey.can_record(session, user):
+            user.survey_pending = 0
+            await session.commit()
+            await message.answer(survey.LIMIT_TEXT)
             return
         _, xp = await survey.record(session, bot, user, (message.text or "")[:2000])
     await message.answer(survey.THANKS + (f" +{xp} XP" if xp else ""))
@@ -249,6 +271,11 @@ async def survey_voice(message: Message, bot: Bot):
     async with SessionLocal() as session:
         user = await _user_by_tg(session, message.from_user.id)
         if user is None or not user.survey_pending:
+            return
+        if not await survey.can_record(session, user):  # limitdan keyin STT ham chaqirilmaydi
+            user.survey_pending = 0
+            await session.commit()
+            await message.answer(survey.LIMIT_TEXT)
             return
         text = ""
         if stt.available() and message.voice.duration <= 180:

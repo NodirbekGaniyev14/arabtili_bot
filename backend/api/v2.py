@@ -33,6 +33,7 @@ from db.models import (
 )
 from db.session import get_session
 from services import blind_quiz, quiz_run
+from services.quota import take_daily as _take_daily
 from services.achievements import check_and_award
 from services.curriculum import (
     load_curriculum,
@@ -484,13 +485,8 @@ _lesson_ai_used: dict[int, tuple[str, int]] = {}
 
 
 def _lesson_ai_quota(user_id: int) -> None:
-    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    d, n = _lesson_ai_used.get(user_id, (day, 0))
-    if d != day:
-        n = 0
-    if n >= LESSON_AI_DAILY_CAP:
+    if not _take_daily(_lesson_ai_used, user_id, LESSON_AI_DAILY_CAP):
         raise HTTPException(status_code=429, detail="Bugungi tekshiruvlar limiti tugadi — ertaga davom eting")
-    _lesson_ai_used[user_id] = (day, n + 1)
 
 
 def _lesson_or_404(lesson_id: str) -> tuple[dict, dict]:
@@ -558,12 +554,14 @@ async def eval_writing_photo(
         raise HTTPException(status_code=422, detail="Surat bo'sh")
     if len(data) > writing.MAX_IMAGE_BYTES:
         raise HTTPException(status_code=413, detail="Surat juda katta (maks. 8 MB)")
+    _lesson_ai_quota(user.id)  # K37: limit surat ochilishidan OLDIN — rad etilgan surat ham hisobga kiradi
     try:
-        image, img_mime = writing.prepare_image(data)
+        image, img_mime = await writing.prepare_image_async(data)
+    except writing.ImageTooLarge as e:
+        raise HTTPException(status_code=413, detail=str(e))
     except ValueError:
         hint = writing.image_format_hint(data)
         raise HTTPException(status_code=422, detail=f"{hint or 'Surat'} o'qilmadi — JPG/PNG surat yuboring")
-    _lesson_ai_quota(user.id)
     return await _lesson_writing_ai(request, session, user, lesson_id, image=image, mime=img_mime)
 
 
@@ -610,7 +608,7 @@ async def lesson_speak_check(
     if not stt.available():
         raise HTTPException(status_code=503, detail="Ovoz xizmati sozlanmagan")
     data = await _read_audio(file)
-    _stt_quota(user.id)
+    _stt_quota(user)
     heard = await stt.transcribe(data, file.filename or "speech.webm", file.content_type or "audio/webm")
     if not heard:
         _stt_failed(request)
@@ -877,7 +875,7 @@ async def tutor_audio(key: str):
 async def _read_audio(file: UploadFile) -> bytes:
     from services.stt import MAX_AUDIO_BYTES
 
-    data = await file.read()
+    data = await file.read(MAX_AUDIO_BYTES + 1)  # chegaradan ortig'i xotiraga o'qilmaydi
     if not data:
         raise HTTPException(status_code=422, detail="Audio bo'sh")
     if len(data) > MAX_AUDIO_BYTES:
@@ -910,18 +908,19 @@ def _take_voice_conf(user_id: int, session_key: str) -> int:
     return v[0]
 
 
-STT_DAILY_CAP = 200  # har o'quvchi kuniga shuncha ovoz yozuvi — Groq bepul limiti himoyasi
+STT_DAILY_CAP = 200  # VIP: kuniga shuncha ovoz yozuvi — Groq bepul limiti himoyasi
+# K37: bepul o'quvchi — har yozuv 90 s gacha, OpenAI STT pullik (≈ $0.006/daq): 200 ta × 90 s bitta hisobdan
+# kuniga ~$1.8 edi. 100 ta oddiy kunga yetadi (dars gapirish fazasi ~8, talaffuz mashqi, kunlik savol, ustoz).
+STT_FREE_DAILY_CAP = 100
 _stt_used: dict[int, tuple[str, int]] = {}
 
 
-def _stt_quota(user_id: int) -> None:
-    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    d, n = _stt_used.get(user_id, (day, 0))
-    if d != day:
-        n = 0
-    if n >= STT_DAILY_CAP:
+def _stt_quota(user: User) -> None:
+    from services import billing
+
+    cap = STT_DAILY_CAP if billing.is_vip(user) else STT_FREE_DAILY_CAP
+    if not _take_daily(_stt_used, user.id, cap):
         raise HTTPException(status_code=429, detail="Bugungi ovoz limiti tugadi — ertaga davom eting")
-    _stt_used[user_id] = (day, n + 1)
 
 
 async def _badges(session: AsyncSession, user_id: int) -> list[dict]:
@@ -978,7 +977,7 @@ async def tutor_transcribe(
     if not stt.available():
         raise HTTPException(status_code=503, detail="Ovoz xizmati sozlanmagan")
     data = await _read_audio(file)
-    _stt_quota(user.id)
+    _stt_quota(user)
     words: list[str] = []
     meta = tutor.TOPIC_BY_ID.get(topic_id) or tutor.MOCK_BY_ID.get(topic_id)
     if meta and meta.get("themes"):
@@ -1018,7 +1017,7 @@ async def tutor_pronounce(
     if not target.strip():
         raise HTTPException(status_code=422, detail="Maqsad jumla yo'q")
     data = await _read_audio(file)
-    _stt_quota(user.id)
+    _stt_quota(user)
     heard = await stt.transcribe(
         data, file.filename or "speech.webm", file.content_type or "audio/webm"
     )
@@ -1374,7 +1373,7 @@ async def tutor_writing_check(
     mime = (file.content_type or "").split(";")[0].strip().lower()
     if mime and not mime.startswith("image/") and mime != "application/octet-stream":
         raise HTTPException(status_code=422, detail="Faqat surat yuklang (JPG, PNG yoki telefon kamerasi)")
-    data = await file.read()
+    data = await file.read(writing.MAX_IMAGE_BYTES + 1)
     if not data:
         raise HTTPException(status_code=422, detail="Surat bo'sh")
     if len(data) > writing.MAX_IMAGE_BYTES:
@@ -1390,7 +1389,9 @@ async def tutor_writing_check(
             detail=f"Bu matn uchun {writing.MAX_ATTEMPTS} urinish tugadi — keyingi matn {writing.period_ends()} dan keyin",
         )
     try:
-        image, img_mime = writing.prepare_image(data)
+        image, img_mime = await writing.prepare_image_async(data)
+    except writing.ImageTooLarge as e:
+        raise HTTPException(status_code=413, detail=str(e))
     except ValueError:
         hint = writing.image_format_hint(data)
         if hint == "HEIC":
@@ -1638,6 +1639,13 @@ class SayBody(BaseModel):
     text: str = Field(min_length=1, max_length=400)
 
 
+# K37: ixtiyoriy matn → mp3 ilgari limitsiz edi — spam diskni to'ldirar va edge-tts navbatini band qilib, ustoz
+# javoblarini ovozsiz qoldirardi. Keshdagi (avval yaratilgan) ovoz limitga kirmaydi.
+SAY_DAILY_CAP = 150
+SAY_BACKLOG = 20  # navbatda shuncha sintez bo'lsa, yangi «eshitish» kutadi (ustoz javoblari birinchi)
+_say_used: dict[int, tuple[str, int]] = {}
+
+
 @router.post("/tutor/say")
 async def tutor_say(
     body: SayBody,
@@ -1649,7 +1657,13 @@ async def tutor_say(
     from services import tts
 
     level = await _user_level(session, user.id)
-    key = tts.schedule(body.text.strip(), level)
+    text = body.text.strip()
+    if not tts.path_for(tts.key_for(text, level)).exists():
+        if tts.backlog() >= SAY_BACKLOG:
+            raise HTTPException(status_code=503, detail="Ovoz hozir band — birozdan keyin qayta bosing")
+        if not _take_daily(_say_used, user.id, SAY_DAILY_CAP):
+            raise HTTPException(status_code=429, detail="Bugungi tinglash limiti tugadi — ertaga davom eting")
+    key = tts.schedule(text, level)
     return {"audio_url": f"/api/v2/tutor/audio/{key}.mp3" if key else ""}
 
 

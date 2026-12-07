@@ -813,6 +813,10 @@ class ClientErrorBody(BaseModel):
     context: str = Field(default="", max_length=128)
 
 
+CLIENT_ERROR_DAILY_CAP = 50  # K37: bir o'quvchidan sutkada — buzilgan klient (yoki spam) bazani shishirmasin
+_client_errors: dict[int, tuple[str, int]] = {}
+
+
 @router.post("/client-error")
 async def report_client_error(
     body: ClientErrorBody,
@@ -820,9 +824,13 @@ async def report_client_error(
     session: AsyncSession = Depends(get_session),
 ):
     """Player/ilovadagi JS xatosini backend logiga yozadi."""
+    from services.quota import take_daily
+
     msg = (body.message or "").strip()
     if not msg:
         return {"ok": False}
+    if not take_daily(_client_errors, user.id, CLIENT_ERROR_DAILY_CAP):
+        return {"ok": False, "limited": True}
     session.add(
         ClientError(user_id=user.id, message=msg[:2000], context=body.context[:128])
     )
@@ -888,6 +896,10 @@ class OnboardingBody(BaseModel):
     test: dict = Field(default_factory=dict)
 
 
+ONBOARDING_AI_DAILY_CAP = 3
+_onboarding_ai: dict[int, tuple[str, int]] = {}
+
+
 @router.post("/onboarding")
 async def onboarding(
     body: OnboardingBody,
@@ -918,7 +930,12 @@ async def onboarding(
         )
     )
 
-    generated, ai_used, usage = await generate_plan(answers, body.test)
+    # K37: reset-plan + onboarding aylanmasi har safar AI chaqirardi — kuniga ONBOARDING_AI_DAILY_CAP tadan keyin
+    # reja AI'siz (qoidaviy) tuziladi; o'quvchi farqni deyarli sezmaydi, xarajat cheksiz o'smaydi
+    from services.quota import take_daily
+
+    use_ai = take_daily(_onboarding_ai, user.id, ONBOARDING_AI_DAILY_CAP)
+    generated, ai_used, usage = await generate_plan(answers, body.test, use_ai=use_ai)
     if usage:
         from services import ai_usage
 

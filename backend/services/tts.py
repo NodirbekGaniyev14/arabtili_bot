@@ -13,6 +13,7 @@ import asyncio
 import hashlib
 import logging
 import os
+import time
 from pathlib import Path
 
 from config import BASE_DIR, settings
@@ -24,6 +25,10 @@ VOLUME = "+25%"
 RATES = {"A0": "-30%", "A1": "-25%", "A2": "-18%", "B1": "-10%", "B2": "-5%"}
 _SEM = asyncio.Semaphore(3)  # edge-tts parallel so'rovlar chegarasi
 MAX_CHARS = 400
+# K37: navbat va disk nazorati. Navbat to'lsa yangi sintez boshlanmaydi (javob ovozsiz ketadi, matn baribir bor);
+# kesh — har ishlatilganda mtime yangilanadi, KEEP_DAYS ishlatilmagan mp3 o'chiriladi (kerak bo'lsa qayta sintez).
+MAX_PENDING = 200
+KEEP_DAYS = 30
 
 
 def cache_dir() -> Path:
@@ -48,6 +53,41 @@ def path_for(key: str) -> Path:
 _PENDING: dict[str, asyncio.Task] = {}
 
 
+def backlog() -> int:
+    """Navbatdagi (hali tugamagan) sintezlar soni."""
+    return len(_PENDING)
+
+
+def _touch(path: Path) -> None:
+    """Keshdan olindi — «yaqinda ishlatilgan» (prune uni o'chirmasin)."""
+    try:
+        os.utime(path, None)
+    except OSError:
+        pass
+
+
+def prune(keep_days: int = KEEP_DAYS, now: float | None = None) -> tuple[int, int]:
+    """keep_days dan beri ishlatilmagan mp3 va 1 kundan eski yarim (.part) fayllarni o'chiradi.
+    Qaytaradi: (o'chirilgan fayllar, bo'shagan bayt). Faqat tts kesh papkasi — boshqa fayllarga tegmaydi."""
+    now = time.time() if now is None else now
+    removed = freed = 0
+    for path in cache_dir().iterdir():
+        if path.suffix not in (".mp3", ".part"):
+            continue
+        limit = now - (86400 if path.suffix == ".part" else keep_days * 86400)
+        try:
+            st = path.stat()
+            if st.st_mtime < limit:
+                path.unlink()
+                removed += 1
+                freed += st.st_size
+        except OSError:
+            continue
+    if removed:
+        log.info("TTS kesh tozalandi: %d fayl, %.1f MB", removed, freed / 1e6)
+    return removed, freed
+
+
 def schedule(text: str, level: str) -> str:
     """Sintezni fonda boshlaydi, kalitni DARHOL qaytaradi (bo'sh matnda '').
 
@@ -57,8 +97,15 @@ def schedule(text: str, level: str) -> str:
     if not text:
         return ""
     key = key_for(text, level)
-    if path_for(key).exists() or key in _PENDING:
+    path = path_for(key)
+    if path.exists():
+        _touch(path)
         return key
+    if key in _PENDING:
+        return key
+    if len(_PENDING) >= MAX_PENDING:  # navbat to'la (spam yoki edge-tts sekin) — xotira cheksiz o'smasin
+        log.warning("TTS navbati to'la (%d) — ovozsiz javob", len(_PENDING))
+        return ""
     task = asyncio.create_task(synthesize(text, level))
     _PENDING[key] = task
     task.add_done_callback(lambda _t: _PENDING.pop(key, None))
@@ -83,6 +130,7 @@ async def synthesize(text: str, level: str) -> str:
     key = key_for(text, level)
     out = path_for(key)
     if out.exists() and out.stat().st_size > 0:
+        _touch(out)
         return key
 
     rate = RATES.get(level.upper(), RATES["A2"])

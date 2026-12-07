@@ -14,6 +14,7 @@ Surat diskda SAQLANMAYDI — faqat tekshiruv uchun modelga yuboriladi.
 
 from __future__ import annotations
 
+import asyncio
 import base64
 import io
 import json
@@ -40,6 +41,11 @@ MAX_ATTEMPTS = 3
 BASE_XP = 6  # + aniqlik/10 (0-10) → 6-16
 MAX_IMAGE_SIDE = 1400  # px — modelga yuborishdan oldin kichraytiriladi (token/narx)
 MAX_IMAGE_BYTES = 8 * 1024 * 1024
+# K37: rasm «bombasi» — 157 KB PNG (12000×12000) to'liq ochilganda 724 MB xotira yerdi (1 GB server yiqiladi).
+# Ochishdan OLDIN (sarlavhadan) piksel soni tekshiriladi; JPEG esa dekoderning o'zida 1/2–1/8 ga kichrayib
+# ochiladi (draft), shuning uchun 50–108 MP telefon surati ham o'tadi. ~24 MP (iPhone 24 MP = 24.5 M) gacha.
+MAX_SOURCE_PIXELS = 26_000_000
+IMAGE_WORKERS = 2  # bir vaqtda ko'pi bilan shuncha surat ochiladi (xotira cho'qqisi cheklanadi)
 MAX_TOKENS = 1200
 IMAGE_TYPES = {"image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"}  # ma'lumot uchun; tekshiruv — prepare_image
 
@@ -186,6 +192,15 @@ def image_format_hint(data: bytes) -> str:
     return ""
 
 
+class ImageTooLarge(ValueError):
+    """Surat piksel bo'yicha juda katta — o'quvchiga tushunarli sabab (413)."""
+
+    def __init__(self) -> None:
+        super().__init__(
+            "Surat juda katta (piksellari ko'p) — oddiy kamera rejimida suratga oling yoki yozuvning skrinshotini yuboring"
+        )
+
+
 def prepare_image(data: bytes) -> tuple[bytes, str]:
     """Suratni kichraytirib JPEG qiladi (uzun tomon ≤ MAX_IMAGE_SIDE) — token va narx nazorati.
     EXIF burilishini to'g'rilaydi. Format klient aytgan MIME'ga emas, baytlarga qarab aniqlanadi
@@ -194,9 +209,16 @@ def prepare_image(data: bytes) -> tuple[bytes, str]:
 
     _register_heif()
     try:
-        img = Image.open(io.BytesIO(data))
+        img = Image.open(io.BytesIO(data))  # dangasa: faqat sarlavha o'qiladi, piksellar hali ochilmagan
+        if img.format == "JPEG":
+            img.draft("RGB", (MAX_IMAGE_SIDE, MAX_IMAGE_SIDE))  # dekoder o'zi kichraytiradi — xotira kam
+        w, h = img.size
+        if w * h > MAX_SOURCE_PIXELS:
+            raise ImageTooLarge()
         img = ImageOps.exif_transpose(img)
         img = img.convert("RGB")
+    except ImageTooLarge:
+        raise
     except Exception as e:
         hint = image_format_hint(data)
         raise ValueError(f"Rasm o'qilmadi ({hint})" if hint else "Rasm o'qilmadi") from e
@@ -212,6 +234,16 @@ def prepare_image(data: bytes) -> tuple[bytes, str]:
     buf = io.BytesIO()
     img.save(buf, format="JPEG", quality=82, optimize=True)
     return buf.getvalue(), "image/jpeg"
+
+
+_IMAGE_SEM = asyncio.Semaphore(IMAGE_WORKERS)
+
+
+async def prepare_image_async(data: bytes) -> tuple[bytes, str]:
+    """prepare_image fon oqimida: Pillow ishlayotganda bot va API boshqa o'quvchilarga javob berishda davom etadi
+    (ilgari katta surat event loopni 1–3 soniya to'xtatardi). Bir vaqtda ko'pi bilan IMAGE_WORKERS ta surat."""
+    async with _IMAGE_SEM:
+        return await asyncio.to_thread(prepare_image, data)
 
 
 async def _call_vision(system: list[dict], image: bytes, mime: str) -> tuple[WritingReply, dict]:

@@ -323,7 +323,7 @@ async def test_stt_daily_cap(client, make_user, monkeypatch):
     c, _, state = client
     u = await make_user()
     state["user"] = u
-    monkeypatch.setattr(v2, "STT_DAILY_CAP", 2)
+    monkeypatch.setattr(v2, "STT_FREE_DAILY_CAP", 2)  # K37: bepul o'quvchi limiti (VIP — STT_DAILY_CAP)
     v2._stt_used.pop(u.id, None)
 
     async def fake_transcribe(audio, filename="", mime="", prompt=""):

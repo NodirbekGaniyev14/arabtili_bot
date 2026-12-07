@@ -117,9 +117,10 @@ def _fallback_plan(answers: dict, test: dict) -> GeneratedPlan:
     )
 
 
-async def generate_plan(answers: dict, test: dict) -> tuple[GeneratedPlan, bool, dict]:
-    """Rejani Claude bilan tuzadi. Qaytaradi: (reja, ai_ishladimi, token sarfi)."""
-    if not settings.anthropic_api_key:
+async def generate_plan(answers: dict, test: dict, use_ai: bool = True) -> tuple[GeneratedPlan, bool, dict]:
+    """Rejani Claude bilan tuzadi. Qaytaradi: (reja, ai_ishladimi, token sarfi).
+    use_ai=False (kunlik limit tugagan) — AI'siz qoidaviy reja."""
+    if not settings.anthropic_api_key or not use_ai:
         return _fallback_plan(answers, test), False, {}
 
     client = AsyncAnthropic(api_key=settings.anthropic_api_key)

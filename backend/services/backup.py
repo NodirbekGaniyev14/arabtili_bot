@@ -166,6 +166,16 @@ async def run(session: AsyncSession, bot, now: datetime | None = None, manual: b
     return {"info": info, "removed": removed, "sent": sent, "users": users}
 
 
+async def daily_cleanup() -> None:
+    """K37: kuniga bir marta (zaxira bilan) — ishlatilmagan TTS mp3 lar o'chiriladi; xato zaxirani to'xtatmaydi."""
+    try:
+        from services import tts
+
+        await asyncio.to_thread(tts.prune)
+    except Exception as e:
+        log.warning("TTS kesh tozalash xatosi: %r", e)
+
+
 async def process(session: AsyncSession, bot, now: datetime | None = None) -> bool:
     """Kuniga bir marta, BACKUP_HOUR dan keyin (Meta marker). Bajarilsa True."""
     now = now or utcnow()
@@ -182,6 +192,7 @@ async def process(session: AsyncSession, bot, now: datetime | None = None) -> bo
         marker = Meta(key=MARKER, value=key)
     session.add(marker)
     await session.commit()
+    await daily_cleanup()
     try:
         await run(session, bot, now)
     except Exception as e:

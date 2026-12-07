@@ -39,10 +39,14 @@ def _msg(text, from_id, voice=None):
     return Message(message_id=2, date=datetime.now(), chat=chat, from_user=u, text=text, voice=voice)
 
 
-def _cb(data, from_id):
+def _cb(data, from_id, real=True):
+    """real=False — o'zgartirilgan Telegram mijozi: xabarda bunday tugma yo'q (K37)."""
     chat = Chat(id=from_id, type="private")
     u = TgUser(id=from_id, is_bot=False, first_name="X")
-    m = Message(message_id=3, date=datetime.now(), chat=chat, from_user=u, text="so'rov")
+    m = Message(
+        message_id=3, date=datetime.now(), chat=chat, from_user=u, text="so'rov",
+        reply_markup=survey.kb() if real else None,
+    )
     return CallbackQuery(id="1", from_user=u, chat_instance="c", data=data, message=m)
 
 
@@ -214,3 +218,41 @@ async def test_sorov_admin_commands(session, make_user, wired, monkeypatch):
     before = len(_texts(calls))
     calls = await _feed(wired, message=_msg("/sorov", a.tg_id))
     assert len(_texts(calls)) == before
+
+
+@pytest.mark.asyncio
+async def test_forged_callback_ignored(session, make_user, wired):
+    """K37: xabarda yo'q tugma (qo'lda yasalgan callback) — fikr ham, pending ham yo'q."""
+    u = await make_user("Soxta")
+    tg = u.tg_id
+    await session.commit()
+    await _feed(wired, callback=_cb("sv:ok", tg, real=False))
+    await _feed(wired, callback=_cb("sv:write", tg, real=False))
+    assert (await session.execute(select(Feedback))).scalars().all() == []
+    await session.refresh(u)
+    assert u.survey_pending == 0
+
+
+@pytest.mark.asyncio
+async def test_ok_keeps_next_text_and_daily_limit(session, make_user, wired):
+    """«Hammasi yaxshi» dan keyingi matn ham fikr (xabarda va'da qilingan); sutkada DAILY_LIMIT tadan ortig'i yo'q."""
+    u = await make_user("Limit")
+    tg = u.tg_id
+    await session.commit()
+    calls = await _feed(wired, callback=_cb("sv:ok", tg))
+    assert any(type(c).__name__ == "EditMessageReplyMarkup" for c in calls), "tugmalar olib tashlanadi"
+    await session.refresh(u)
+    assert u.survey_pending == 1
+    await _feed(wired, message=_msg("Yana bir taklif: tungi rejim", tg))
+    texts = [f.text for f in (await session.execute(select(Feedback).order_by(Feedback.id))).scalars().all()]
+    assert texts == [survey.OK_TEXT, "Yana bir taklif: tungi rejim"]
+
+    for i in range(survey.DAILY_LIMIT):
+        await _feed(wired, callback=_cb("sv:write", tg))
+        await _feed(wired, message=_msg(f"fikr {i}", tg))
+    rows = (await session.execute(select(Feedback).where(Feedback.source == "survey"))).scalars().all()
+    assert len(rows) == survey.DAILY_LIMIT
+    calls = await _feed(wired, callback=_cb("sv:write", tg))
+    await session.refresh(u)
+    assert u.survey_pending == 0, "limitdan keyin pending yoqilmaydi"
+    assert any(survey.LIMIT_TEXT in (getattr(c, "text", "") or "") for c in calls)

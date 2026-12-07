@@ -11,10 +11,10 @@ import html
 import logging
 
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from db.models import Feedback, User, XpLog
+from db.models import Feedback, User, XpLog, utcnow
 from services import feedback as feedback_svc
 
 log = logging.getLogger(__name__)
@@ -22,6 +22,10 @@ log = logging.getLogger(__name__)
 SOURCE = "survey"
 XP = 10
 OK_TEXT = "👍 Hammasi yaxshi (tugma)"
+# K37: bir kishidan sutkada shuncha so'rov fikri — tugmani qayta-qayta bosib yoki ketma-ket yozib
+# adminni xabar bilan ko'mib bo'lmasin (ovozli fikr har safar STT ham chaqiradi).
+DAILY_LIMIT = 5
+LIMIT_TEXT = "Rahmat! 🙏 Bugun bir nechta fikr qoldirdingiz — qolganini ertaga yozing."
 
 DEFAULT_TEXT = (
     "👋 Assalomu alaykum!\n\n"
@@ -48,6 +52,22 @@ def kb() -> InlineKeyboardMarkup:
             InlineKeyboardButton(text="👍 Hammasi yaxshi", callback_data="sv:ok"),
         ]]
     )
+
+
+async def today_count(session: AsyncSession, user_id: int) -> int:
+    """Bugun (UTC) shu odamdan kelgan so'rov fikrlari soni."""
+    since = utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
+    return (
+        await session.execute(
+            select(func.count()).select_from(Feedback).where(
+                Feedback.user_id == user_id, Feedback.source == SOURCE, Feedback.created_at >= since
+            )
+        )
+    ).scalar_one()
+
+
+async def can_record(session: AsyncSession, user: User) -> bool:
+    return await today_count(session, user.id) < DAILY_LIMIT
 
 
 async def record(session: AsyncSession, bot, user: User, body: str, kind: str = "text") -> tuple[Feedback, int]:

@@ -261,12 +261,16 @@ def _msg(text: str, from_id: int):
     return Message(message_id=2, date=datetime.now(), chat=chat, from_user=user, text=text)
 
 
-def _cb(data: str, from_id: int):
+def _cb(data: str, from_id: int, real: bool = True):
+    """real=True — admin /sharh yuborgan rozilik xabari (tugmalari bilan); False — qo'lda yasalgan callback (K37)."""
     from aiogram.types import CallbackQuery, Chat, Message, User as TgUser
+
+    from bot.admin import _consent_kb
 
     chat = Chat(id=from_id, type="private")
     user = TgUser(id=from_id, is_bot=False, first_name="X")
-    msg = Message(message_id=5, date=datetime.now(), chat=chat, from_user=user, text="so'rov")
+    markup = _consent_kb(int(data.split(":")[2])) if real and data.startswith("tst:") else None
+    msg = Message(message_id=5, date=datetime.now(), chat=chat, from_user=user, text="so'rov", reply_markup=markup)
     return CallbackQuery(id="1", from_user=user, chat_instance="c", data=data, message=msg)
 
 
@@ -290,6 +294,10 @@ async def test_sharh_consent_flow(session, make_user, wired):
 
     # Begona bosdi — rad
     await dp.feed_update(bot, Update(update_id=2, callback_query=_cb(f"tst:ok:{fb.id}", 999)))
+    assert (await session.execute(select(TRow))).scalar_one_or_none() is None
+    # K37: egasi, lekin tugmasiz xabardan (qo'lda yasalgan callback) — e'lon qilinmaydi
+    await dp.feed_update(bot, Update(update_id=21, callback_query=_cb(f"tst:ok:{fb.id}", author.tg_id, real=False)))
+    await dp.feed_update(bot, Update(update_id=22, callback_query=_cb("tst:ok:abc", author.tg_id, real=False)))
     assert (await session.execute(select(TRow))).scalar_one_or_none() is None
 
     # Egasi ✅ → sharh nashr, ikki marta bosilsa takrorlanmaydi

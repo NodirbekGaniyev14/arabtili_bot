@@ -25,6 +25,8 @@ MAX_AUTH_AGE_SECONDS = 24 * 60 * 60
 def validate_init_data(init_data: str, bot_token: str) -> dict | None:
     """To'g'ri imzolangan va muddati o'tmagan bo'lsa Telegram user dict'ini
     qaytaradi, aks holda None."""
+    if not bot_token:  # K37: bo'sh token bilan imzoni har kim hisoblay oladi — hech narsa qabul qilinmaydi
+        return None
     try:
         parsed = dict(parse_qsl(init_data, keep_blank_values=True))
         received_hash = parsed.pop("hash", None)
@@ -70,7 +72,12 @@ async def get_current_user(
         else:
             raise HTTPException(status_code=401, detail="initData yaroqsiz")
 
-    tg_id = int(tg_user.get("id", 0))
+    try:
+        tg_id = int(tg_user.get("id", 0))
+    except (TypeError, ValueError):
+        tg_id = 0
+    if tg_id <= 0:  # K37: imzoli, lekin foydalanuvchisiz initData — «0» egasiz hisob yaratilmasin
+        raise HTTPException(status_code=401, detail="initData yaroqsiz")
     result = await session.execute(select(User).where(User.tg_id == tg_id))
     user = result.scalar_one_or_none()
 
