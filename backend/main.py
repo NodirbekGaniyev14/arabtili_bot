@@ -234,6 +234,12 @@ async def cache_headers(request, call_next):
     response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
     if path.startswith("/assets/"):
         response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+    elif path.startswith("/audio/"):
+        # K39: talaffuz fayllari. Versiyali manzil (?v=manifest xeshi) ovoz o'zgarsa o'zi o'zgaradi — uzoq keshlash
+        # xavfsiz; versiyasiz (eski klient) — har safar ETag bilan tekshirilsin. Ilgari sarlavha yo'q edi va telefon
+        # qayta yaratilgan mp3 o'rniga eskisini (feʼl oxiri unlisiz) kunlab chalardi.
+        versioned = bool(request.query_params.get("v"))
+        response.headers["Cache-Control"] = "public, max-age=2592000" if versioned else "no-cache"
     elif ctype.startswith("text/html"):
         response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
         response.headers["Pragma"] = "no-cache"

@@ -59,3 +59,5 @@ interface Window {
 
 /** vite.config.ts define — package.json versiyasi (K26) */
 declare const __APP_VERSION__: string;
+/** vite.config.ts define — content/audio_manifest.json xeshi (talaffuz fayllari versiyasi, K39) */
+declare const __AUDIO_VERSION__: string;

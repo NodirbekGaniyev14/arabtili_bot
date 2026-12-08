@@ -11,11 +11,17 @@ export function setSoundOn(on: boolean): void {
   else localStorage.setItem(SOUND_KEY, "1");
 }
 
+/** Talaffuz fayli manzili. `?v=` — audio manifest xeshi (vite.config.ts): ovoz qayta yaratilsa manzil
+ *  o'zgaradi va telefon eski mp3 ni keshdan chalmaydi (K39: «fataha» yangilangan, telefon «fatah» chalardi). */
+export function audioUrl(file: string): string {
+  return `/audio/${file}?v=${__AUDIO_VERSION__}`;
+}
+
 /** /audio/ papkasidan talaffuzni ijro etadi (sozlamada o'chirilgan bo'lsa jim) */
 export function playAudio(file?: string) {
   if (!file || !isSoundOn()) return;
   current?.pause();
-  current = new Audio(`/audio/${file}`);
+  current = new Audio(audioUrl(file));
   current.play().catch(() => {});
 }
 
@@ -24,7 +30,7 @@ export function playAudio(file?: string) {
 export function playAudioWatch(file: string | undefined, onEnd: () => void): boolean {
   if (!file || !isSoundOn()) return false;
   current?.pause();
-  const a = new Audio(`/audio/${file}`);
+  const a = new Audio(audioUrl(file));
   current = a;
   let done = false;
   const finish = () => {
