@@ -479,10 +479,30 @@ function Example({ w }: { w: VocabCard }) {
   );
 }
 
+/** So'z rasmi — rangli emoji yumshoq kvadrat ichida (telefon shrifti chizadi: bepul, internet kerak emas). */
+function WordImage({ img, small = false }: { img?: string; small?: boolean }) {
+  if (!img) return null;
+  return (
+    <div
+      aria-hidden
+      className={`mx-auto flex items-center justify-center rounded-[28px] border border-cardline bg-gradient-to-br from-gold-soft to-sand shadow-inner select-none ${
+        small ? "w-20 h-20" : "w-28 h-28"
+      }`}
+    >
+      <span className={`leading-none ${small ? "text-[46px]" : "text-[66px]"}`}>{img}</span>
+    </div>
+  );
+}
+
 function IntroCard({ w }: { w: VocabCard }) {
   return (
     <div className="mt-2 rounded-3xl bg-card border border-cardline shadow-sm px-5 py-7 text-center girih-bg">
       <div className="text-[11px] font-extrabold tracking-[0.18em] text-emerald-deep">YANGI SO'Z</div>
+      {w.img && (
+        <div className="mt-3">
+          <WordImage img={w.img} />
+        </div>
+      )}
       <div className="mt-3 font-arabic text-[56px] leading-[1.35] text-ink" dir="rtl">
         {w.ar}
       </div>
@@ -514,6 +534,12 @@ function RecallCard({ w, revealed }: { w: VocabCard; revealed: boolean }) {
       </div>
       {revealed ? (
         <div className="mt-4">
+          {/* Rasm faqat javob ochilganda — oldindan ko'rinsa ma'noni oshkor qilardi */}
+          {w.img && (
+            <div className="mb-3">
+              <WordImage img={w.img} small />
+            </div>
+          )}
           <div className="text-[24px] font-extrabold leading-tight text-emerald-dark">{w.uz}</div>
           {w.translit && <div className="text-[13px] italic font-semibold text-ink-soft">{w.translit}</div>}
           <Example w={w} />
@@ -552,7 +578,11 @@ function BatchDone({
             onClick={() => playWord(w)}
             className="w-full flex items-center gap-3 rounded-2xl bg-card border border-cardline px-3.5 py-2.5 text-left active:scale-[0.99]"
           >
-            <span className="w-8 h-8 shrink-0 rounded-xl bg-gold-soft flex items-center justify-center text-sm">🔊</span>
+            <span
+              className={`w-8 h-8 shrink-0 rounded-xl bg-gold-soft flex items-center justify-center ${w.img ? "text-[19px]" : "text-sm"}`}
+            >
+              {w.img || "🔊"}
+            </span>
             <span className="min-w-0 flex-1 text-[14px] font-extrabold truncate">{w.uz}</span>
             {unknown.has(w.key) && (
               <span className="shrink-0 rounded-full bg-terracotta/10 px-2 py-0.5 text-[10px] font-extrabold text-terracotta">

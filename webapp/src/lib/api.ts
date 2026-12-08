@@ -384,6 +384,8 @@ export interface VocabWord {
   form?: string;
   lessons: string[];
   source: "lesson" | "vocab";
+  /** So'z rasmi (emoji) — faqat aniq tasvirlanadigan so'zlarda, aks holda "" */
+  img?: string;
 }
 
 export interface VocabLevelStat {
@@ -554,6 +556,8 @@ export interface VocabCard {
   root: string;
   pos: string;
   topic: string;
+  /** So'z rasmi (emoji) yoki "" (content/vocab/images.json) */
+  img?: string;
 }
 export type VocabExamType = "ar_uz" | "audio_uz" | "uz_ar";
 export interface VocabExamQ {

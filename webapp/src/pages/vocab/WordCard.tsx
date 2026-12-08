@@ -16,6 +16,11 @@ export default function WordCard({ word }: { word: VocabWord }) {
         className="w-full p-3 text-left active:opacity-70"
       >
         <div className="flex items-center justify-between gap-3">
+          {word.img && (
+            <span aria-hidden className="w-10 h-10 shrink-0 rounded-xl bg-gold-soft flex items-center justify-center text-[22px]">
+              {word.img}
+            </span>
+          )}
           <div className="min-w-0 flex-1">
             <div className="text-[14px] font-extrabold">{word.uz}</div>
             <div className="text-[11px] text-emerald-deep font-bold italic">

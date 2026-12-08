@@ -17,6 +17,8 @@ from config import BASE_DIR
 from services.reference import normalize, vocab_entries
 
 VOCAB_DIR = BASE_DIR / "content" / "vocab"
+# Fleshkarta rasmlari (emoji) — `ar` yozuvi bo'yicha, daraja-daraja to'ldiriladi (bepul: telefon shriftida chiziladi)
+IMAGES_PATH = VOCAB_DIR / "images.json"
 
 LEVELS = ("A0", "A1", "A2", "B1", "B2")
 
@@ -315,6 +317,24 @@ def _index() -> list[tuple[str, int]]:
     ]
 
 
+@lru_cache(maxsize=1)
+def _images() -> dict[str, str]:
+    """content/vocab/images.json — {daraja: {ar: emoji}} → bitta {ar: emoji} lug'ati."""
+    try:
+        data = json.loads(IMAGES_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    out: dict[str, str] = {}
+    for mapping in (data.get("images") or {}).values():
+        out.update(mapping)
+    return out
+
+
+def image_for(ar: str) -> str:
+    """So'z rasmi (emoji) yoki '' — aniq tasvirlanmaydigan so'zlarda rasm yo'q."""
+    return _images().get(ar or "", "")
+
+
 def search(
     q: str = "",
     level: str = "",
@@ -339,7 +359,7 @@ def search(
 
     return {
         "total": len(hits),
-        "items": [words[i] for i in hits[offset : offset + limit]],
+        "items": [{**words[i], "img": image_for(words[i]["ar"])} for i in hits[offset : offset + limit]],
     }
 
 

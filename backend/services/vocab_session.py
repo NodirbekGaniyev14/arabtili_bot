@@ -63,6 +63,7 @@ def public(w: dict) -> dict:
         "root": w.get("root", "") or "",
         "pos": w.get("pos", "") or "",
         "topic": w.get("topic", ""),
+        "img": vocab.image_for(w["ar"]),
     }
 
 
