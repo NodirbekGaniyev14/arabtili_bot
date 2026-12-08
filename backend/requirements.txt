@@ -7,7 +7,7 @@ pydantic-settings>=2.6
 sqlalchemy>=2.0.44
 aiosqlite>=0.20
 anthropic>=0.60
-edge-tts>=6.1
+edge-tts>=7.4.2  # K39: eski versiya Microsoft serveridan 403 oladi (Sec-MS-GEC-Version 2-…)
 pillow>=10.3
 # iPhone HEIC/HEIF suratlari (yozuv tekshiruvi) — bo'lmasa faqat JPG/PNG/WebP
 pillow-heif>=0.20

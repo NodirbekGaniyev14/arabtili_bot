@@ -106,3 +106,27 @@ def test_no_empty_or_latin_audio_text():
 def test_letter_audio_says_its_own_name(name, expected):
     """Harf fayli o'z nomini aytadi — qo'shni harfnikini emas."""
     assert build_audio.collect().get(name) == expected
+
+
+@pytest.mark.parametrize(
+    "text,expected",
+    [
+        ("فَتَحَ", "فَتَحَا"),  # «fataha» — ilgari «fatah» deb o'qilardi (vaqf)
+        ("جَلَسَ", "جَلَسَا"),
+        ("يَكْتُبُ", "يَكْتُبُو"),  # «yaktubu»
+        ("أَنْتِ", "أَنْتِي"),  # «anti»
+        ("كُتُبُ", "كُتُبُ"),  # transliteratsiya «kutub» — unlisiz qoladi
+        ("بابٌ", "بابٌ"),  # tanvin — vaqfda tushadi, o'zgarmaydi
+        ("مَدِينَة", "مَدِينَة"),
+    ],
+)
+def test_final_short_vowel_is_voiced(text, expected):
+    """Ekrandagi transliteratsiya unli bilan tugasa, ovoz ham o'sha unlini aytadi (K39)."""
+    spoken, _ = build_audio.voice_plan(text)
+    assert spoken == expected
+
+
+def test_single_syllable_keeps_short_vowel():
+    """A0 da qisqa/cho'ziq farqi o'rgatiladi — بَ cho'zilmaydi."""
+    spoken, _ = build_audio.voice_plan("بَ")
+    assert spoken == "بَ، بَ"

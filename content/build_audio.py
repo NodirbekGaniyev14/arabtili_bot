@@ -76,15 +76,76 @@ def spoken(text: str) -> str:
     return t.strip()
 
 
+DAMMA = chr(0x064F)
+KASRA = chr(0x0650)
+SHADDA = chr(0x0651)
+_VOWEL_LETTER = {FATHA: "ا", DAMMA: "و", KASRA: "ي"}
+_VOWEL_LATIN = {FATHA: "a", DAMMA: "u", KASRA: "i"}
+
+
+def _norm_translit(tr: str) -> str:
+    return tr.split("(")[0].strip().lower().rstrip(".,!?;:·").strip()
+
+
+def translit_index() -> dict[str, frozenset[str]]:
+    """Kontentdagi har arabcha yozuv → uning transliteratsiyalari (so'z kartalari, dars so'zlari)."""
+    global _TRANSLIT
+    if _TRANSLIT is None:
+        found: dict[str, set[str]] = defaultdict(set)
+
+        def scan(obj):
+            if isinstance(obj, dict):
+                ar, tr = obj.get("ar"), obj.get("translit")
+                if isinstance(ar, str) and isinstance(tr, str) and ar.strip() and tr.strip():
+                    found[ar.strip()].add(_norm_translit(tr))
+                for v in obj.values():
+                    scan(v)
+            elif isinstance(obj, list):
+                for v in obj:
+                    scan(v)
+
+        for f in sorted(CONTENT_DIR.rglob("*.json")):
+            if f.name not in SKIP_FILES:
+                scan(json.loads(f.read_text(encoding="utf-8")))
+        _TRANSLIT = {ar: frozenset(trs) for ar, trs in found.items()}
+    return _TRANSLIT
+
+
+_TRANSLIT: dict[str, frozenset[str]] | None = None
+
+
+def final_vowel(text: str) -> str:
+    """Oxirgi qisqa unlini ovozda aytdirish uchun qo'shiladigan harf («ا/و/ي») yoki "".
+
+    TALAFFUZ (2026-12-08, «فَتَحَ ni 'fatah' deyapti, tepada 'fataha' yozilgan»): ovoz bitta so'zni
+    to'xtash (vaqf) shaklida o'qiydi — oxirgi fatha/damma/kasra tushib qoladi: «fatah», «jalas», «yaktub».
+    Ekrandagi transliteratsiya unli bilan tugasa («fataha», «yaktubu», «huwa»), ovozga cho'ziq unli harfi
+    qo'shiladi — Whisper tekshiruvida «Zahaba», «Jalasa», «Katabta» eshitildi. Faqat bitta so'z; yakka
+    bo'g'in (بَ — A0 da qisqa/cho'ziq farqi o'rgatiladi), ة/ى/ا bilan tugaganlar va transliteratsiyasi
+    unlisiz («kutub») yoki bir xil bo'lmagan so'zlar o'zgarmaydi. Ekrandagi matn o'zgarmaydi."""
+    t = text.strip()
+    if not t or " " in t or t[-1] not in _VOWEL_LETTER or core_letters(t) <= 1:
+        return ""
+    base = t.rstrip("".join(_VOWEL_LETTER) + SHADDA)[-1:]
+    if base in "ةاى":
+        return ""
+    trs = translit_index().get(t)
+    if not trs or not all(tr.endswith(_VOWEL_LATIN[t[-1]]) for tr in trs):
+        return ""
+    return _VOWEL_LETTER[t[-1]]
+
+
 def voice_plan(text: str) -> tuple[str, str]:
     """(aytiladigan matn, tezlik) — qisqa matn sekinroq va takrorlanadi.
 
     Yakka harf/bo'g'in ("بَ") bir marta aytilganda 0.3 sekund chiqadi va
     o'quvchi ulgurmaydi — shuning uchun ikki marta, orasida arabcha vergul
-    (pauza) bilan aytiladi.
+    (pauza) bilan aytiladi. Oxirgi unli — `final_vowel`.
     """
+    extra = final_vowel(text)
     text = spoken(text)
     n = core_letters(text)
+    text += extra
     if n <= 2:
         return f"{text}، {text}", TINY_RATE
     if n <= 4:
