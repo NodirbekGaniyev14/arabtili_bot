@@ -47,6 +47,6 @@ def test_card_and_search_carry_image():
 
 
 def test_first_stage_covers_concrete_words():
-    """1–3-bosqich: A0, A1, A2, B1 — aniq narsalarning ko'pi rasmli (mavhum so'z, fe'l, din tushunchalari — yo'q)."""
-    for level, minimum in (("A0", 70), ("A1", 250), ("A2", 230), ("B1", 190)):
+    """Barcha darajalar: A0–B2 — aniq narsalarning ko'pi rasmli (mavhum so'z, fe'l, din tushunchalari — yo'q)."""
+    for level, minimum in (("A0", 70), ("A1", 250), ("A2", 230), ("B1", 190), ("B2", 110)):
         assert len(DATA["images"].get(level, {})) >= minimum
