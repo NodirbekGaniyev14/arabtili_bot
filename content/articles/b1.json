@@ -1,0 +1,482 @@
+{
+ "level": "B1",
+ "note": "K41 📰 Maqolalar: muqova bepul — emoji (`cover`) + rang (`bg`: sky, sand, mint, rose, violet, sun, night). `sentences` — gap + tarjima; `text_ar` — butun matn (ovoz uchun, build_audio); `glossary.w` — matndagi so'z aynan (bosilganda tarjima); `questions[].a` serverda qoladi, mijozga berilmaydi.",
+ "articles": [
+  {
+   "id": "b1-m1",
+   "title_uz": "Ibn Sino — buyuk tabib",
+   "title_ar": "ابْنُ سِينَا",
+   "cover": "📜🩺",
+   "bg": "rose",
+   "voice": "m",
+   "audio": "art/b1-m1.mp3",
+   "text_ar": "وُلِد ابن سينا قرب بخارى سنة ٩٨٠ للميلاد. كان ذكيًا جدًا، فحفظ القرآن وهو في العاشرة من عمره. ثم درس الطب والفلسفة والرياضيات، وصار طبيبًا مشهورًا وهو شاب. كتب أكثر من مئتي كتاب، وأشهرها كتاب القانون في الطب. وظلّ الأطباء في أوروبا يدرسون هذا الكتاب مئات السنين. ولهذا يُعدّ ابن سينا من أعظم العلماء في التاريخ. وفي أوزبكستان اليوم مدارس ومستشفيات كثيرة تحمل اسمه.",
+   "sentences": [
+    {
+     "ar": "وُلِد ابن سينا قرب بخارى سنة ٩٨٠ للميلاد.",
+     "uz": "Ibn Sino milodiy 980-yilda Buxoro yaqinida tug'ilgan."
+    },
+    {
+     "ar": "كان ذكيًا جدًا، فحفظ القرآن وهو في العاشرة من عمره.",
+     "uz": "U juda zehnli edi: o'n yoshida Qur'onni yod olgan."
+    },
+    {
+     "ar": "ثم درس الطب والفلسفة والرياضيات، وصار طبيبًا مشهورًا وهو شاب.",
+     "uz": "Keyin tibbiyot, falsafa va matematikani o'rganib, yoshligidayoq mashhur tabib bo'ldi."
+    },
+    {
+     "ar": "كتب أكثر من مئتي كتاب، وأشهرها كتاب القانون في الطب.",
+     "uz": "U ikki yuzdan ortiq kitob yozgan, eng mashhuri — «Tib qonunlari»."
+    },
+    {
+     "ar": "وظلّ الأطباء في أوروبا يدرسون هذا الكتاب مئات السنين.",
+     "uz": "Yevropa shifokorlari bu kitobni yuzlab yillar davomida o'rganishgan."
+    },
+    {
+     "ar": "ولهذا يُعدّ ابن سينا من أعظم العلماء في التاريخ.",
+     "uz": "Shu sababli Ibn Sino tarixdagi eng buyuk olimlardan biri hisoblanadi."
+    },
+    {
+     "ar": "وفي أوزبكستان اليوم مدارس ومستشفيات كثيرة تحمل اسمه.",
+     "uz": "Bugun O'zbekistonda uning nomi berilgan ko'plab maktab va kasalxonalar bor."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "وُلِد",
+     "uz": "tug'ilgan"
+    },
+    {
+     "w": "ذكيًا",
+     "uz": "zehnli, aqlli"
+    },
+    {
+     "w": "فحفظ",
+     "uz": "yod oldi"
+    },
+    {
+     "w": "الطب",
+     "uz": "tibbiyot"
+    },
+    {
+     "w": "والفلسفة",
+     "uz": "va falsafa"
+    },
+    {
+     "w": "والرياضيات",
+     "uz": "va matematika"
+    },
+    {
+     "w": "مشهورًا",
+     "uz": "mashhur"
+    },
+    {
+     "w": "وأشهرها",
+     "uz": "eng mashhuri"
+    },
+    {
+     "w": "وظلّ",
+     "uz": "davom etdi"
+    },
+    {
+     "w": "يُعدّ",
+     "uz": "hisoblanadi"
+    },
+    {
+     "w": "أعظم",
+     "uz": "eng buyuk"
+    },
+    {
+     "w": "ومستشفيات",
+     "uz": "va kasalxonalar"
+    },
+    {
+     "w": "تحمل",
+     "uz": "ko'taradi (nomini oladi)"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ibn Sino qayerda tug'ilgan?",
+     "options": [
+      "Buxoro yaqinida",
+      "Samarqandda",
+      "Bag'dodda"
+     ],
+     "a": "Buxoro yaqinida"
+    },
+    {
+     "q_uz": "U Qur'onni necha yoshida yod olgan?",
+     "options": [
+      "O'n yoshida",
+      "Yigirma yoshida",
+      "Besh yoshida"
+     ],
+     "a": "O'n yoshida"
+    },
+    {
+     "q_uz": "Uning eng mashhur kitobi qaysi?",
+     "options": [
+      "Tib qonunlari",
+      "Ming bir kecha",
+      "Shohnoma"
+     ],
+     "a": "Tib qonunlari"
+    }
+   ]
+  },
+  {
+   "id": "b1-m2",
+   "title_uz": "Suv — hayot manbai",
+   "title_ar": "الْمَاءُ",
+   "cover": "💧🌍",
+   "bg": "sky",
+   "voice": "f",
+   "audio": "art/b1-m2.mp3",
+   "text_ar": "الماء أساس الحياة، فلا يعيش إنسان ولا حيوان ولا نبات بدونه. يغطي الماء أكثر من سبعين في المئة من سطح الأرض، لكن الماء العذب قليل جدًا. وفي آسيا الوسطى أصبح نقص الماء مشكلة كبيرة، وقد جفّ جزء كبير من بحر آرال. لذلك يجب أن نحافظ على الماء في حياتنا اليومية. أغلق الصنبور عندما تغسل أسنانك، ولا تترك الماء يجري بلا فائدة. فقطرة واحدة اليوم قد تنقذ حياة غدًا.",
+   "sentences": [
+    {
+     "ar": "الماء أساس الحياة، فلا يعيش إنسان ولا حيوان ولا نبات بدونه.",
+     "uz": "Suv — hayot asosi: usiz na inson, na hayvon, na o'simlik yashay oladi."
+    },
+    {
+     "ar": "يغطي الماء أكثر من سبعين في المئة من سطح الأرض، لكن الماء العذب قليل جدًا.",
+     "uz": "Suv yer yuzasining 70 foizdan ko'prog'ini qoplaydi, lekin chuchuk suv juda kam."
+    },
+    {
+     "ar": "وفي آسيا الوسطى أصبح نقص الماء مشكلة كبيرة، وقد جفّ جزء كبير من بحر آرال.",
+     "uz": "Markaziy Osiyoda suv tanqisligi katta muammoga aylandi: Orol dengizining katta qismi qurib qoldi."
+    },
+    {
+     "ar": "لذلك يجب أن نحافظ على الماء في حياتنا اليومية.",
+     "uz": "Shuning uchun kundalik hayotimizda suvni asrashimiz kerak."
+    },
+    {
+     "ar": "أغلق الصنبور عندما تغسل أسنانك، ولا تترك الماء يجري بلا فائدة.",
+     "uz": "Tish yuvayotganda jo'mrakni yop va suvni behuda oqizma."
+    },
+    {
+     "ar": "فقطرة واحدة اليوم قد تنقذ حياة غدًا.",
+     "uz": "Bugungi bir tomchi ertaga kimningdir hayotini saqlab qolishi mumkin."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "أساس",
+     "uz": "asos"
+    },
+    {
+     "w": "الحياة",
+     "uz": "hayot"
+    },
+    {
+     "w": "نبات",
+     "uz": "o'simlik"
+    },
+    {
+     "w": "بدونه",
+     "uz": "usiz"
+    },
+    {
+     "w": "يغطي",
+     "uz": "qoplaydi"
+    },
+    {
+     "w": "سطح",
+     "uz": "yuza, sirt"
+    },
+    {
+     "w": "العذب",
+     "uz": "chuchuk"
+    },
+    {
+     "w": "نقص",
+     "uz": "tanqislik, kamlik"
+    },
+    {
+     "w": "جفّ",
+     "uz": "qurib qoldi"
+    },
+    {
+     "w": "نحافظ",
+     "uz": "asraymiz"
+    },
+    {
+     "w": "الصنبور",
+     "uz": "jo'mrak"
+    },
+    {
+     "w": "تغسل",
+     "uz": "yuvasan"
+    },
+    {
+     "w": "فقطرة",
+     "uz": "bir tomchi"
+    },
+    {
+     "w": "تنقذ",
+     "uz": "qutqaradi"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Suv yer yuzasining qancha qismini qoplaydi?",
+     "options": [
+      "70 foizdan ko'prog'ini",
+      "Yarmini",
+      "30 foizini"
+     ],
+     "a": "70 foizdan ko'prog'ini"
+    },
+    {
+     "q_uz": "Markaziy Osiyoda qaysi dengiz qurimoqda?",
+     "options": [
+      "Orol",
+      "Kaspiy",
+      "Qora dengiz"
+     ],
+     "a": "Orol"
+    },
+    {
+     "q_uz": "Tish yuvganda nima qilish kerak?",
+     "options": [
+      "Jo'mrakni yopish",
+      "Issiq suv ishlatish",
+      "Suvni oqizib qo'yish"
+     ],
+     "a": "Jo'mrakni yopish"
+    }
+   ]
+  },
+  {
+   "id": "b1-m3",
+   "title_uz": "Buyuk Ipak yo'li",
+   "title_ar": "طَرِيقُ الْحَرِيرِ",
+   "cover": "🐫🏜️",
+   "bg": "sun",
+   "voice": "m",
+   "audio": "art/b1-m3.mp3",
+   "text_ar": "طريق الحرير طريق تجاري قديم ربط الصين بأوروبا. كانت القوافل تحمل الحرير والتوابل والورق من الشرق إلى الغرب. ومرّ هذا الطريق بمدن أوزبكستان مثل سمرقند وبخارى وخيوة. لم ينقل الطريق البضائع فقط، بل نقل الأفكار والعلوم والأديان أيضًا. ولهذا أصبحت مدننا مراكز كبيرة للعلم والتجارة. واليوم يزور السياح هذه المدن ليروا آثار ذلك الزمن الجميل.",
+   "sentences": [
+    {
+     "ar": "طريق الحرير طريق تجاري قديم ربط الصين بأوروبا.",
+     "uz": "Ipak yo'li Xitoyni Yevropa bilan bog'lagan qadimiy savdo yo'lidir."
+    },
+    {
+     "ar": "كانت القوافل تحمل الحرير والتوابل والورق من الشرق إلى الغرب.",
+     "uz": "Karvonlar sharqdan g'arbga ipak, ziravorlar va qog'oz tashirdi."
+    },
+    {
+     "ar": "ومرّ هذا الطريق بمدن أوزبكستان مثل سمرقند وبخارى وخيوة.",
+     "uz": "Bu yo'l O'zbekistonning Samarqand, Buxoro va Xiva kabi shaharlaridan o'tgan."
+    },
+    {
+     "ar": "لم ينقل الطريق البضائع فقط، بل نقل الأفكار والعلوم والأديان أيضًا.",
+     "uz": "Yo'l nafaqat mollarni, balki g'oyalar, ilmlar va dinlarni ham olib o'tgan."
+    },
+    {
+     "ar": "ولهذا أصبحت مدننا مراكز كبيرة للعلم والتجارة.",
+     "uz": "Shu sababli shaharlarimiz ilm va savdoning katta markazlariga aylangan."
+    },
+    {
+     "ar": "واليوم يزور السياح هذه المدن ليروا آثار ذلك الزمن الجميل.",
+     "uz": "Bugun sayyohlar o'sha go'zal davr izlarini ko'rish uchun bu shaharlarga kelishadi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الحرير",
+     "uz": "ipak"
+    },
+    {
+     "w": "تجاري",
+     "uz": "savdo (sifat)"
+    },
+    {
+     "w": "ربط",
+     "uz": "bog'ladi"
+    },
+    {
+     "w": "القوافل",
+     "uz": "karvonlar"
+    },
+    {
+     "w": "والتوابل",
+     "uz": "va ziravorlar"
+    },
+    {
+     "w": "والورق",
+     "uz": "va qog'oz"
+    },
+    {
+     "w": "البضائع",
+     "uz": "mollar, tovarlar"
+    },
+    {
+     "w": "الأفكار",
+     "uz": "g'oyalar"
+    },
+    {
+     "w": "والأديان",
+     "uz": "va dinlar"
+    },
+    {
+     "w": "مراكز",
+     "uz": "markazlar"
+    },
+    {
+     "w": "والتجارة",
+     "uz": "va savdo"
+    },
+    {
+     "w": "آثار",
+     "uz": "izlar, yodgorliklar"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ipak yo'li qaysi hududlarni bog'lagan?",
+     "options": [
+      "Xitoy va Yevropani",
+      "Arabiston va Afrikani",
+      "Hindiston va Rossiyani"
+     ],
+     "a": "Xitoy va Yevropani"
+    },
+    {
+     "q_uz": "Karvonlar nimalarni tashigan?",
+     "options": [
+      "Ipak, ziravor va qog'oz",
+      "Neft va gaz",
+      "Oltin va kumush"
+     ],
+     "a": "Ipak, ziravor va qog'oz"
+    },
+    {
+     "q_uz": "Yo'l mollardan tashqari nimani olib o'tgan?",
+     "options": [
+      "G'oya, ilm va dinlarni",
+      "Faqat odamlarni",
+      "Hech narsani"
+     ],
+     "a": "G'oya, ilm va dinlarni"
+    }
+   ]
+  },
+  {
+   "id": "b1-m4",
+   "title_uz": "Sog'lom uyqu",
+   "title_ar": "النَّوْمُ الصِّحِّيُّ",
+   "cover": "😴🌙",
+   "bg": "night",
+   "voice": "f",
+   "audio": "art/b1-m4.mp3",
+   "text_ar": "يحتاج الإنسان البالغ إلى سبع أو ثماني ساعات من النوم كل ليلة. النوم الجيد يقوي الذاكرة ويساعد الجسم على الراحة. أما قلة النوم فتسبب التعب وضعف التركيز في الدراسة والعمل. ينصح الأطباء بالنوم في وقت ثابت، وبترك الهاتف قبل النوم بساعة. ومن الأفضل ألا نشرب القهوة في المساء. فإذا نمت جيدًا، تعلمت أسرع وعشت بصحة أفضل.",
+   "sentences": [
+    {
+     "ar": "يحتاج الإنسان البالغ إلى سبع أو ثماني ساعات من النوم كل ليلة.",
+     "uz": "Katta yoshdagi odamga har kecha yetti-sakkiz soat uyqu kerak."
+    },
+    {
+     "ar": "النوم الجيد يقوي الذاكرة ويساعد الجسم على الراحة.",
+     "uz": "Yaxshi uyqu xotirani mustahkamlaydi va tanaga dam olishga yordam beradi."
+    },
+    {
+     "ar": "أما قلة النوم فتسبب التعب وضعف التركيز في الدراسة والعمل.",
+     "uz": "Uyqusizlik esa charchoqqa va o'qish-ishda diqqat susayishiga olib keladi."
+    },
+    {
+     "ar": "ينصح الأطباء بالنوم في وقت ثابت، وبترك الهاتف قبل النوم بساعة.",
+     "uz": "Shifokorlar har kuni bir vaqtda uxlashni va uxlashdan bir soat oldin telefonni qo'yishni maslahat beradi."
+    },
+    {
+     "ar": "ومن الأفضل ألا نشرب القهوة في المساء.",
+     "uz": "Kechqurun qahva ichmagan ma'qul."
+    },
+    {
+     "ar": "فإذا نمت جيدًا، تعلمت أسرع وعشت بصحة أفضل.",
+     "uz": "Yaxshi uxlasang, tezroq o'rganasan va sog'lomroq yashaysan."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "البالغ",
+     "uz": "katta yoshli"
+    },
+    {
+     "w": "النوم",
+     "uz": "uyqu"
+    },
+    {
+     "w": "يقوي",
+     "uz": "kuchaytiradi"
+    },
+    {
+     "w": "الذاكرة",
+     "uz": "xotira"
+    },
+    {
+     "w": "الجسم",
+     "uz": "tana"
+    },
+    {
+     "w": "قلة",
+     "uz": "kamlik"
+    },
+    {
+     "w": "فتسبب",
+     "uz": "sabab bo'ladi"
+    },
+    {
+     "w": "التعب",
+     "uz": "charchoq"
+    },
+    {
+     "w": "التركيز",
+     "uz": "diqqat"
+    },
+    {
+     "w": "ينصح",
+     "uz": "maslahat beradi"
+    },
+    {
+     "w": "ثابت",
+     "uz": "doimiy, bir xil"
+    },
+    {
+     "w": "بصحة",
+     "uz": "sog'lik bilan"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Kattalarga necha soat uyqu kerak?",
+     "options": [
+      "Yetti-sakkiz soat",
+      "To'rt-besh soat",
+      "O'n-o'n ikki soat"
+     ],
+     "a": "Yetti-sakkiz soat"
+    },
+    {
+     "q_uz": "Uyqusizlik nimaga olib keladi?",
+     "options": [
+      "Charchoq va diqqat susayishiga",
+      "Ishtaha oshishiga",
+      "Ko'z og'rig'iga"
+     ],
+     "a": "Charchoq va diqqat susayishiga"
+    },
+    {
+     "q_uz": "Shifokorlar uxlashdan oldin nima qilishni maslahat beradi?",
+     "options": [
+      "Bir soat oldin telefonni qo'yishni",
+      "Qahva ichishni",
+      "Ko'p ovqat yeyishni"
+     ],
+     "a": "Bir soat oldin telefonni qo'yishni"
+    }
+   ]
+  }
+ ]
+}

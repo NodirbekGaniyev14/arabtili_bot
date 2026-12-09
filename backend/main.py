@@ -21,6 +21,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
+from api.articles import router as articles_router
 from api.exam import router as exam_router
 from api.lugat import router as lugat_router
 from api.battle import router as battle_router
@@ -249,6 +250,7 @@ async def cache_headers(request, call_next):
 app.include_router(api_router)
 app.include_router(lugat_router)  # K24 Lug'at 2.0: /api/vocab/levels|topics|session
 app.include_router(battle_router)  # K25 Oktagon: /ws/battle + /api/battle/*
+app.include_router(articles_router)  # K41 📰 Maqolalar: /api/v2/articles (v2 dan oldin — /{id} to'qnashmasin)
 app.include_router(api_v2_router)
 app.include_router(exam_router)
 app.include_router(pay_router)

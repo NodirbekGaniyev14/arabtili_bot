@@ -1,0 +1,358 @@
+{
+ "level": "A0",
+ "note": "K41 📰 Maqolalar: muqova bepul — emoji (`cover`) + rang (`bg`: sky, sand, mint, rose, violet, sun, night). `sentences` — gap + tarjima; `text_ar` — butun matn (ovoz uchun, build_audio); `glossary.w` — matndagi so'z aynan (bosilganda tarjima); `questions[].a` serverda qoladi, mijozga berilmaydi.",
+ "articles": [
+  {
+   "id": "a0-m1",
+   "title_uz": "Salom, men Ahmadman",
+   "title_ar": "أَنَا أَحْمَدُ",
+   "cover": "👋🙂",
+   "bg": "sky",
+   "voice": "m",
+   "audio": "art/a0-m1.mp3",
+   "text_ar": "السَّلَامُ عَلَيْكُمْ! أَنَا أَحْمَدُ. أَنَا مِنْ أُوزْبَكِسْتَانَ. أَنَا طَالِبٌ. شُكْرًا!",
+   "sentences": [
+    {
+     "ar": "السَّلَامُ عَلَيْكُمْ!",
+     "uz": "Assalomu alaykum!"
+    },
+    {
+     "ar": "أَنَا أَحْمَدُ.",
+     "uz": "Men Ahmadman."
+    },
+    {
+     "ar": "أَنَا مِنْ أُوزْبَكِسْتَانَ.",
+     "uz": "Men O'zbekistondanman."
+    },
+    {
+     "ar": "أَنَا طَالِبٌ.",
+     "uz": "Men talabaman."
+    },
+    {
+     "ar": "شُكْرًا!",
+     "uz": "Rahmat!"
+    }
+   ],
+   "glossary": [
+    {
+     "w": "السَّلَامُ",
+     "uz": "salom, tinchlik"
+    },
+    {
+     "w": "أَحْمَدُ",
+     "uz": "Ahmad (ism)"
+    },
+    {
+     "w": "أُوزْبَكِسْتَانَ",
+     "uz": "O'zbekiston"
+    },
+    {
+     "w": "طَالِبٌ",
+     "uz": "talaba"
+    },
+    {
+     "w": "شُكْرًا",
+     "uz": "rahmat"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ahmad qayerdan?",
+     "options": [
+      "O'zbekistondan",
+      "Misrdan",
+      "Makkadan"
+     ],
+     "a": "O'zbekistondan"
+    },
+    {
+     "q_uz": "Ahmad kim?",
+     "options": [
+      "Talaba",
+      "O'qituvchi",
+      "Shifokor"
+     ],
+     "a": "Talaba"
+    },
+    {
+     "q_uz": "Matn qanday boshlanadi?",
+     "options": [
+      "Salom bilan",
+      "Rahmat bilan",
+      "Savol bilan"
+     ],
+     "a": "Salom bilan"
+    }
+   ]
+  },
+  {
+   "id": "a0-m2",
+   "title_uz": "Bizning uy",
+   "title_ar": "البَيْتُ",
+   "cover": "🏠🚪",
+   "bg": "sand",
+   "voice": "f",
+   "audio": "art/a0-m2.mp3",
+   "text_ar": "هَذَا بَيْتٌ. الْبَيْتُ كَبِيرٌ. هَذَا بَابٌ. فِي الْبَيْتِ أَبٌ وَأُمٌّ وَوَلَدٌ. وَالْوَلَدُ صَغِيرٌ.",
+   "sentences": [
+    {
+     "ar": "هَذَا بَيْتٌ.",
+     "uz": "Bu uy."
+    },
+    {
+     "ar": "الْبَيْتُ كَبِيرٌ.",
+     "uz": "Uy katta."
+    },
+    {
+     "ar": "هَذَا بَابٌ.",
+     "uz": "Bu eshik."
+    },
+    {
+     "ar": "فِي الْبَيْتِ أَبٌ وَأُمٌّ وَوَلَدٌ.",
+     "uz": "Uyda ota, ona va bola bor."
+    },
+    {
+     "ar": "وَالْوَلَدُ صَغِيرٌ.",
+     "uz": "Bola esa kichkina."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "بَيْتٌ",
+     "uz": "uy"
+    },
+    {
+     "w": "كَبِيرٌ",
+     "uz": "katta"
+    },
+    {
+     "w": "بَابٌ",
+     "uz": "eshik"
+    },
+    {
+     "w": "أَبٌ",
+     "uz": "ota"
+    },
+    {
+     "w": "وَأُمٌّ",
+     "uz": "va ona"
+    },
+    {
+     "w": "وَوَلَدٌ",
+     "uz": "va bola"
+    },
+    {
+     "w": "صَغِيرٌ",
+     "uz": "kichkina"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Uy qanday?",
+     "options": [
+      "Katta",
+      "Kichkina",
+      "Eski"
+     ],
+     "a": "Katta"
+    },
+    {
+     "q_uz": "Uyda kimlar bor?",
+     "options": [
+      "Ota, ona va bola",
+      "Faqat ota",
+      "Bobo va buvi"
+     ],
+     "a": "Ota, ona va bola"
+    },
+    {
+     "q_uz": "Bola qanday?",
+     "options": [
+      "Kichkina",
+      "Katta",
+      "Kasal"
+     ],
+     "a": "Kichkina"
+    }
+   ]
+  },
+  {
+   "id": "a0-m3",
+   "title_uz": "Sumkada nima bor?",
+   "title_ar": "مَا فِي الْحَقِيبَةِ؟",
+   "cover": "🎒📚✏️",
+   "bg": "mint",
+   "voice": "m",
+   "audio": "art/a0-m3.mp3",
+   "text_ar": "مَا فِي الْحَقِيبَةِ؟ فِي الْحَقِيبَةِ كِتَابٌ وَقَلَمٌ. الْكِتَابُ كَبِيرٌ. وَالْقَلَمُ جَدِيدٌ. أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ.",
+   "sentences": [
+    {
+     "ar": "مَا فِي الْحَقِيبَةِ؟",
+     "uz": "Sumkada nima bor?"
+    },
+    {
+     "ar": "فِي الْحَقِيبَةِ كِتَابٌ وَقَلَمٌ.",
+     "uz": "Sumkada kitob va qalam bor."
+    },
+    {
+     "ar": "الْكِتَابُ كَبِيرٌ.",
+     "uz": "Kitob katta."
+    },
+    {
+     "ar": "وَالْقَلَمُ جَدِيدٌ.",
+     "uz": "Qalam esa yangi."
+    },
+    {
+     "ar": "أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ.",
+     "uz": "Men maktabga boryapman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الْحَقِيبَةِ",
+     "uz": "sumka"
+    },
+    {
+     "w": "كِتَابٌ",
+     "uz": "kitob"
+    },
+    {
+     "w": "وَقَلَمٌ",
+     "uz": "va qalam"
+    },
+    {
+     "w": "جَدِيدٌ",
+     "uz": "yangi"
+    },
+    {
+     "w": "أَذْهَبُ",
+     "uz": "boraman"
+    },
+    {
+     "w": "الْمَدْرَسَةِ",
+     "uz": "maktab"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Sumkada nimalar bor?",
+     "options": [
+      "Kitob va qalam",
+      "Non va suv",
+      "Kalit va telefon"
+     ],
+     "a": "Kitob va qalam"
+    },
+    {
+     "q_uz": "Qalam qanday?",
+     "options": [
+      "Yangi",
+      "Eski",
+      "Katta"
+     ],
+     "a": "Yangi"
+    },
+    {
+     "q_uz": "U qayerga ketyapti?",
+     "options": [
+      "Maktabga",
+      "Bozorga",
+      "Uyga"
+     ],
+     "a": "Maktabga"
+    }
+   ]
+  },
+  {
+   "id": "a0-m4",
+   "title_uz": "Xayrli tong!",
+   "title_ar": "صَبَاحُ الْخَيْرِ",
+   "cover": "🌅☀️",
+   "bg": "sun",
+   "voice": "f",
+   "audio": "art/a0-m4.mp3",
+   "text_ar": "صَبَاحُ الْخَيْرِ! الشَّمْسُ كَبِيرَةٌ. الْأُمُّ فِي الْبَيْتِ. عَلَى الطَّاوِلَةِ خُبْزٌ وَمَاءٌ. الْوَلَدُ سَعِيدٌ.",
+   "sentences": [
+    {
+     "ar": "صَبَاحُ الْخَيْرِ!",
+     "uz": "Xayrli tong!"
+    },
+    {
+     "ar": "الشَّمْسُ كَبِيرَةٌ.",
+     "uz": "Quyosh katta."
+    },
+    {
+     "ar": "الْأُمُّ فِي الْبَيْتِ.",
+     "uz": "Ona uyda."
+    },
+    {
+     "ar": "عَلَى الطَّاوِلَةِ خُبْزٌ وَمَاءٌ.",
+     "uz": "Stol ustida non va suv bor."
+    },
+    {
+     "ar": "الْوَلَدُ سَعِيدٌ.",
+     "uz": "Bola xursand."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "صَبَاحُ",
+     "uz": "tong"
+    },
+    {
+     "w": "الْخَيْرِ",
+     "uz": "yaxshilik"
+    },
+    {
+     "w": "الشَّمْسُ",
+     "uz": "quyosh"
+    },
+    {
+     "w": "الطَّاوِلَةِ",
+     "uz": "stol"
+    },
+    {
+     "w": "خُبْزٌ",
+     "uz": "non"
+    },
+    {
+     "w": "وَمَاءٌ",
+     "uz": "va suv"
+    },
+    {
+     "w": "سَعِيدٌ",
+     "uz": "xursand, baxtli"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Matn qaysi vaqt haqida?",
+     "options": [
+      "Tong",
+      "Kech",
+      "Tun"
+     ],
+     "a": "Tong"
+    },
+    {
+     "q_uz": "Stol ustida nima bor?",
+     "options": [
+      "Non va suv",
+      "Kitob va qalam",
+      "Choy"
+     ],
+     "a": "Non va suv"
+    },
+    {
+     "q_uz": "Bola qanday?",
+     "options": [
+      "Xursand",
+      "Xafa",
+      "Charchagan"
+     ],
+     "a": "Xursand"
+    }
+   ]
+  }
+ ]
+}

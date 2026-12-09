@@ -1,0 +1,538 @@
+{
+ "level": "B2",
+ "note": "K41 📰 Maqolalar: muqova bepul — emoji (`cover`) + rang (`bg`: sky, sand, mint, rose, violet, sun, night). `sentences` — gap + tarjima; `text_ar` — butun matn (ovoz uchun, build_audio); `glossary.w` — matndagi so'z aynan (bosilganda tarjima); `questions[].a` serverda qoladi, mijozga berilmaydi.",
+ "articles": [
+  {
+   "id": "b2-m1",
+   "title_uz": "Sun'iy intellekt va til o'rganish",
+   "title_ar": "الذَّكَاءُ الاصْطِنَاعِيُّ",
+   "cover": "🤖💬",
+   "bg": "violet",
+   "voice": "m",
+   "audio": "art/b2-m1.mp3",
+   "text_ar": "أصبح الذكاء الاصطناعي جزءًا من حياتنا اليومية، من الهواتف إلى السيارات. وفي مجال تعليم اللغات، فتح هذا التطور أبوابًا لم تكن موجودة من قبل. فبإمكان الطالب اليوم أن يتحدث مع معلم رقمي في أي وقت، وأن يحصل على تصحيح فوري لأخطائه. غير أن الخبراء يحذرون من الاعتماد الكامل على هذه الأدوات. فاللغة ليست كلمات وقواعد فحسب، بل هي ثقافة وتواصل بين البشر. ولذلك يرى كثير من المعلمين أن أفضل طريقة هي الجمع بين التقنية الحديثة والتفاعل الحقيقي مع الناطقين باللغة. فالآلة تساعدك على التدريب، لكن الإنسان هو الذي يعلمك روح اللغة.",
+   "sentences": [
+    {
+     "ar": "أصبح الذكاء الاصطناعي جزءًا من حياتنا اليومية، من الهواتف إلى السيارات.",
+     "uz": "Sun'iy intellekt telefonlardan avtomobillargacha kundalik hayotimizning bir qismiga aylandi."
+    },
+    {
+     "ar": "وفي مجال تعليم اللغات، فتح هذا التطور أبوابًا لم تكن موجودة من قبل.",
+     "uz": "Til o'qitish sohasida bu taraqqiyot avval bo'lmagan eshiklarni ochdi."
+    },
+    {
+     "ar": "فبإمكان الطالب اليوم أن يتحدث مع معلم رقمي في أي وقت، وأن يحصل على تصحيح فوري لأخطائه.",
+     "uz": "Bugun talaba istalgan vaqtda raqamli o'qituvchi bilan gaplasha va xatolarini darhol tuzattira oladi."
+    },
+    {
+     "ar": "غير أن الخبراء يحذرون من الاعتماد الكامل على هذه الأدوات.",
+     "uz": "Biroq mutaxassislar bu vositalarga to'liq tayanib qolishdan ogohlantiradi."
+    },
+    {
+     "ar": "فاللغة ليست كلمات وقواعد فحسب، بل هي ثقافة وتواصل بين البشر.",
+     "uz": "Chunki til faqat so'z va qoidalar emas, balki madaniyat va insonlar orasidagi muloqotdir."
+    },
+    {
+     "ar": "ولذلك يرى كثير من المعلمين أن أفضل طريقة هي الجمع بين التقنية الحديثة والتفاعل الحقيقي مع الناطقين باللغة.",
+     "uz": "Shu bois ko'p o'qituvchilar eng yaxshi yo'l — zamonaviy texnologiyani til egalari bilan jonli muloqotga qo'shish, deb hisoblaydi."
+    },
+    {
+     "ar": "فالآلة تساعدك على التدريب، لكن الإنسان هو الذي يعلمك روح اللغة.",
+     "uz": "Mashina mashq qilishga yordam beradi, lekin tilning ruhini sizga inson o'rgatadi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الذكاء",
+     "uz": "intellekt, aql"
+    },
+    {
+     "w": "الاصطناعي",
+     "uz": "sun'iy"
+    },
+    {
+     "w": "مجال",
+     "uz": "soha"
+    },
+    {
+     "w": "التطور",
+     "uz": "taraqqiyot"
+    },
+    {
+     "w": "رقمي",
+     "uz": "raqamli"
+    },
+    {
+     "w": "تصحيح",
+     "uz": "tuzatish"
+    },
+    {
+     "w": "فوري",
+     "uz": "darhol, tezkor"
+    },
+    {
+     "w": "يحذرون",
+     "uz": "ogohlantiradi"
+    },
+    {
+     "w": "الاعتماد",
+     "uz": "tayanish"
+    },
+    {
+     "w": "الأدوات",
+     "uz": "vositalar"
+    },
+    {
+     "w": "فحسب",
+     "uz": "faqat"
+    },
+    {
+     "w": "ثقافة",
+     "uz": "madaniyat"
+    },
+    {
+     "w": "والتفاعل",
+     "uz": "va o'zaro muloqot"
+    },
+    {
+     "w": "الناطقين",
+     "uz": "so'zlashuvchilar (til egalari)"
+    },
+    {
+     "w": "روح",
+     "uz": "ruh"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Sun'iy intellekt talabaga nima beradi?",
+     "options": [
+      "Istalgan vaqtda suhbat va darhol tuzatish",
+      "Bepul diplom",
+      "Tayyor uy vazifasi"
+     ],
+     "a": "Istalgan vaqtda suhbat va darhol tuzatish"
+    },
+    {
+     "q_uz": "Mutaxassislar nimadan ogohlantiradi?",
+     "options": [
+      "Vositalarga to'liq tayanishdan",
+      "Telefonni ko'p ishlatishdan",
+      "Kitob o'qishdan"
+     ],
+     "a": "Vositalarga to'liq tayanishdan"
+    },
+    {
+     "q_uz": "Muallifga ko'ra eng yaxshi yo'l qaysi?",
+     "options": [
+      "Texnologiya + til egalari bilan jonli muloqot",
+      "Faqat sun'iy intellekt",
+      "Faqat kitoblar"
+     ],
+     "a": "Texnologiya + til egalari bilan jonli muloqot"
+    }
+   ]
+  },
+  {
+   "id": "b2-m2",
+   "title_uz": "Toshkent metrosi",
+   "title_ar": "مِتْرُو طَشْقَنْدَ",
+   "cover": "🚇✨",
+   "bg": "night",
+   "voice": "f",
+   "audio": "art/b2-m2.mp3",
+   "text_ar": "افتُتح مترو طشقند سنة ١٩٧٧، وكان أول مترو في آسيا الوسطى. ويشتهر هذا المترو بمحطاته التي تشبه القصور، فلكل محطة تصميم خاص يعكس تاريخ البلاد وثقافتها. ففي محطة رواد الفضاء مثلًا، تزيّن الجدران صور رواد الفضاء والكواكب. ولم يكن التصوير مسموحًا داخل المترو لسنوات طويلة، لأنه كان يُعدّ منشأة عسكرية مهمة. لكن السلطات سمحت بالتصوير سنة ٢٠١٨، فصار السياح يلتقطون الصور بحرية. واليوم ينقل المترو مئات الآلاف من الركاب يوميًا بأجرة رخيصة نسبيًا. فهو ليس وسيلة نقل فحسب، بل متحف حقيقي تحت الأرض.",
+   "sentences": [
+    {
+     "ar": "افتُتح مترو طشقند سنة ١٩٧٧، وكان أول مترو في آسيا الوسطى.",
+     "uz": "Toshkent metrosi 1977-yilda ochilgan va Markaziy Osiyodagi birinchi metro bo'lgan."
+    },
+    {
+     "ar": "ويشتهر هذا المترو بمحطاته التي تشبه القصور، فلكل محطة تصميم خاص يعكس تاريخ البلاد وثقافتها.",
+     "uz": "Bu metro saroylarga o'xshash bekatlari bilan mashhur: har bekatning mamlakat tarixi va madaniyatini aks ettiruvchi o'z bezagi bor."
+    },
+    {
+     "ar": "ففي محطة رواد الفضاء مثلًا، تزيّن الجدران صور رواد الفضاء والكواكب.",
+     "uz": "Masalan, «Kosmonavtlar» bekatida devorlarni kosmonavtlar va sayyoralar tasvirlari bezaydi."
+    },
+    {
+     "ar": "ولم يكن التصوير مسموحًا داخل المترو لسنوات طويلة، لأنه كان يُعدّ منشأة عسكرية مهمة.",
+     "uz": "Uzoq yillar metro ichida suratga olish taqiqlangan edi, chunki u muhim harbiy inshoot hisoblangan."
+    },
+    {
+     "ar": "لكن السلطات سمحت بالتصوير سنة ٢٠١٨، فصار السياح يلتقطون الصور بحرية.",
+     "uz": "Lekin 2018-yilda rasmiylar suratga olishga ruxsat berdi va sayyohlar erkin suratga ola boshladi."
+    },
+    {
+     "ar": "واليوم ينقل المترو مئات الآلاف من الركاب يوميًا بأجرة رخيصة نسبيًا.",
+     "uz": "Bugun metro har kuni yuz minglab yo'lovchini nisbatan arzon narxda tashiydi."
+    },
+    {
+     "ar": "فهو ليس وسيلة نقل فحسب، بل متحف حقيقي تحت الأرض.",
+     "uz": "U shunchaki transport emas, balki yer ostidagi haqiqiy muzeydir."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "افتُتح",
+     "uz": "ochildi"
+    },
+    {
+     "w": "ويشتهر",
+     "uz": "va mashhur"
+    },
+    {
+     "w": "بمحطاته",
+     "uz": "bekatlari bilan"
+    },
+    {
+     "w": "القصور",
+     "uz": "saroylar"
+    },
+    {
+     "w": "تصميم",
+     "uz": "dizayn, bezak"
+    },
+    {
+     "w": "يعكس",
+     "uz": "aks ettiradi"
+    },
+    {
+     "w": "رواد",
+     "uz": "kashshoflar (رواد الفضاء — kosmonavtlar)"
+    },
+    {
+     "w": "الفضاء",
+     "uz": "koinot"
+    },
+    {
+     "w": "والكواكب",
+     "uz": "va sayyoralar"
+    },
+    {
+     "w": "التصوير",
+     "uz": "suratga olish"
+    },
+    {
+     "w": "منشأة",
+     "uz": "inshoot"
+    },
+    {
+     "w": "عسكرية",
+     "uz": "harbiy"
+    },
+    {
+     "w": "السلطات",
+     "uz": "rasmiylar, hukumat"
+    },
+    {
+     "w": "يلتقطون",
+     "uz": "(surat) olishadi"
+    },
+    {
+     "w": "الركاب",
+     "uz": "yo'lovchilar"
+    },
+    {
+     "w": "نسبيًا",
+     "uz": "nisbatan"
+    },
+    {
+     "w": "متحف",
+     "uz": "muzey"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Toshkent metrosi qachon ochilgan?",
+     "options": [
+      "1977-yilda",
+      "1991-yilda",
+      "2018-yilda"
+     ],
+     "a": "1977-yilda"
+    },
+    {
+     "q_uz": "Nega uzoq yillar suratga olish taqiqlangan?",
+     "options": [
+      "Harbiy inshoot hisoblangan",
+      "Bekatlar qorong'i edi",
+      "Yo'lovchilar ko'p edi"
+     ],
+     "a": "Harbiy inshoot hisoblangan"
+    },
+    {
+     "q_uz": "Muallif metroni nimaga o'xshatadi?",
+     "options": [
+      "Yer ostidagi muzeyga",
+      "Bozorga",
+      "Kutubxonaga"
+     ],
+     "a": "Yer ostidagi muzeyga"
+    }
+   ]
+  },
+  {
+   "id": "b2-m3",
+   "title_uz": "Al-Xorazmiy — algebra otasi",
+   "title_ar": "الْخُوَارِزْمِيُّ",
+   "cover": "🔢📐",
+   "bg": "sand",
+   "voice": "m",
+   "audio": "art/b2-m3.mp3",
+   "text_ar": "وُلِد محمد بن موسى الخوارزمي في إقليم خوارزم نحو سنة ٧٨٠ للميلاد. ثم انتقل إلى بغداد، وعمل في بيت الحكمة الذي كان أكبر مركز علمي في عصره. ألّف الخوارزمي كتابًا في الحساب سمّاه الجبر والمقابلة، ومن عنوانه جاءت كلمة الجبر التي تستخدمها لغات العالم اليوم. كما أن كلمة الخوارزمية، أي الطريقة المنظمة لحل المسائل، مأخوذة من اسمه. وقد تُرجمت كتبه إلى اللاتينية، فتعرّف الأوروبيون من خلالها على الأرقام الهندية والصفر. ولذلك يقال إن كل حاسوب اليوم يحمل شيئًا من أفكار الخوارزمي.",
+   "sentences": [
+    {
+     "ar": "وُلِد محمد بن موسى الخوارزمي في إقليم خوارزم نحو سنة ٧٨٠ للميلاد.",
+     "uz": "Muhammad ibn Muso al-Xorazmiy taxminan milodiy 780-yilda Xorazm o'lkasida tug'ilgan."
+    },
+    {
+     "ar": "ثم انتقل إلى بغداد، وعمل في بيت الحكمة الذي كان أكبر مركز علمي في عصره.",
+     "uz": "Keyin Bag'dodga ko'chib, o'z davrining eng katta ilmiy markazi — Bayt ul-hikmada ishlagan."
+    },
+    {
+     "ar": "ألّف الخوارزمي كتابًا في الحساب سمّاه الجبر والمقابلة، ومن عنوانه جاءت كلمة الجبر التي تستخدمها لغات العالم اليوم.",
+     "uz": "Al-Xorazmiy «al-Jabr val-muqobala» nomli hisob kitobini yozgan; jahon tillari bugun ishlatadigan «algebra» so'zi shu nomdan kelib chiqqan."
+    },
+    {
+     "ar": "كما أن كلمة الخوارزمية، أي الطريقة المنظمة لحل المسائل، مأخوذة من اسمه.",
+     "uz": "«Algoritm» so'zi — masalalarni yechishning tartibli usuli — ham uning nomidan olingan."
+    },
+    {
+     "ar": "وقد تُرجمت كتبه إلى اللاتينية، فتعرّف الأوروبيون من خلالها على الأرقام الهندية والصفر.",
+     "uz": "Uning kitoblari lotin tiliga tarjima qilingan va yevropaliklar ular orqali hind raqamlari va nol bilan tanishgan."
+    },
+    {
+     "ar": "ولذلك يقال إن كل حاسوب اليوم يحمل شيئًا من أفكار الخوارزمي.",
+     "uz": "Shu bois bugungi har bir kompyuterda al-Xorazmiy g'oyalaridan nimadir bor, deyishadi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "إقليم",
+     "uz": "o'lka, viloyat"
+    },
+    {
+     "w": "انتقل",
+     "uz": "ko'chdi"
+    },
+    {
+     "w": "الحكمة",
+     "uz": "hikmat"
+    },
+    {
+     "w": "عصره",
+     "uz": "uning davri"
+    },
+    {
+     "w": "ألّف",
+     "uz": "yozdi, ta'lif qildi"
+    },
+    {
+     "w": "الحساب",
+     "uz": "hisob"
+    },
+    {
+     "w": "عنوانه",
+     "uz": "uning nomi (sarlavhasi)"
+    },
+    {
+     "w": "الخوارزمية",
+     "uz": "algoritm"
+    },
+    {
+     "w": "المنظمة",
+     "uz": "tartibli"
+    },
+    {
+     "w": "المسائل",
+     "uz": "masalalar"
+    },
+    {
+     "w": "تُرجمت",
+     "uz": "tarjima qilindi"
+    },
+    {
+     "w": "اللاتينية",
+     "uz": "lotin tili"
+    },
+    {
+     "w": "الأرقام",
+     "uz": "raqamlar"
+    },
+    {
+     "w": "والصفر",
+     "uz": "va nol"
+    },
+    {
+     "w": "حاسوب",
+     "uz": "kompyuter"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Al-Xorazmiy Bag'dodda qayerda ishlagan?",
+     "options": [
+      "Bayt ul-hikmada",
+      "Masjidda",
+      "Bozorda"
+     ],
+     "a": "Bayt ul-hikmada"
+    },
+    {
+     "q_uz": "Qaysi so'z uning NOMIDAN kelib chiqqan?",
+     "options": [
+      "Algoritm",
+      "Algebra",
+      "Arifmetika"
+     ],
+     "a": "Algoritm"
+    },
+    {
+     "q_uz": "Yevropaliklar uning kitoblari orqali nima bilan tanishgan?",
+     "options": [
+      "Hind raqamlari va nol",
+      "Qog'oz",
+      "Kompas"
+     ],
+     "a": "Hind raqamlari va nol"
+    }
+   ]
+  },
+  {
+   "id": "b2-m4",
+   "title_uz": "Shahar yoki qishloq?",
+   "title_ar": "الْمَدِينَةُ أَمِ الْقَرْيَةُ؟",
+   "cover": "🏙️🌾",
+   "bg": "mint",
+   "voice": "f",
+   "audio": "art/b2-m4.mp3",
+   "text_ar": "يفضّل كثير من الشباب اليوم الانتقال من القرى إلى المدن الكبيرة. ففي المدينة فرص عمل أكثر، وجامعات أفضل، وخدمات طبية حديثة. غير أن الحياة في المدينة لها ثمنها: فالإيجار مرتفع، والزحام شديد، والهواء ملوّث. أما القرية فتتميز بالهدوء والطبيعة الجميلة والعلاقات القوية بين الجيران. لكن فرص العمل فيها محدودة، وقد يضطر الشاب إلى السفر بعيدًا ليكسب رزقه. ومع انتشار العمل عن بعد، بدأ بعض الناس يعودون إلى قراهم ويعملون عبر الإنترنت. فربما يجمع المستقبل بين مزايا المدينة وهدوء القرية.",
+   "sentences": [
+    {
+     "ar": "يفضّل كثير من الشباب اليوم الانتقال من القرى إلى المدن الكبيرة.",
+     "uz": "Bugun ko'plab yoshlar qishloqdan katta shaharlarga ko'chishni afzal ko'radi."
+    },
+    {
+     "ar": "ففي المدينة فرص عمل أكثر، وجامعات أفضل، وخدمات طبية حديثة.",
+     "uz": "Chunki shaharda ish imkoniyatlari ko'proq, universitetlar yaxshiroq, tibbiy xizmatlar zamonaviy."
+    },
+    {
+     "ar": "غير أن الحياة في المدينة لها ثمنها: فالإيجار مرتفع، والزحام شديد، والهواء ملوّث.",
+     "uz": "Biroq shahar hayotining o'z narxi bor: ijara qimmat, tirbandlik kuchli, havo iflos."
+    },
+    {
+     "ar": "أما القرية فتتميز بالهدوء والطبيعة الجميلة والعلاقات القوية بين الجيران.",
+     "uz": "Qishloq esa sokinlik, go'zal tabiat va qo'shnilar orasidagi mustahkam aloqalar bilan ajralib turadi."
+    },
+    {
+     "ar": "لكن فرص العمل فيها محدودة، وقد يضطر الشاب إلى السفر بعيدًا ليكسب رزقه.",
+     "uz": "Lekin u yerda ish imkoniyatlari cheklangan va yigit rizq topish uchun uzoqqa ketishga majbur bo'lishi mumkin."
+    },
+    {
+     "ar": "ومع انتشار العمل عن بعد، بدأ بعض الناس يعودون إلى قراهم ويعملون عبر الإنترنت.",
+     "uz": "Masofaviy ish tarqalishi bilan ba'zi odamlar qishloqlariga qaytib, internet orqali ishlay boshladi."
+    },
+    {
+     "ar": "فربما يجمع المستقبل بين مزايا المدينة وهدوء القرية.",
+     "uz": "Balki kelajak shahar afzalliklarini qishloq sokinligi bilan birlashtirar."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "يفضّل",
+     "uz": "afzal ko'radi"
+    },
+    {
+     "w": "الانتقال",
+     "uz": "ko'chish"
+    },
+    {
+     "w": "فرص",
+     "uz": "imkoniyatlar"
+    },
+    {
+     "w": "وخدمات",
+     "uz": "va xizmatlar"
+    },
+    {
+     "w": "فالإيجار",
+     "uz": "ijara esa"
+    },
+    {
+     "w": "مرتفع",
+     "uz": "baland, qimmat"
+    },
+    {
+     "w": "والزحام",
+     "uz": "va tirbandlik"
+    },
+    {
+     "w": "ملوّث",
+     "uz": "ifloslangan"
+    },
+    {
+     "w": "فتتميز",
+     "uz": "ajralib turadi"
+    },
+    {
+     "w": "بالهدوء",
+     "uz": "sokinlik bilan"
+    },
+    {
+     "w": "والعلاقات",
+     "uz": "va aloqalar"
+    },
+    {
+     "w": "محدودة",
+     "uz": "cheklangan"
+    },
+    {
+     "w": "يضطر",
+     "uz": "majbur bo'ladi"
+    },
+    {
+     "w": "رزقه",
+     "uz": "rizqi"
+    },
+    {
+     "w": "انتشار",
+     "uz": "tarqalish"
+    },
+    {
+     "w": "مزايا",
+     "uz": "afzalliklar"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Yoshlar nega shaharga ko'chadi?",
+     "options": [
+      "Ish, o'qish va tibbiyot yaxshiroq",
+      "Havo toza",
+      "Ijara arzon"
+     ],
+     "a": "Ish, o'qish va tibbiyot yaxshiroq"
+    },
+    {
+     "q_uz": "Shahar hayotining kamchiligi nima?",
+     "options": [
+      "Qimmat ijara, tirbandlik, iflos havo",
+      "Ish yo'qligi",
+      "Haddan tashqari sokinlik"
+     ],
+     "a": "Qimmat ijara, tirbandlik, iflos havo"
+    },
+    {
+     "q_uz": "Ba'zi odamlar nega qishloqqa qaytmoqda?",
+     "options": [
+      "Masofaviy ish tufayli",
+      "Shahar yopilgani uchun",
+      "Yer arzonlagani uchun"
+     ],
+     "a": "Masofaviy ish tufayli"
+    }
+   ]
+  }
+ ]
+}

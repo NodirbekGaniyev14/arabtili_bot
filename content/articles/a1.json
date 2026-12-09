@@ -1,0 +1,410 @@
+{
+ "level": "A1",
+ "note": "K41 📰 Maqolalar: muqova bepul — emoji (`cover`) + rang (`bg`: sky, sand, mint, rose, violet, sun, night). `sentences` — gap + tarjima; `text_ar` — butun matn (ovoz uchun, build_audio); `glossary.w` — matndagi so'z aynan (bosilganda tarjima); `questions[].a` serverda qoladi, mijozga berilmaydi.",
+ "articles": [
+  {
+   "id": "a1-m1",
+   "title_uz": "Bizning oila",
+   "title_ar": "عَائِلَتِي",
+   "cover": "👪🏡",
+   "bg": "rose",
+   "voice": "f",
+   "audio": "art/a1-m1.mp3",
+   "text_ar": "اسْمِي مَرْيَمُ، وَعَائِلَتِي كَبِيرَةٌ. أَبِي مُهَنْدِسٌ، وَأُمِّي مُدَرِّسَةٌ. لِي أَخٌ كَبِيرٌ وَأُخْتٌ صَغِيرَةٌ. أَخِي طَالِبٌ فِي الْجَامِعَةِ. جَدِّي وَجَدَّتِي يَسْكُنَانِ مَعَنَا. أَنَا أُحِبُّ عَائِلَتِي كَثِيرًا.",
+   "sentences": [
+    {
+     "ar": "اسْمِي مَرْيَمُ، وَعَائِلَتِي كَبِيرَةٌ.",
+     "uz": "Ismim Maryam, oilam katta."
+    },
+    {
+     "ar": "أَبِي مُهَنْدِسٌ، وَأُمِّي مُدَرِّسَةٌ.",
+     "uz": "Otam muhandis, onam o'qituvchi."
+    },
+    {
+     "ar": "لِي أَخٌ كَبِيرٌ وَأُخْتٌ صَغِيرَةٌ.",
+     "uz": "Bitta akam va bitta singlim bor."
+    },
+    {
+     "ar": "أَخِي طَالِبٌ فِي الْجَامِعَةِ.",
+     "uz": "Akam universitetda talaba."
+    },
+    {
+     "ar": "جَدِّي وَجَدَّتِي يَسْكُنَانِ مَعَنَا.",
+     "uz": "Bobom va buvim biz bilan yashaydi."
+    },
+    {
+     "ar": "أَنَا أُحِبُّ عَائِلَتِي كَثِيرًا.",
+     "uz": "Men oilamni juda yaxshi ko'raman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "وَعَائِلَتِي",
+     "uz": "va oilam"
+    },
+    {
+     "w": "مُهَنْدِسٌ",
+     "uz": "muhandis"
+    },
+    {
+     "w": "مُدَرِّسَةٌ",
+     "uz": "o'qituvchi (ayol)"
+    },
+    {
+     "w": "أَخٌ",
+     "uz": "aka, uka"
+    },
+    {
+     "w": "وَأُخْتٌ",
+     "uz": "va opa, singil"
+    },
+    {
+     "w": "الْجَامِعَةِ",
+     "uz": "universitet"
+    },
+    {
+     "w": "يَسْكُنَانِ",
+     "uz": "(ikkovi) yashaydi"
+    },
+    {
+     "w": "مَعَنَا",
+     "uz": "biz bilan"
+    },
+    {
+     "w": "أُحِبُّ",
+     "uz": "yaxshi ko'raman"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maryamning otasi kim?",
+     "options": [
+      "Muhandis",
+      "O'qituvchi",
+      "Shifokor"
+     ],
+     "a": "Muhandis"
+    },
+    {
+     "q_uz": "Akasi qayerda o'qiydi?",
+     "options": [
+      "Universitetda",
+      "Maktabda",
+      "Masjidda"
+     ],
+     "a": "Universitetda"
+    },
+    {
+     "q_uz": "Maryamlar bilan kimlar yashaydi?",
+     "options": [
+      "Bobosi va buvisi",
+      "Amakisi",
+      "Tog'asi"
+     ],
+     "a": "Bobosi va buvisi"
+    }
+   ]
+  },
+  {
+   "id": "a1-m2",
+   "title_uz": "Bozorda",
+   "title_ar": "فِي السُّوقِ",
+   "cover": "🍎🍇🧺",
+   "bg": "sun",
+   "voice": "m",
+   "audio": "art/a1-m2.mp3",
+   "text_ar": "الْيَوْمَ ذَهَبْتُ إِلَى السُّوقِ مَعَ أَبِي. السُّوقُ كَبِيرٌ وَقَدِيمٌ. فِيهِ فَوَاكِهُ وَخُضَارٌ وَخُبْزٌ. اِشْتَرَى أَبِي تُفَّاحًا وَعِنَبًا. وَأَنَا اشْتَرَيْتُ خُبْزًا سَاخِنًا. قَالَ الْبَائِعُ: شُكْرًا، مَعَ السَّلَامَةِ!",
+   "sentences": [
+    {
+     "ar": "الْيَوْمَ ذَهَبْتُ إِلَى السُّوقِ مَعَ أَبِي.",
+     "uz": "Bugun otam bilan bozorga bordim."
+    },
+    {
+     "ar": "السُّوقُ كَبِيرٌ وَقَدِيمٌ.",
+     "uz": "Bozor katta va qadimiy."
+    },
+    {
+     "ar": "فِيهِ فَوَاكِهُ وَخُضَارٌ وَخُبْزٌ.",
+     "uz": "Unda mevalar, sabzavotlar va non bor."
+    },
+    {
+     "ar": "اِشْتَرَى أَبِي تُفَّاحًا وَعِنَبًا.",
+     "uz": "Otam olma va uzum sotib oldi."
+    },
+    {
+     "ar": "وَأَنَا اشْتَرَيْتُ خُبْزًا سَاخِنًا.",
+     "uz": "Men esa issiq non oldim."
+    },
+    {
+     "ar": "قَالَ الْبَائِعُ: شُكْرًا، مَعَ السَّلَامَةِ!",
+     "uz": "Sotuvchi: «Rahmat, xayr!» dedi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "السُّوقِ",
+     "uz": "bozor"
+    },
+    {
+     "w": "وَقَدِيمٌ",
+     "uz": "va qadimiy"
+    },
+    {
+     "w": "فَوَاكِهُ",
+     "uz": "mevalar"
+    },
+    {
+     "w": "وَخُضَارٌ",
+     "uz": "va sabzavotlar"
+    },
+    {
+     "w": "اِشْتَرَى",
+     "uz": "sotib oldi"
+    },
+    {
+     "w": "تُفَّاحًا",
+     "uz": "olma"
+    },
+    {
+     "w": "وَعِنَبًا",
+     "uz": "va uzum"
+    },
+    {
+     "w": "سَاخِنًا",
+     "uz": "issiq"
+    },
+    {
+     "w": "الْبَائِعُ",
+     "uz": "sotuvchi"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "U bozorga kim bilan bordi?",
+     "options": [
+      "Otasi bilan",
+      "Onasi bilan",
+      "Do'sti bilan"
+     ],
+     "a": "Otasi bilan"
+    },
+    {
+     "q_uz": "Otasi nima oldi?",
+     "options": [
+      "Olma va uzum",
+      "Non va sut",
+      "Go'sht"
+     ],
+     "a": "Olma va uzum"
+    },
+    {
+     "q_uz": "U o'zi nima oldi?",
+     "options": [
+      "Issiq non",
+      "Olma",
+      "Sabzavot"
+     ],
+     "a": "Issiq non"
+    }
+   ]
+  },
+  {
+   "id": "a1-m3",
+   "title_uz": "Ob-havo",
+   "title_ar": "الطَّقْسُ",
+   "cover": "☀️☁️🌧️",
+   "bg": "sky",
+   "voice": "f",
+   "audio": "art/a1-m3.mp3",
+   "text_ar": "الْيَوْمَ الْجَوُّ جَمِيلٌ. الشَّمْسُ فِي السَّمَاءِ، وَالسَّمَاءُ زَرْقَاءُ. أَمْسِ كَانَ الْجَوُّ بَارِدًا، وَنَزَلَ الْمَطَرُ. غَدًا سَيَكُونُ الْجَوُّ حَارًّا. أُحِبُّ الشَّمْسَ، لَكِنْ لَا أُحِبُّ الْبَرْدَ.",
+   "sentences": [
+    {
+     "ar": "الْيَوْمَ الْجَوُّ جَمِيلٌ.",
+     "uz": "Bugun havo ajoyib."
+    },
+    {
+     "ar": "الشَّمْسُ فِي السَّمَاءِ، وَالسَّمَاءُ زَرْقَاءُ.",
+     "uz": "Quyosh osmonda, osmon moviy."
+    },
+    {
+     "ar": "أَمْسِ كَانَ الْجَوُّ بَارِدًا، وَنَزَلَ الْمَطَرُ.",
+     "uz": "Kecha havo sovuq edi va yomg'ir yog'di."
+    },
+    {
+     "ar": "غَدًا سَيَكُونُ الْجَوُّ حَارًّا.",
+     "uz": "Ertaga havo issiq bo'ladi."
+    },
+    {
+     "ar": "أُحِبُّ الشَّمْسَ، لَكِنْ لَا أُحِبُّ الْبَرْدَ.",
+     "uz": "Quyoshni yaxshi ko'raman, lekin sovuqni yoqtirmayman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الْجَوُّ",
+     "uz": "havo"
+    },
+    {
+     "w": "السَّمَاءِ",
+     "uz": "osmon"
+    },
+    {
+     "w": "زَرْقَاءُ",
+     "uz": "moviy, ko'k"
+    },
+    {
+     "w": "بَارِدًا",
+     "uz": "sovuq"
+    },
+    {
+     "w": "وَنَزَلَ",
+     "uz": "va tushdi (yog'di)"
+    },
+    {
+     "w": "الْمَطَرُ",
+     "uz": "yomg'ir"
+    },
+    {
+     "w": "حَارًّا",
+     "uz": "issiq"
+    },
+    {
+     "w": "أُحِبُّ",
+     "uz": "yaxshi ko'raman"
+    },
+    {
+     "w": "الْبَرْدَ",
+     "uz": "sovuq (havo)"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Bugun havo qanday?",
+     "options": [
+      "Ajoyib, quyoshli",
+      "Sovuq",
+      "Yomg'irli"
+     ],
+     "a": "Ajoyib, quyoshli"
+    },
+    {
+     "q_uz": "Kecha nima bo'ldi?",
+     "options": [
+      "Sovuq bo'ldi, yomg'ir yog'di",
+      "Juda issiq edi",
+      "Qor yog'di"
+     ],
+     "a": "Sovuq bo'ldi, yomg'ir yog'di"
+    },
+    {
+     "q_uz": "Ertaga havo qanday bo'ladi?",
+     "options": [
+      "Issiq",
+      "Sovuq",
+      "Yomg'irli"
+     ],
+     "a": "Issiq"
+    }
+   ]
+  },
+  {
+   "id": "a1-m4",
+   "title_uz": "Mening bir kunim",
+   "title_ar": "يَوْمِي",
+   "cover": "⏰📖",
+   "bg": "violet",
+   "voice": "m",
+   "audio": "art/a1-m4.mp3",
+   "text_ar": "أَسْتَيْقِظُ كُلَّ يَوْمٍ فِي السَّاعَةِ السَّادِسَةِ. أُصَلِّي الْفَجْرَ، ثُمَّ أَشْرَبُ الشَّايَ. أَذْهَبُ إِلَى الْجَامِعَةِ بِالْحَافِلَةِ. أَدْرُسُ الْعَرَبِيَّةَ مِنَ التَّاسِعَةِ إِلَى الثَّانِيَةَ عَشْرَةَ. فِي الْمَسَاءِ أَقْرَأُ كِتَابًا، وَأَنَامُ مُبَكِّرًا.",
+   "sentences": [
+    {
+     "ar": "أَسْتَيْقِظُ كُلَّ يَوْمٍ فِي السَّاعَةِ السَّادِسَةِ.",
+     "uz": "Har kuni soat oltida uyg'onaman."
+    },
+    {
+     "ar": "أُصَلِّي الْفَجْرَ، ثُمَّ أَشْرَبُ الشَّايَ.",
+     "uz": "Bomdodni o'qiyman, keyin choy ichaman."
+    },
+    {
+     "ar": "أَذْهَبُ إِلَى الْجَامِعَةِ بِالْحَافِلَةِ.",
+     "uz": "Universitetga avtobusda boraman."
+    },
+    {
+     "ar": "أَدْرُسُ الْعَرَبِيَّةَ مِنَ التَّاسِعَةِ إِلَى الثَّانِيَةَ عَشْرَةَ.",
+     "uz": "To'qqizdan o'n ikkigacha arabcha o'qiyman."
+    },
+    {
+     "ar": "فِي الْمَسَاءِ أَقْرَأُ كِتَابًا، وَأَنَامُ مُبَكِّرًا.",
+     "uz": "Kechqurun kitob o'qiyman va erta uxlayman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "أَسْتَيْقِظُ",
+     "uz": "uyg'onaman"
+    },
+    {
+     "w": "السَّادِسَةِ",
+     "uz": "oltinchi (soat 6)"
+    },
+    {
+     "w": "أُصَلِّي",
+     "uz": "namoz o'qiyman"
+    },
+    {
+     "w": "الْفَجْرَ",
+     "uz": "bomdod"
+    },
+    {
+     "w": "بِالْحَافِلَةِ",
+     "uz": "avtobusda"
+    },
+    {
+     "w": "التَّاسِعَةِ",
+     "uz": "to'qqizinchi (soat 9)"
+    },
+    {
+     "w": "أَقْرَأُ",
+     "uz": "o'qiyman"
+    },
+    {
+     "w": "وَأَنَامُ",
+     "uz": "va uxlayman"
+    },
+    {
+     "w": "مُبَكِّرًا",
+     "uz": "erta"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "U soat nechada uyg'onadi?",
+     "options": [
+      "Oltida",
+      "Yettida",
+      "Beshda"
+     ],
+     "a": "Oltida"
+    },
+    {
+     "q_uz": "Universitetga qanday boradi?",
+     "options": [
+      "Avtobusda",
+      "Piyoda",
+      "Taksida"
+     ],
+     "a": "Avtobusda"
+    },
+    {
+     "q_uz": "Kechqurun nima qiladi?",
+     "options": [
+      "Kitob o'qiydi",
+      "Televizor ko'radi",
+      "Ishlaydi"
+     ],
+     "a": "Kitob o'qiydi"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "level": "A2",
+ "note": "K41 📰 Maqolalar: muqova bepul — emoji (`cover`) + rang (`bg`: sky, sand, mint, rose, violet, sun, night). `sentences` — gap + tarjima; `text_ar` — butun matn (ovoz uchun, build_audio); `glossary.w` — matndagi so'z aynan (bosilganda tarjima); `questions[].a` serverda qoladi, mijozga berilmaydi.",
+ "articles": [
+  {
+   "id": "a2-m1",
+   "title_uz": "Samarqand — qadimiy shahar",
+   "title_ar": "سَمَرْقَنْدُ",
+   "cover": "🕌🏛️",
+   "bg": "sand",
+   "voice": "m",
+   "audio": "art/a2-m1.mp3",
+   "text_ar": "سَمَرْقَنْدُ مَدِينَةٌ قَدِيمَةٌ فِي أُوزْبَكِسْتَانَ. عُمْرُهَا أَكْثَرُ مِنْ أَلْفَيْنِ وَخَمْسِمِئَةِ سَنَةٍ. فِيهَا مَيْدَانُ رِيجِسْتَانَ الْمَشْهُورُ. يَأْتِي السُّيَّاحُ مِنْ كُلِّ الْعَالَمِ لِيُشَاهِدُوا الْمَسَاجِدَ وَالْمَدَارِسَ الْجَمِيلَةَ. وَدُفِنَ قُرْبَهَا الْإِمَامُ الْبُخَارِيُّ. إِذَا زُرْتَ أُوزْبَكِسْتَانَ، فَلَا تَنْسَ سَمَرْقَنْدَ!",
+   "sentences": [
+    {
+     "ar": "سَمَرْقَنْدُ مَدِينَةٌ قَدِيمَةٌ فِي أُوزْبَكِسْتَانَ.",
+     "uz": "Samarqand — O'zbekistondagi qadimiy shahar."
+    },
+    {
+     "ar": "عُمْرُهَا أَكْثَرُ مِنْ أَلْفَيْنِ وَخَمْسِمِئَةِ سَنَةٍ.",
+     "uz": "Uning yoshi 2500 yildan ortiq."
+    },
+    {
+     "ar": "فِيهَا مَيْدَانُ رِيجِسْتَانَ الْمَشْهُورُ.",
+     "uz": "Unda mashhur Registon maydoni bor."
+    },
+    {
+     "ar": "يَأْتِي السُّيَّاحُ مِنْ كُلِّ الْعَالَمِ لِيُشَاهِدُوا الْمَسَاجِدَ وَالْمَدَارِسَ الْجَمِيلَةَ.",
+     "uz": "Sayyohlar go'zal masjid va madrasalarni ko'rish uchun butun dunyodan kelishadi."
+    },
+    {
+     "ar": "وَدُفِنَ قُرْبَهَا الْإِمَامُ الْبُخَارِيُّ.",
+     "uz": "Imom Buxoriy uning yaqinida dafn etilgan."
+    },
+    {
+     "ar": "إِذَا زُرْتَ أُوزْبَكِسْتَانَ، فَلَا تَنْسَ سَمَرْقَنْدَ!",
+     "uz": "Agar O'zbekistonga borsang, Samarqandni unutma!"
+    }
+   ],
+   "glossary": [
+    {
+     "w": "قَدِيمَةٌ",
+     "uz": "qadimiy"
+    },
+    {
+     "w": "عُمْرُهَا",
+     "uz": "uning yoshi"
+    },
+    {
+     "w": "أَكْثَرُ",
+     "uz": "ko'proq"
+    },
+    {
+     "w": "مَيْدَانُ",
+     "uz": "maydon"
+    },
+    {
+     "w": "الْمَشْهُورُ",
+     "uz": "mashhur"
+    },
+    {
+     "w": "السُّيَّاحُ",
+     "uz": "sayyohlar"
+    },
+    {
+     "w": "لِيُشَاهِدُوا",
+     "uz": "ko'rish uchun"
+    },
+    {
+     "w": "وَدُفِنَ",
+     "uz": "va dafn etilgan"
+    },
+    {
+     "w": "قُرْبَهَا",
+     "uz": "uning yaqinida"
+    },
+    {
+     "w": "زُرْتَ",
+     "uz": "borsang, ziyorat qilsang"
+    },
+    {
+     "w": "تَنْسَ",
+     "uz": "unutma"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Samarqandning yoshi qancha?",
+     "options": [
+      "2500 yildan ortiq",
+      "1000 yil",
+      "500 yil"
+     ],
+     "a": "2500 yildan ortiq"
+    },
+    {
+     "q_uz": "Samarqanddagi mashhur maydon qaysi?",
+     "options": [
+      "Registon",
+      "Mustaqillik",
+      "Chorsu"
+     ],
+     "a": "Registon"
+    },
+    {
+     "q_uz": "Kim Samarqand yaqinida dafn etilgan?",
+     "options": [
+      "Imom Buxoriy",
+      "Imom Termiziy",
+      "Ibn Sino"
+     ],
+     "a": "Imom Buxoriy"
+    }
+   ]
+  },
+  {
+   "id": "a2-m2",
+   "title_uz": "Choy — dasturxon shohi",
+   "title_ar": "الشَّايُ",
+   "cover": "🍵🫖",
+   "bg": "mint",
+   "voice": "f",
+   "audio": "art/a2-m2.mp3",
+   "text_ar": "فِي أُوزْبَكِسْتَانَ يَشْرَبُ النَّاسُ الشَّايَ كُلَّ يَوْمٍ. عِنْدَمَا يَأْتِي الضَّيْفُ، نُقَدِّمُ لَهُ الشَّايَ أَوَّلًا. نَشْرَبُ الشَّايَ الْأَخْضَرَ فِي الصَّيْفِ، وَالشَّايَ الْأَسْوَدَ فِي الشِّتَاءِ. صَاحِبُ الْبَيْتِ يَصُبُّ قَلِيلًا مِنَ الشَّايِ فِي الْفِنْجَانِ، وَهَذَا احْتِرَامٌ لِلضَّيْفِ. وَمَعَ الشَّايِ نَأْكُلُ الْخُبْزَ وَالْحَلْوَى.",
+   "sentences": [
+    {
+     "ar": "فِي أُوزْبَكِسْتَانَ يَشْرَبُ النَّاسُ الشَّايَ كُلَّ يَوْمٍ.",
+     "uz": "O'zbekistonda odamlar har kuni choy ichishadi."
+    },
+    {
+     "ar": "عِنْدَمَا يَأْتِي الضَّيْفُ، نُقَدِّمُ لَهُ الشَّايَ أَوَّلًا.",
+     "uz": "Mehmon kelganda, unga avval choy tutamiz."
+    },
+    {
+     "ar": "نَشْرَبُ الشَّايَ الْأَخْضَرَ فِي الصَّيْفِ، وَالشَّايَ الْأَسْوَدَ فِي الشِّتَاءِ.",
+     "uz": "Yozda ko'k choy, qishda qora choy ichamiz."
+    },
+    {
+     "ar": "صَاحِبُ الْبَيْتِ يَصُبُّ قَلِيلًا مِنَ الشَّايِ فِي الْفِنْجَانِ، وَهَذَا احْتِرَامٌ لِلضَّيْفِ.",
+     "uz": "Uy egasi piyolaga oz choy quyadi — bu mehmonga hurmat."
+    },
+    {
+     "ar": "وَمَعَ الشَّايِ نَأْكُلُ الْخُبْزَ وَالْحَلْوَى.",
+     "uz": "Choy bilan non va shirinlik yeymiz."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "النَّاسُ",
+     "uz": "odamlar"
+    },
+    {
+     "w": "الضَّيْفُ",
+     "uz": "mehmon"
+    },
+    {
+     "w": "نُقَدِّمُ",
+     "uz": "tutamiz, taqdim qilamiz"
+    },
+    {
+     "w": "الْأَخْضَرَ",
+     "uz": "yashil (ko'k choy)"
+    },
+    {
+     "w": "الْأَسْوَدَ",
+     "uz": "qora"
+    },
+    {
+     "w": "الشِّتَاءِ",
+     "uz": "qish"
+    },
+    {
+     "w": "صَاحِبُ",
+     "uz": "egasi"
+    },
+    {
+     "w": "يَصُبُّ",
+     "uz": "quyadi"
+    },
+    {
+     "w": "الْفِنْجَانِ",
+     "uz": "piyola"
+    },
+    {
+     "w": "احْتِرَامٌ",
+     "uz": "hurmat"
+    },
+    {
+     "w": "وَالْحَلْوَى",
+     "uz": "va shirinlik"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Mehmonga avval nima tutiladi?",
+     "options": [
+      "Choy",
+      "Osh",
+      "Non"
+     ],
+     "a": "Choy"
+    },
+    {
+     "q_uz": "Qishda qanday choy ichiladi?",
+     "options": [
+      "Qora choy",
+      "Ko'k choy",
+      "Sutli choy"
+     ],
+     "a": "Qora choy"
+    },
+    {
+     "q_uz": "Nega piyolaga oz choy quyiladi?",
+     "options": [
+      "Mehmonga hurmat belgisi",
+      "Choy kam",
+      "Choy juda issiq"
+     ],
+     "a": "Mehmonga hurmat belgisi"
+    }
+   ]
+  },
+  {
+   "id": "a2-m3",
+   "title_uz": "Telefon va o'qish",
+   "title_ar": "الْهَاتِفُ وَالدِّرَاسَةُ",
+   "cover": "📱📚",
+   "bg": "violet",
+   "voice": "m",
+   "audio": "art/a2-m3.mp3",
+   "text_ar": "الْيَوْمَ يَسْتَخْدِمُ الطُّلَّابُ الْهَاتِفَ فِي كُلِّ مَكَانٍ. الْهَاتِفُ وَسِيلَةٌ مُفِيدَةٌ لِلتَّعَلُّمِ: فِيهِ قَوَامِيسُ وَدُرُوسٌ وَكُتُبٌ. لَكِنَّ بَعْضَ الطُّلَّابِ يَقْضُونَ سَاعَاتٍ طَوِيلَةً فِي الْأَلْعَابِ. يَقُولُ الْمُعَلِّمُونَ: اِسْتَخْدِمِ الْهَاتِفَ سَاعَةً كُلَّ يَوْمٍ لِلدِّرَاسَةِ، ثُمَّ أَغْلِقْهُ. الْهَاتِفُ خَادِمٌ جَيِّدٌ، لَكِنَّهُ سَيِّدٌ سَيِّئٌ.",
+   "sentences": [
+    {
+     "ar": "الْيَوْمَ يَسْتَخْدِمُ الطُّلَّابُ الْهَاتِفَ فِي كُلِّ مَكَانٍ.",
+     "uz": "Bugun talabalar hamma joyda telefondan foydalanishadi."
+    },
+    {
+     "ar": "الْهَاتِفُ وَسِيلَةٌ مُفِيدَةٌ لِلتَّعَلُّمِ: فِيهِ قَوَامِيسُ وَدُرُوسٌ وَكُتُبٌ.",
+     "uz": "Telefon o'rganish uchun foydali vosita: unda lug'atlar, darslar va kitoblar bor."
+    },
+    {
+     "ar": "لَكِنَّ بَعْضَ الطُّلَّابِ يَقْضُونَ سَاعَاتٍ طَوِيلَةً فِي الْأَلْعَابِ.",
+     "uz": "Lekin ba'zi talabalar o'yinlarga uzoq soatlar sarflaydi."
+    },
+    {
+     "ar": "يَقُولُ الْمُعَلِّمُونَ: اِسْتَخْدِمِ الْهَاتِفَ سَاعَةً كُلَّ يَوْمٍ لِلدِّرَاسَةِ، ثُمَّ أَغْلِقْهُ.",
+     "uz": "O'qituvchilar aytadi: telefonni har kuni bir soat o'qish uchun ishlat, keyin o'chir."
+    },
+    {
+     "ar": "الْهَاتِفُ خَادِمٌ جَيِّدٌ، لَكِنَّهُ سَيِّدٌ سَيِّئٌ.",
+     "uz": "Telefon — yaxshi xizmatkor, lekin yomon xo'jayin."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "يَسْتَخْدِمُ",
+     "uz": "foydalanadi"
+    },
+    {
+     "w": "وَسِيلَةٌ",
+     "uz": "vosita"
+    },
+    {
+     "w": "مُفِيدَةٌ",
+     "uz": "foydali"
+    },
+    {
+     "w": "قَوَامِيسُ",
+     "uz": "lug'atlar"
+    },
+    {
+     "w": "يَقْضُونَ",
+     "uz": "o'tkazishadi, sarflashadi"
+    },
+    {
+     "w": "الْأَلْعَابِ",
+     "uz": "o'yinlar"
+    },
+    {
+     "w": "أَغْلِقْهُ",
+     "uz": "uni o'chir"
+    },
+    {
+     "w": "خَادِمٌ",
+     "uz": "xizmatkor"
+    },
+    {
+     "w": "سَيِّدٌ",
+     "uz": "xo'jayin"
+    },
+    {
+     "w": "سَيِّئٌ",
+     "uz": "yomon"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Telefonda o'rganish uchun nimalar bor?",
+     "options": [
+      "Lug'atlar, darslar va kitoblar",
+      "Faqat o'yinlar",
+      "Faqat musiqa"
+     ],
+     "a": "Lug'atlar, darslar va kitoblar"
+    },
+    {
+     "q_uz": "O'qituvchilar nima maslahat beradi?",
+     "options": [
+      "Har kuni bir soat o'qish uchun ishlatishni",
+      "Telefonni butunlay tashlashni",
+      "Kun bo'yi ishlatishni"
+     ],
+     "a": "Har kuni bir soat o'qish uchun ishlatishni"
+    },
+    {
+     "q_uz": "Oxirgi gapning ma'nosi nima?",
+     "options": [
+      "Telefon yaxshi xizmatkor, yomon xo'jayin",
+      "Telefon qimmat",
+      "Telefon kerak emas"
+     ],
+     "a": "Telefon yaxshi xizmatkor, yomon xo'jayin"
+    }
+   ]
+  },
+  {
+   "id": "a2-m4",
+   "title_uz": "Ramazon oyi",
+   "title_ar": "شَهْرُ رَمَضَانَ",
+   "cover": "🌙🌅",
+   "bg": "night",
+   "voice": "f",
+   "audio": "art/a2-m4.mp3",
+   "text_ar": "رَمَضَانُ شَهْرٌ مُبَارَكٌ عِنْدَ الْمُسْلِمِينَ. يَصُومُ الْمُسْلِمُونَ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ، فَلَا يَأْكُلُونَ وَلَا يَشْرَبُونَ. قَبْلَ الْفَجْرِ يَأْكُلُونَ السَّحُورَ. وَعِنْدَ الْمَغْرِبِ يُفْطِرُونَ عَلَى التَّمْرِ وَالْمَاءِ. فِي رَمَضَانَ يَقْرَأُ النَّاسُ الْقُرْآنَ كَثِيرًا، وَيُسَاعِدُونَ الْفُقَرَاءَ. وَفِي آخِرِ الشَّهْرِ يَأْتِي عِيدُ الْفِطْرِ.",
+   "sentences": [
+    {
+     "ar": "رَمَضَانُ شَهْرٌ مُبَارَكٌ عِنْدَ الْمُسْلِمِينَ.",
+     "uz": "Ramazon — musulmonlar uchun muborak oy."
+    },
+    {
+     "ar": "يَصُومُ الْمُسْلِمُونَ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ، فَلَا يَأْكُلُونَ وَلَا يَشْرَبُونَ.",
+     "uz": "Musulmonlar tongdan shomgacha ro'za tutishadi: yemaydilar ham, ichmaydilar ham."
+    },
+    {
+     "ar": "قَبْلَ الْفَجْرِ يَأْكُلُونَ السَّحُورَ.",
+     "uz": "Tongdan oldin saharlik qilishadi."
+    },
+    {
+     "ar": "وَعِنْدَ الْمَغْرِبِ يُفْطِرُونَ عَلَى التَّمْرِ وَالْمَاءِ.",
+     "uz": "Shom paytida xurmo va suv bilan iftor qilishadi."
+    },
+    {
+     "ar": "فِي رَمَضَانَ يَقْرَأُ النَّاسُ الْقُرْآنَ كَثِيرًا، وَيُسَاعِدُونَ الْفُقَرَاءَ.",
+     "uz": "Ramazonda odamlar ko'p Qur'on o'qiydi va kambag'allarga yordam beradi."
+    },
+    {
+     "ar": "وَفِي آخِرِ الشَّهْرِ يَأْتِي عِيدُ الْفِطْرِ.",
+     "uz": "Oy oxirida Ramazon hayiti keladi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "مُبَارَكٌ",
+     "uz": "muborak"
+    },
+    {
+     "w": "يَصُومُ",
+     "uz": "ro'za tutadi"
+    },
+    {
+     "w": "السَّحُورَ",
+     "uz": "saharlik"
+    },
+    {
+     "w": "يُفْطِرُونَ",
+     "uz": "iftor qilishadi"
+    },
+    {
+     "w": "التَّمْرِ",
+     "uz": "xurmo"
+    },
+    {
+     "w": "وَيُسَاعِدُونَ",
+     "uz": "va yordam berishadi"
+    },
+    {
+     "w": "الْفُقَرَاءَ",
+     "uz": "kambag'allar"
+    },
+    {
+     "w": "آخِرِ",
+     "uz": "oxiri"
+    },
+    {
+     "w": "عِيدُ",
+     "uz": "bayram, hayit"
+    },
+    {
+     "w": "الْفِطْرِ",
+     "uz": "fitr (ro'za ochish)"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ro'za qachondan qachongacha tutiladi?",
+     "options": [
+      "Tongdan shomgacha",
+      "Peshindan shomgacha",
+      "Ertalabdan peshingacha"
+     ],
+     "a": "Tongdan shomgacha"
+    },
+    {
+     "q_uz": "Iftor nima bilan ochiladi?",
+     "options": [
+      "Xurmo va suv",
+      "Non va choy",
+      "Osh"
+     ],
+     "a": "Xurmo va suv"
+    },
+    {
+     "q_uz": "Oy oxirida nima keladi?",
+     "options": [
+      "Ramazon hayiti",
+      "Qurbon hayiti",
+      "Yangi yil"
+     ],
+     "a": "Ramazon hayiti"
+    }
+   ]
+  }
+ ]
+}

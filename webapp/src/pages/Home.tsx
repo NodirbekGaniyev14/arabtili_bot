@@ -39,6 +39,7 @@ interface HomeProps {
   /** K25 Oktagon — 1v1 lug'at jangi */
   onOpenBattle?: () => void;
   onOpenReference: () => void;
+  onOpenArticles: () => void;
   onOpenVocab: () => void;
   /** K22.4 «Yangi so'zlarim» sahifasi */
   onOpenWords?: () => void;
@@ -79,6 +80,7 @@ export default function Home({
   onOpenTrace,
   onOpenBattle,
   onOpenReference,
+  onOpenArticles,
   onOpenVocab,
   onOpenWords,
   onOpenDrill,
@@ -401,6 +403,12 @@ export default function Home({
             label="Ma'lumotnoma"
             desc="grammatika + lug'at"
             onClick={onOpenReference}
+          />
+          <ModeCard
+            ar="مقالات"
+            label="📰 Maqolalar"
+            desc="rasmli qisqa matnlar"
+            onClick={onOpenArticles}
           />
           {onOpenWriting && (
             <ModeCard

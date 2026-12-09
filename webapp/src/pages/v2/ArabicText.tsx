@@ -49,7 +49,7 @@ export default function ArabicText({ text, lookup, className = "" }: ArabicTextP
   return (
     <span dir="rtl" className={className}>
       {words.map((w, i) => {
-        const info = lookup.get(stripHarakat(w).replace(/[.,؟!·:؛]/g, ""));
+        const info = lookup.get(stripHarakat(w).replace(/[.,،؟!·:؛«»]/g, ""));
         return (
           <span key={i} className="relative inline-block mx-0.5">
             <button

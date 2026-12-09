@@ -764,6 +764,37 @@ export interface V2SkillQuestion {
   a: string;
 }
 
+/** K41 📰 Maqolalar — muqova bepul: emoji + rang (bg) */
+export interface ArticleCard {
+  id: string;
+  level: string;
+  title_uz: string;
+  title_ar: string;
+  cover: string;
+  bg: string;
+  words: number;
+  done?: boolean;
+}
+
+export interface ArticleList {
+  level: string;
+  levels: { level: string; articles: ArticleCard[] }[];
+}
+
+export interface Article extends ArticleCard {
+  sentences: { ar: string; uz: string }[];
+  audio: string;
+  glossary: { w: string; uz: string }[];
+  questions: { q_uz: string; options: string[] }[];
+}
+
+export interface ArticleCheck {
+  results: { ok: boolean; answer: string }[];
+  correct: number;
+  total: number;
+  xp: number;
+}
+
 /** K40: darsdagi 🎧 TINGLASH dialogi (content/dialogues) — erkak (m) va ayol (f) ovozi */
 export interface V2DialogueLine {
   voice: "m" | "f";
@@ -1291,6 +1322,14 @@ export const api = {
     }),
   // K33.2: v=2 — savollar javobsiz; har javob serverda qulflanadi (runAnswer), ball shundan hisoblanadi
   getLessonV2: (id: string) => request<LessonV2Data>(`/api/v2/lessons/${id}?v=2`),
+  // K41 📰 Maqolalar
+  articles: () => request<ArticleList>("/api/v2/articles"),
+  article: (id: string) => request<Article>(`/api/v2/articles/${encodeURIComponent(id)}`),
+  articleCheck: (id: string, answers: string[]) =>
+    request<ArticleCheck>(`/api/v2/articles/${encodeURIComponent(id)}/check`, {
+      method: "POST",
+      body: JSON.stringify({ answers }),
+    }),
   completeLessonV2: (id: string, runId: number) =>
     request<CompleteV2Response>(`/api/v2/lessons/${id}/complete`, {
       method: "POST",
