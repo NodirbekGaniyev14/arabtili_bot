@@ -25,6 +25,11 @@ export function playAudio(file?: string) {
   current.play().catch(() => {});
 }
 
+/** Hozir chalinayotgan talaffuzni to'xtatadi (dialog oynasidan chiqilganda — K40). */
+export function stopAudio() {
+  current?.pause();
+}
+
 /** playAudio kabi, lekin ijro tugaganda (yoki boshqa audio boshlanganda) `onEnd` chaqiriladi —
  *  «🎵 Chalinmoqda» holati uchun (K24 lug'at). Ovoz o'chiq yoki fayl yo'q bo'lsa false. */
 export function playAudioWatch(file: string | undefined, onEnd: () => void): boolean {

@@ -117,6 +117,13 @@ async def lesson_v2(
         targets = lesson_skills.speak_targets(data)
         skills["speaking"] = {**skills["speaking"], "target_ar": targets, "review_from": min(own, len(targets))}
 
+    # 🎧 TINGLASH (K40): yozilgan darajalarda bitta so'z o'rniga ikki kishilik dialog
+    from services import dialogues
+
+    dlg = dialogues.for_lesson(lesson_id)
+    if dlg:
+        skills["listening"] = {**(skills.get("listening") or {}), "dialogue": dlg}
+
     return {
         **data,
         "skills": skills,

@@ -29,6 +29,9 @@ from pathlib import Path
 import edge_tts
 
 VOICE = "ar-SA-HamedNeural"
+# K40 dialoglar (content/dialogues/*.json): har qatorda "voice": "m" | "f" — ikki kishi gaplashadi.
+# "voice" maydoni yo'q yozuvlar avvalgidek VOICE bilan (ularning manifest xeshi o'zgarmaydi).
+VOICES = {"m": VOICE, "f": "ar-SA-ZariyahNeural"}
 RATE = "-20%"  # o'rganuvchilar uchun sekinroq talaffuz
 SHORT_RATE = "-35%"  # 3-4 harfli so'z
 TINY_RATE = "-45%"  # 1-2 harf: yakka harf yoki bo'g'in
@@ -214,18 +217,54 @@ def find_conflicts() -> dict[str, dict[str, list[str]]]:
     }
 
 
-def _key(text: str) -> str:
+def line_voices() -> dict[str, str]:
+    """Dialog qatorlari: audio fayl -> "m" | "f" (kontentdagi "voice" maydoni)."""
+    out: dict[str, str] = {}
+
+    def scan(obj):
+        if isinstance(obj, dict):
+            if obj.get("audio") and obj.get("voice") in VOICES:
+                out[obj["audio"]] = obj["voice"]
+            for v in obj.values():
+                scan(v)
+        elif isinstance(obj, list):
+            for v in obj:
+                scan(v)
+
+    for f in sorted(CONTENT_DIR.rglob("*.json")):
+        if f.name not in SKIP_FILES:
+            scan(json.loads(f.read_text(encoding="utf-8")))
+    return out
+
+
+_LINE_VOICES: dict[str, str] | None = None
+
+
+def plan_for(name: str, text: str) -> tuple[str, str, str]:
+    """(ovoz, aytiladigan matn, tezlik). Dialog qatori — oddiy jumla: bir xil tezlik, takrorsiz
+    (qisqa «وَأَنْتَ؟» yakka bo'g'in kabi ikki marta aytilmasin), oxirgi unli qo'shilmaydi."""
+    global _LINE_VOICES
+    if _LINE_VOICES is None:
+        _LINE_VOICES = line_voices()
+    code = _LINE_VOICES.get(name)
+    if code:
+        return VOICES[code], spoken(text), RATE
+    sp, rate = voice_plan(text)
+    return VOICE, sp, rate
+
+
+def _key(text: str, name: str = "") -> str:
     """Matn + ovoz + tezlik + balandlik xeshi — biri o'zgarsa qayta yaratiladi."""
-    spoken, rate = voice_plan(text)
+    voice, spoken_text, rate = plan_for(name, text)
     return hashlib.sha256(
-        f"{VOICE}|{rate}|{VOLUME}|{spoken}".encode()
+        f"{voice}|{rate}|{VOLUME}|{spoken_text}".encode()
     ).hexdigest()[:16]
 
 
 def is_stale(name: str, text: str, manifest: dict[str, str]) -> bool:
     """Qayta yaratish kerakmi: matn/ovoz o'zgargan, fayl yo'q yoki kesilib qolgan (MIN_BYTES dan kichik)."""
     path = OUT_DIR / name
-    return manifest.get(name) != _key(text) or not path.exists() or path.stat().st_size < MIN_BYTES
+    return manifest.get(name) != _key(text, name) or not path.exists() or path.stat().st_size < MIN_BYTES
 
 
 def load_manifest() -> dict[str, str]:
@@ -279,16 +318,16 @@ async def main() -> int:
         nonlocal made, failed, done
         out = OUT_DIR / name
         out.parent.mkdir(parents=True, exist_ok=True)  # a0/, hj/, roots/ kabi
-        spoken, rate = voice_plan(text)
+        voice, spoken_text, rate = plan_for(name, text)
         async with sem:
             for attempt in range(3):  # tarmoq uzilishi bo'lsa qayta urinadi
                 try:
                     await edge_tts.Communicate(
-                        spoken, VOICE, rate=rate, volume=VOLUME
+                        spoken_text, voice, rate=rate, volume=VOLUME
                     ).save(str(out))
                     if out.stat().st_size < MIN_BYTES:  # oqim uzilib, yarim fayl saqlangan
                         raise RuntimeError(f"juda kichik fayl: {out.stat().st_size} B")
-                    manifest[name] = _key(text)
+                    manifest[name] = _key(text, name)
                     made += 1
                     break
                 except Exception as e:

@@ -1,0 +1,2715 @@
+{
+ "level": "A1",
+ "note": "K40: dars ichidagi 🎧 TINGLASH — ikki kishilik qisqa dialog (erkak/ayol ovozi, edge-tts). Matn avval yopiq: o'quvchi tinglaydi, savollarga javob beradi, keyin matn ochiladi. options[0] emas, `a` — to'g'ri javob (mijoz variantlarni aralashtiradi).",
+ "dialogues": {
+  "a1-01": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Fotima"
+   },
+   "scene_uz": "Ahmad va Fotima yangi uyga qarashyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "الْبَيْتُ جَمِيلٌ!",
+     "uz": "Uy chiroyli!",
+     "audio": "dlg/a1-01-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، الْبَيْتُ كَبِيرٌ وَجَدِيدٌ.",
+     "uz": "Ha, uy katta va yangi.",
+     "audio": "dlg/a1-01-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَالْبَابُ؟",
+     "uz": "Eshik-chi?",
+     "audio": "dlg/a1-01-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "الْبَابُ قَدِيمٌ.",
+     "uz": "Eshik eski.",
+     "audio": "dlg/a1-01-4.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Uy qanday?",
+     "options": [
+      "Katta va yangi",
+      "Kichik va eski",
+      "Kichik va yangi"
+     ],
+     "a": "Katta va yangi"
+    },
+    {
+     "q_uz": "Eshik qanday?",
+     "options": [
+      "Eski",
+      "Yangi",
+      "Katta"
+     ],
+     "a": "Eski"
+    }
+   ]
+  },
+  "a1-02": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Maryam"
+   },
+   "scene_uz": "Yusuf va Maryam universitetda tanishishyapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "أَنَا يُوسُفُ. أَنَا طَالِبٌ.",
+     "uz": "Men Yusufman. Men talabaman.",
+     "audio": "dlg/a1-02-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَنَا مَرْيَمُ. أَنَا طَالِبَةٌ.",
+     "uz": "Men Maryamman. Men ham talabaman.",
+     "audio": "dlg/a1-02-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَهُوَ؟",
+     "uz": "U-chi?",
+     "audio": "dlg/a1-02-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هُوَ أَحْمَدُ. هُوَ طَبِيبٌ.",
+     "uz": "U Ahmad. U shifokor.",
+     "audio": "dlg/a1-02-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَهِيَ؟",
+     "uz": "U (ayol)-chi?",
+     "audio": "dlg/a1-02-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هِيَ فَاطِمَةُ. هِيَ مُدَرِّسَةٌ.",
+     "uz": "U Fotima. U o'qituvchi.",
+     "audio": "dlg/a1-02-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ahmad kim?",
+     "options": [
+      "Shifokor",
+      "Talaba",
+      "O'qituvchi"
+     ],
+     "a": "Shifokor"
+    },
+    {
+     "q_uz": "Fotima kim?",
+     "options": [
+      "O'qituvchi",
+      "Shifokor",
+      "Talaba"
+     ],
+     "a": "O'qituvchi"
+    }
+   ]
+  },
+  "a1-03": {
+   "names": {
+    "m": "Ali",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Zaynab Aliga yangi xonani ko'rsatyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَذَا سَرِيرٌ، وَهَذِهِ طَاوِلَةٌ.",
+     "uz": "Bu karavot, bu esa stol.",
+     "audio": "dlg/a1-03-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَهَذَا؟",
+     "uz": "Bu-chi?",
+     "audio": "dlg/a1-03-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَذَا مِفْتَاحٌ.",
+     "uz": "Bu kalit.",
+     "audio": "dlg/a1-03-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "ذَلِكَ بَابٌ، وَتِلْكَ نَافِذَةٌ.",
+     "uz": "Anavi eshik, anavi esa deraza.",
+     "audio": "dlg/a1-03-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ، النَّافِذَةُ كَبِيرَةٌ.",
+     "uz": "Ha, deraza katta.",
+     "audio": "dlg/a1-03-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ali «anavi» deb nimalarni ko'rsatdi?",
+     "options": [
+      "Eshik va derazani",
+      "Stol va stulni",
+      "Karavot va kalitni"
+     ],
+     "a": "Eshik va derazani"
+    },
+    {
+     "q_uz": "Deraza qanday?",
+     "options": [
+      "Katta",
+      "Kichik",
+      "Eski"
+     ],
+     "a": "Katta"
+    }
+   ]
+  },
+  "a1-04": {
+   "names": {
+    "m": "Xolid",
+    "f": "Oysha"
+   },
+   "scene_uz": "Xolid mehmon Oyshaga shaharni ko'rsatyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَذِهِ مَدِينَةٌ كَبِيرَةٌ!",
+     "uz": "Bu katta shahar ekan!",
+     "audio": "dlg/a1-04-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ. هُنَا جَامِعَةٌ وَمَسْجِدٌ وَسُوقٌ.",
+     "uz": "Ha. Bu yerda universitet, masjid va bozor bor.",
+     "audio": "dlg/a1-04-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْمَسْجِدُ جَمِيلٌ.",
+     "uz": "Masjid chiroyli.",
+     "audio": "dlg/a1-04-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَالسُّوقُ قَدِيمٌ.",
+     "uz": "Bozor esa qadimiy.",
+     "audio": "dlg/a1-04-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَالْمَطَارُ؟",
+     "uz": "Aeroport-chi?",
+     "audio": "dlg/a1-04-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "الْمَطَارُ جَدِيدٌ، وَالْفُنْدُقُ جَدِيدٌ.",
+     "uz": "Aeroport yangi, mehmonxona ham yangi.",
+     "audio": "dlg/a1-04-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Shaharda nimalar bor?",
+     "options": [
+      "Universitet, masjid va bozor",
+      "Maktab, ko'cha va aeroport",
+      "Faqat masjid"
+     ],
+     "a": "Universitet, masjid va bozor"
+    },
+    {
+     "q_uz": "Bozor qanday?",
+     "options": [
+      "Qadimiy",
+      "Yangi",
+      "Kichik"
+     ],
+     "a": "Qadimiy"
+    },
+    {
+     "q_uz": "Aeroport qanday?",
+     "options": [
+      "Yangi",
+      "Qadimiy",
+      "Kichik"
+     ],
+     "a": "Yangi"
+    }
+   ]
+  },
+  "a1-05": {
+   "names": {
+    "m": "Umar",
+    "f": "Xadicha"
+   },
+   "scene_uz": "Umar Xadichaga oila rasmini ko'rsatyapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "هَذَا أَبٌ، وَهَذِهِ أُمٌّ.",
+     "uz": "Bu ota, bu esa ona.",
+     "audio": "dlg/a1-05-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْأُمُّ جَمِيلَةٌ!",
+     "uz": "Ona chiroyli ekan!",
+     "audio": "dlg/a1-05-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَهَذَا أَخٌ، وَهَذِهِ أُخْتٌ.",
+     "uz": "Bu aka, bu esa opa.",
+     "audio": "dlg/a1-05-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْأُخْتُ طَالِبَةٌ؟",
+     "uz": "Opa talabami?",
+     "audio": "dlg/a1-05-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، الْأُخْتُ مُدَرِّسَةٌ.",
+     "uz": "Yo'q, opa o'qituvchi.",
+     "audio": "dlg/a1-05-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Opa kim?",
+     "options": [
+      "O'qituvchi",
+      "Talaba",
+      "Shifokor"
+     ],
+     "a": "O'qituvchi"
+    },
+    {
+     "q_uz": "Xadicha kimni «chiroyli» dedi?",
+     "options": [
+      "Onani",
+      "Opani",
+      "Otani"
+     ],
+     "a": "Onani"
+    }
+   ]
+  },
+  "a1-06": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Maryam"
+   },
+   "scene_uz": "Ahmad va Maryam darsdan chiqishdi.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "الدَّرْسُ سَهْلٌ!",
+     "uz": "Dars oson!",
+     "audio": "dlg/a1-06-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، الدَّرْسُ صَعْبٌ.",
+     "uz": "Yo'q, dars qiyin.",
+     "audio": "dlg/a1-06-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَكِنَّ الدَّرْسَ مُهِمٌّ.",
+     "uz": "Lekin dars muhim.",
+     "audio": "dlg/a1-06-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، دَرْسٌ مُهِمٌّ وَصَعْبٌ.",
+     "uz": "Ha, muhim va qiyin dars.",
+     "audio": "dlg/a1-06-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَالْغُرْفَةُ نَظِيفَةٌ وَجَمِيلَةٌ.",
+     "uz": "Xona esa toza va chiroyli.",
+     "audio": "dlg/a1-06-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ahmad dars haqida nima dedi?",
+     "options": [
+      "Qiyin",
+      "Oson",
+      "Qisqa"
+     ],
+     "a": "Qiyin"
+    },
+    {
+     "q_uz": "Xona qanday?",
+     "options": [
+      "Toza va chiroyli",
+      "Kichik va eski",
+      "Katta va qorong'i"
+     ],
+     "a": "Toza va chiroyli"
+    }
+   ]
+  },
+  "a1-07": {
+   "names": {
+    "m": "Ali",
+    "f": "Fotima"
+   },
+   "scene_uz": "Fotima yangi talabaga savol beryapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "مَنْ أَنْتَ؟",
+     "uz": "Sen kimsan?",
+     "audio": "dlg/a1-07-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَنَا عَلِيٌّ، طَالِبٌ جَدِيدٌ.",
+     "uz": "Men Aliman, yangi talaba.",
+     "audio": "dlg/a1-07-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَهْلًا! مَا هَذَا؟",
+     "uz": "Xush kelibsan! Bu nima?",
+     "audio": "dlg/a1-07-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هَذَا كِتَابٌ عَرَبِيٌّ.",
+     "uz": "Bu arabcha kitob.",
+     "audio": "dlg/a1-07-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَيْنَ الْمُدَرِّسُ؟",
+     "uz": "O'qituvchi qayerda?",
+     "audio": "dlg/a1-07-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "الْمُدَرِّسُ فِي الْمَدْرَسَةِ.",
+     "uz": "O'qituvchi maktabda.",
+     "audio": "dlg/a1-07-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ali kim?",
+     "options": [
+      "Yangi talaba",
+      "O'qituvchi",
+      "Shifokor"
+     ],
+     "a": "Yangi talaba"
+    },
+    {
+     "q_uz": "«Bu nima?» savoliga Ali nima deb javob berdi?",
+     "options": [
+      "Arabcha kitob",
+      "Yangi kalit",
+      "Katta stul"
+     ],
+     "a": "Arabcha kitob"
+    },
+    {
+     "q_uz": "O'qituvchi qayerda?",
+     "options": [
+      "Maktabda",
+      "Uyda",
+      "Bozorda"
+     ],
+     "a": "Maktabda"
+    }
+   ]
+  },
+  "a1-08": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Yusuf va Zaynab birinchi marta uchrashdi.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "السَّلَامُ عَلَيْكُمْ!",
+     "uz": "Assalomu alaykum!",
+     "audio": "dlg/a1-08-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَعَلَيْكُمُ السَّلَامُ! كَيْفَ حَالُكَ؟",
+     "uz": "Va alaykum assalom! Ahvoling qanday?",
+     "audio": "dlg/a1-08-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "بِخَيْرٍ، الْحَمْدُ لِلَّهِ. مَا اسْمُكِ؟",
+     "uz": "Yaxshi, alhamdulillah. Isming nima?",
+     "audio": "dlg/a1-08-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "اسْمِي زَيْنَبُ. وَأَنْتَ؟",
+     "uz": "Ismim Zaynab. Sen-chi?",
+     "audio": "dlg/a1-08-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "اسْمِي يُوسُفُ. أَنَا مِنْ أُوزْبَكِسْتَانَ.",
+     "uz": "Ismim Yusuf. Men O'zbekistondanman.",
+     "audio": "dlg/a1-08-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "مَرْحَبًا يَا يُوسُفُ!",
+     "uz": "Xush kelibsan, Yusuf!",
+     "audio": "dlg/a1-08-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Qizning ismi nima?",
+     "options": [
+      "Zaynab",
+      "Maryam",
+      "Fotima"
+     ],
+     "a": "Zaynab"
+    },
+    {
+     "q_uz": "Yusuf qayerdan?",
+     "options": [
+      "O'zbekistondan",
+      "Makkadan",
+      "Misrdan"
+     ],
+     "a": "O'zbekistondan"
+    }
+   ]
+  },
+  "a1-09": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Oysha"
+   },
+   "scene_uz": "Oysha Ahmaddan uydagilar haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "أَيْنَ عَلِيٌّ؟",
+     "uz": "Ali qayerda?",
+     "audio": "dlg/a1-09-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "ذَهَبَ عَلِيٌّ إِلَى الْمَدْرَسَةِ.",
+     "uz": "Ali maktabga ketdi.",
+     "audio": "dlg/a1-09-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَفَاطِمَةُ؟",
+     "uz": "Fotima-chi?",
+     "audio": "dlg/a1-09-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "ذَهَبَتْ فَاطِمَةُ إِلَى السُّوقِ.",
+     "uz": "Fotima bozorga ketdi.",
+     "audio": "dlg/a1-09-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلْ أَكَلَ عَلِيٌّ؟",
+     "uz": "Ali ovqatlandimi?",
+     "audio": "dlg/a1-09-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، أَكَلَ خُبْزًا وَشَرِبَ مَاءً.",
+     "uz": "Ha, non yedi va suv ichdi.",
+     "audio": "dlg/a1-09-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ali qayerga ketdi?",
+     "options": [
+      "Maktabga",
+      "Bozorga",
+      "Masjidga"
+     ],
+     "a": "Maktabga"
+    },
+    {
+     "q_uz": "Fotima qayerga ketdi?",
+     "options": [
+      "Bozorga",
+      "Maktabga",
+      "Masjidga"
+     ],
+     "a": "Bozorga"
+    },
+    {
+     "q_uz": "Ali nima yedi?",
+     "options": [
+      "Non",
+      "Go'sht",
+      "Guruch"
+     ],
+     "a": "Non"
+    }
+   ]
+  },
+  "a1-10": {
+   "names": {
+    "m": "Umar",
+    "f": "Maryam"
+   },
+   "scene_uz": "Umar va Maryam kechagi kun haqida gaplashyapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "أَيْنَ ذَهَبْتِ أَمْسِ يَا مَرْيَمُ؟",
+     "uz": "Kecha qayerga bording, Maryam?",
+     "audio": "dlg/a1-10-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "ذَهَبْتُ إِلَى الْجَامِعَةِ. وَأَنْتَ؟",
+     "uz": "Universitetga bordim. Sen-chi?",
+     "audio": "dlg/a1-10-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "ذَهَبْتُ إِلَى السُّوقِ مَعَ أَحْمَدَ.",
+     "uz": "Ahmad bilan bozorga bordim.",
+     "audio": "dlg/a1-10-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلْ كَتَبْتَ الرِّسَالَةَ؟",
+     "uz": "Xatni yozdingmi?",
+     "audio": "dlg/a1-10-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، كَتَبْتُ الرِّسَالَةَ الْيَوْمَ.",
+     "uz": "Ha, xatni bugun yozdim.",
+     "audio": "dlg/a1-10-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maryam kecha qayerga bordi?",
+     "options": [
+      "Universitetga",
+      "Bozorga",
+      "Masjidga"
+     ],
+     "a": "Universitetga"
+    },
+    {
+     "q_uz": "Umar bozorga kim bilan bordi?",
+     "options": [
+      "Ahmad bilan",
+      "Maryam bilan",
+      "Yolg'iz"
+     ],
+     "a": "Ahmad bilan"
+    },
+    {
+     "q_uz": "Umar xatni qachon yozdi?",
+     "options": [
+      "Bugun",
+      "Kecha",
+      "Hali yozmagan"
+     ],
+     "a": "Bugun"
+    }
+   ]
+  },
+  "a1-11": {
+   "names": {
+    "m": "Xolid",
+    "f": "Fotima"
+   },
+   "scene_uz": "Fotima Xoliddan kecha nima qilganini so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "مَاذَا فَعَلْتَ أَمْسِ يَا خَالِدُ؟",
+     "uz": "Kecha nima qilding, Xolid?",
+     "audio": "dlg/a1-11-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "ذَهَبْتُ إِلَى الْمَسْجِدِ وَقَرَأْتُ الْقُرْآنَ.",
+     "uz": "Masjidga bordim va Qur'on o'qidim.",
+     "audio": "dlg/a1-11-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَبَعْدَ ذَلِكَ؟",
+     "uz": "Undan keyin-chi?",
+     "audio": "dlg/a1-11-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "ذَهَبْتُ مَعَ أَخِي إِلَى السُّوقِ، وَأَكَلْنَا هُنَاكَ.",
+     "uz": "Akam bilan bozorga bordim, u yerda ovqatlandik.",
+     "audio": "dlg/a1-11-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَأَنَا كَتَبْتُ الْوَاجِبَ وَقَرَأْتُ كِتَابًا.",
+     "uz": "Men esa vazifani yozdim va kitob o'qidim.",
+     "audio": "dlg/a1-11-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Xolid masjidda nima qildi?",
+     "options": [
+      "Qur'on o'qidi",
+      "Xat yozdi",
+      "Ovqatlandi"
+     ],
+     "a": "Qur'on o'qidi"
+    },
+    {
+     "q_uz": "Xolid bozorga kim bilan bordi?",
+     "options": [
+      "Akasi bilan",
+      "Otasi bilan",
+      "Fotima bilan"
+     ],
+     "a": "Akasi bilan"
+    },
+    {
+     "q_uz": "Fotima kecha nima qildi?",
+     "options": [
+      "Vazifa yozdi va kitob o'qidi",
+      "Bozorga bordi",
+      "Masjidga bordi"
+     ],
+     "a": "Vazifa yozdi va kitob o'qidi"
+    }
+   ]
+  },
+  "a1-12": {
+   "names": {
+    "m": "Ustoz",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Ustoz Zaynabdan sinf haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "هَلْ كَتَبْتُمُ الْوَاجِبَ؟",
+     "uz": "Vazifani yozdingizmi?",
+     "audio": "dlg/a1-12-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ يَا أُسْتَاذُ، كَتَبْنَا الْوَاجِبَ.",
+     "uz": "Ha, ustoz, vazifani yozdik.",
+     "audio": "dlg/a1-12-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَأَيْنَ الْأَوْلَادُ؟",
+     "uz": "Bolalar qayerda?",
+     "audio": "dlg/a1-12-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "ذَهَبُوا إِلَى الْحَدِيقَةِ وَلَعِبُوا هُنَاكَ.",
+     "uz": "Ular bog'ga borishdi va u yerda o'ynashdi.",
+     "audio": "dlg/a1-12-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَالْبَنَاتُ؟",
+     "uz": "Qizlar-chi?",
+     "audio": "dlg/a1-12-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْبَنَاتُ دَرَسْنَ فِي الْمَكْتَبَةِ.",
+     "uz": "Qizlar kutubxonada o'qishdi.",
+     "audio": "dlg/a1-12-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Vazifani yozishdimi?",
+     "options": [
+      "Ha, yozishdi",
+      "Yo'q, yozishmadi",
+      "Faqat qizlar yozdi"
+     ],
+     "a": "Ha, yozishdi"
+    },
+    {
+     "q_uz": "Bolalar qayerga borishdi?",
+     "options": [
+      "Bog'ga",
+      "Kutubxonaga",
+      "Uyga"
+     ],
+     "a": "Bog'ga"
+    },
+    {
+     "q_uz": "Qizlar nima qilishdi?",
+     "options": [
+      "Kutubxonada o'qishdi",
+      "Bog'da o'ynashdi",
+      "Uyga ketishdi"
+     ],
+     "a": "Kutubxonada o'qishdi"
+    }
+   ]
+  },
+  "a1-13": {
+   "names": {
+    "m": "Ali",
+    "f": "Oysha"
+   },
+   "scene_uz": "Ali uy kalitini yo'qotib qo'ydi.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَلْ وَجَدْتَ الْمِفْتَاحَ يَا عَلِيُّ؟",
+     "uz": "Kalitni topdingmi, Ali?",
+     "audio": "dlg/a1-13-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا. دَخَلْتُ الْغُرْفَةَ وَنَظَرْتُ تَحْتَ السَّرِيرِ.",
+     "uz": "Yo'q. Xonaga kirdim va karavot ostiga qaradim.",
+     "audio": "dlg/a1-13-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلْ سَأَلْتَ أُمَّكَ؟",
+     "uz": "Onangdan so'radingmi?",
+     "audio": "dlg/a1-13-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ. خَرَجَتْ أُمِّي إِلَى السَّيَّارَةِ وَرَجَعَتْ بِالْمِفْتَاحِ.",
+     "uz": "Ha. Onam mashinaga chiqdi va kalit bilan qaytdi.",
+     "audio": "dlg/a1-13-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْحَمْدُ لِلَّهِ!",
+     "uz": "Alhamdulillah!",
+     "audio": "dlg/a1-13-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ali qayerga qaradi?",
+     "options": [
+      "Karavot ostiga",
+      "Stol ustiga",
+      "Mashina ichiga"
+     ],
+     "a": "Karavot ostiga"
+    },
+    {
+     "q_uz": "Kalitni kim olib keldi?",
+     "options": [
+      "Alining onasi",
+      "Ali",
+      "Oysha"
+     ],
+     "a": "Alining onasi"
+    }
+   ]
+  },
+  "a1-14": {
+   "names": {
+    "m": "Umar",
+    "f": "Xadicha"
+   },
+   "scene_uz": "Umar Xadichaga Xolidning kechagi kuni haqida gapiryapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "مَاذَا فَعَلَ خَالِدٌ أَمْسِ؟",
+     "uz": "Xolid kecha nima qildi?",
+     "audio": "dlg/a1-14-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "دَخَلَ خَالِدٌ الْمَطْعَمَ وَأَكَلَ الطَّعَامَ.",
+     "uz": "Xolid restoranga kirdi va ovqat yedi.",
+     "audio": "dlg/a1-14-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَبَعْدَ ذَلِكَ؟",
+     "uz": "Undan keyin-chi?",
+     "audio": "dlg/a1-14-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "رَكِبَ السَّيَّارَةَ وَرَجَعَ إِلَى الْبَيْتِ.",
+     "uz": "Mashinaga mindi va uyga qaytdi.",
+     "audio": "dlg/a1-14-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَالطِّفْلُ؟",
+     "uz": "Bola-chi?",
+     "audio": "dlg/a1-14-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "قَرَأَ الطِّفْلُ قِصَّةً ثُمَّ نَامَ.",
+     "uz": "Bola hikoya o'qidi, keyin uxladi.",
+     "audio": "dlg/a1-14-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Xolid restoranda nima qildi?",
+     "options": [
+      "Ovqat yedi",
+      "Hikoya o'qidi",
+      "Xat yozdi"
+     ],
+     "a": "Ovqat yedi"
+    },
+    {
+     "q_uz": "Restorandan keyin Xolid qayerga qaytdi?",
+     "options": [
+      "Uyga",
+      "Ishga",
+      "Bozorga"
+     ],
+     "a": "Uyga"
+    },
+    {
+     "q_uz": "Bola nima qildi?",
+     "options": [
+      "Hikoya o'qidi va uxladi",
+      "Mashinaga mindi",
+      "Ovqat yedi"
+     ],
+     "a": "Hikoya o'qidi va uxladi"
+    }
+   ]
+  },
+  "a1-15": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Maryam"
+   },
+   "scene_uz": "Darsdan keyin Yusuf Maryamdan so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "هَلْ فَهِمْتِ الدَّرْسَ يَا مَرْيَمُ؟",
+     "uz": "Darsni tushundingmi, Maryam?",
+     "audio": "dlg/a1-15-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَا، مَا فَهِمْتُ كُلَّ شَيْءٍ.",
+     "uz": "Yo'q, hammasini tushunmadim.",
+     "audio": "dlg/a1-15-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هَلْ سَأَلْتِ الْمُدَرِّسَ؟",
+     "uz": "O'qituvchidan so'radingmi?",
+     "audio": "dlg/a1-15-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَا، مَا رَأَيْتُ أَحَدًا بَعْدَ الدَّرْسِ.",
+     "uz": "Yo'q, darsdan keyin hech kimni ko'rmadim.",
+     "audio": "dlg/a1-15-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَنَا فَهِمْتُ الدَّرْسَ. نَدْرُسُ مَعًا؟",
+     "uz": "Men darsni tushundim. Birga o'qiymizmi?",
+     "audio": "dlg/a1-15-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ، شُكْرًا!",
+     "uz": "Ha, rahmat!",
+     "audio": "dlg/a1-15-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maryam darsni tushundimi?",
+     "options": [
+      "Hammasini tushunmadi",
+      "To'liq tushundi",
+      "Darsga bormadi"
+     ],
+     "a": "Hammasini tushunmadi"
+    },
+    {
+     "q_uz": "Maryam nega o'qituvchidan so'ramadi?",
+     "options": [
+      "Hech kimni ko'rmadi",
+      "Vaqti yo'q edi",
+      "Kasal edi"
+     ],
+     "a": "Hech kimni ko'rmadi"
+    },
+    {
+     "q_uz": "Yusuf nima taklif qildi?",
+     "options": [
+      "Birga o'qishni",
+      "Bozorga borishni",
+      "Uyga qaytishni"
+     ],
+     "a": "Birga o'qishni"
+    }
+   ]
+  },
+  "a1-16": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Zaynab Ahmaddan oilasi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "أَيْنَ أَبُوكَ يَا أَحْمَدُ؟",
+     "uz": "Otang qayerda, Ahmad?",
+     "audio": "dlg/a1-16-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَبِي فِي الْمَكْتَبِ. هُوَ كَاتِبٌ.",
+     "uz": "Otam ofisda. U yozuvchi.",
+     "audio": "dlg/a1-16-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَأَخُوكَ؟",
+     "uz": "Akang-chi?",
+     "audio": "dlg/a1-16-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَخِي عَامِلٌ فِي مَعْمَلٍ كَبِيرٍ.",
+     "uz": "Akam katta zavodda ishchi.",
+     "audio": "dlg/a1-16-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَأَنْتَ؟",
+     "uz": "Sen-chi?",
+     "audio": "dlg/a1-16-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَنَا فِي الْمَكْتَبَةِ. الدِّرَاسَةُ مُهِمَّةٌ!",
+     "uz": "Men kutubxonadaman. O'qish muhim!",
+     "audio": "dlg/a1-16-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ahmadning otasi kim?",
+     "options": [
+      "Yozuvchi",
+      "Ishchi",
+      "O'qituvchi"
+     ],
+     "a": "Yozuvchi"
+    },
+    {
+     "q_uz": "Ahmadning akasi qayerda ishlaydi?",
+     "options": [
+      "Zavodda",
+      "Ofisda",
+      "Kutubxonada"
+     ],
+     "a": "Zavodda"
+    },
+    {
+     "q_uz": "Ahmad qayerda?",
+     "options": [
+      "Kutubxonada",
+      "Zavodda",
+      "Ofisda"
+     ],
+     "a": "Kutubxonada"
+    }
+   ]
+  },
+  "a1-17": {
+   "names": {
+    "m": "Ali",
+    "f": "Fotima"
+   },
+   "scene_uz": "Fotima sinfdoshi Ali bilan gaplashyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "مَاذَا تَكْتُبُ الْآنَ يَا عَلِيُّ؟",
+     "uz": "Hozir nima yozyapsan, Ali?",
+     "audio": "dlg/a1-17-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَكْتُبُ رِسَالَةً إِلَى أَبِي.",
+     "uz": "Otamga xat yozyapman.",
+     "audio": "dlg/a1-17-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَيْنَ أَبُوكَ الْآنَ؟",
+     "uz": "Otang hozir qayerda?",
+     "audio": "dlg/a1-17-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هُوَ فِي مَكَّةَ. يَذْهَبُ إِلَى الْمَسْجِدِ دَائِمًا.",
+     "uz": "U Makkada. Doim masjidga boradi.",
+     "audio": "dlg/a1-17-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "سَلِّمْ عَلَيْهِ مِنِّي!",
+     "uz": "Unga mendan salom ayt!",
+     "audio": "dlg/a1-17-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "إِنْ شَاءَ اللَّهُ.",
+     "uz": "Inshaalloh.",
+     "audio": "dlg/a1-17-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ali hozir nima qilyapti?",
+     "options": [
+      "Otasiga xat yozyapti",
+      "Kitob o'qiyapti",
+      "Masjidga ketyapti"
+     ],
+     "a": "Otasiga xat yozyapti"
+    },
+    {
+     "q_uz": "Alining otasi qayerda?",
+     "options": [
+      "Makkada",
+      "Toshkentda",
+      "Uyda"
+     ],
+     "a": "Makkada"
+    }
+   ]
+  },
+  "a1-18": {
+   "names": {
+    "m": "Umar",
+    "f": "Oysha"
+   },
+   "scene_uz": "Umar Oyshadan ota-onasi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "مَاذَا يَشْرَبُ أَبُوكِ يَا عَائِشَةُ؟",
+     "uz": "Otang nima ichadi, Oysha?",
+     "audio": "dlg/a1-18-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَبِي يَشْرَبُ الْقَهْوَةَ كُلَّ يَوْمٍ.",
+     "uz": "Otam har kuni qahva ichadi.",
+     "audio": "dlg/a1-18-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَأُمُّكِ؟",
+     "uz": "Onang-chi?",
+     "audio": "dlg/a1-18-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أُمِّي تَشْرَبُ الشَّايَ.",
+     "uz": "Onam choy ichadi.",
+     "audio": "dlg/a1-18-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَيْنَ يَعْمَلُ أَبُوكِ؟",
+     "uz": "Otang qayerda ishlaydi?",
+     "audio": "dlg/a1-18-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "يَعْمَلُ فِي الْجَامِعَةِ، وَأُمِّي تَدْرُسُ هُنَاكَ.",
+     "uz": "Universitetda ishlaydi, onam esa u yerda o'qiydi.",
+     "audio": "dlg/a1-18-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Otasi har kuni nima ichadi?",
+     "options": [
+      "Qahva",
+      "Choy",
+      "Sut"
+     ],
+     "a": "Qahva"
+    },
+    {
+     "q_uz": "Onasi nima ichadi?",
+     "options": [
+      "Choy",
+      "Qahva",
+      "Sharbat"
+     ],
+     "a": "Choy"
+    },
+    {
+     "q_uz": "Otasi qayerda ishlaydi?",
+     "options": [
+      "Universitetda",
+      "Bozorda",
+      "Restoranda"
+     ],
+     "a": "Universitetda"
+    }
+   ]
+  },
+  "a1-19": {
+   "names": {
+    "m": "Xolid",
+    "f": "Maryam"
+   },
+   "scene_uz": "Xolid va Maryam tanishyapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "أَيْنَ تَسْكُنِينَ يَا مَرْيَمُ؟",
+     "uz": "Qayerda yashaysan, Maryam?",
+     "audio": "dlg/a1-19-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَسْكُنُ فِي طَشْقَنْدَ. وَأَنْتَ؟",
+     "uz": "Toshkentda yashayman. Sen-chi?",
+     "audio": "dlg/a1-19-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَسْكُنُ فِي سَمَرْقَنْدَ. هَلْ تَعْمَلِينَ؟",
+     "uz": "Samarqandda yashayman. Ishlaysanmi?",
+     "audio": "dlg/a1-19-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَا، أَدْرُسُ فِي الْجَامِعَةِ. هَلْ تَفْهَمُ الْعَرَبِيَّةَ؟",
+     "uz": "Yo'q, universitetda o'qiyman. Arabchani tushunasanmi?",
+     "audio": "dlg/a1-19-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، أَفْهَمُ قَلِيلًا.",
+     "uz": "Ha, ozgina tushunaman.",
+     "audio": "dlg/a1-19-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maryam qayerda yashaydi?",
+     "options": [
+      "Toshkentda",
+      "Samarqandda",
+      "Buxoroda"
+     ],
+     "a": "Toshkentda"
+    },
+    {
+     "q_uz": "Maryam nima qiladi?",
+     "options": [
+      "Universitetda o'qiydi",
+      "Ofisda ishlaydi",
+      "Maktabda dars beradi"
+     ],
+     "a": "Universitetda o'qiydi"
+    },
+    {
+     "q_uz": "Xolid arabchani qanchalik tushunadi?",
+     "options": [
+      "Ozgina",
+      "Juda yaxshi",
+      "Umuman tushunmaydi"
+     ],
+     "a": "Ozgina"
+    }
+   ]
+  },
+  "a1-20": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Zaynab Yusufdan o'qishi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "مَاذَا تَدْرُسُ يَا يُوسُفُ؟",
+     "uz": "Nima o'qiyapsan, Yusuf?",
+     "audio": "dlg/a1-20-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ. أَقْرَأُ كُلَّ يَوْمٍ.",
+     "uz": "Arab tilini o'rganyapman. Har kuni o'qiyman.",
+     "audio": "dlg/a1-20-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَهَلْ تَحْفَظُ الْكَلِمَاتِ؟",
+     "uz": "So'zlarni yodlaysanmi?",
+     "audio": "dlg/a1-20-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، أَحْفَظُ عَشْرَ كَلِمَاتٍ كُلَّ يَوْمٍ.",
+     "uz": "Ha, har kuni o'nta so'z yodlayman.",
+     "audio": "dlg/a1-20-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَحْنُ نَدْرُسُ مَعًا فِي الْمَسْجِدِ.",
+     "uz": "Biz masjidda birga o'qiymiz.",
+     "audio": "dlg/a1-20-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "مُمْتَازٌ!",
+     "uz": "Zo'r!",
+     "audio": "dlg/a1-20-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Yusuf nima o'rganyapti?",
+     "options": [
+      "Arab tilini",
+      "Ingliz tilini",
+      "Matematikani"
+     ],
+     "a": "Arab tilini"
+    },
+    {
+     "q_uz": "Yusuf har kuni nechta so'z yodlaydi?",
+     "options": [
+      "O'nta",
+      "Beshta",
+      "Yigirmata"
+     ],
+     "a": "O'nta"
+    },
+    {
+     "q_uz": "Zaynab va do'stlari qayerda birga o'qishadi?",
+     "options": [
+      "Masjidda",
+      "Universitetda",
+      "Uyda"
+     ],
+     "a": "Masjidda"
+    }
+   ]
+  },
+  "a1-21": {
+   "names": {
+    "m": "Ali",
+    "f": "Xadicha"
+   },
+   "scene_uz": "Ali universitetga yo'l so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "هَلْ تَعْرِفِينَ الطَّرِيقَ إِلَى الْجَامِعَةِ؟",
+     "uz": "Universitetga yo'lni bilasanmi?",
+     "audio": "dlg/a1-21-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَا أَعْرِفُ، لَكِنَّ الطُّلَّابَ يَعْرِفُونَ.",
+     "uz": "Bilmayman, lekin talabalar biladi.",
+     "audio": "dlg/a1-21-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَيْنَ الطُّلَّابُ؟",
+     "uz": "Talabalar qayerda?",
+     "audio": "dlg/a1-21-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هُمْ يَدْرُسُونَ فِي الْمَكْتَبَةِ، وَيَرْجِعُونَ بَعْدَ سَاعَةٍ.",
+     "uz": "Ular kutubxonada o'qiyapti, bir soatdan keyin qaytishadi.",
+     "audio": "dlg/a1-21-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "طَيِّبٌ، أَنْتَظِرُ هُنَا.",
+     "uz": "Yaxshi, shu yerda kutaman.",
+     "audio": "dlg/a1-21-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Xadicha yo'lni biladimi?",
+     "options": [
+      "Yo'q, bilmaydi",
+      "Ha, biladi",
+      "Ozgina biladi"
+     ],
+     "a": "Yo'q, bilmaydi"
+    },
+    {
+     "q_uz": "Talabalar hozir qayerda?",
+     "options": [
+      "Kutubxonada",
+      "Universitetda",
+      "Bozorda"
+     ],
+     "a": "Kutubxonada"
+    },
+    {
+     "q_uz": "Talabalar qachon qaytishadi?",
+     "options": [
+      "Bir soatdan keyin",
+      "Ertaga",
+      "Kechqurun"
+     ],
+     "a": "Bir soatdan keyin"
+    }
+   ]
+  },
+  "a1-22": {
+   "names": {
+    "m": "Umar",
+    "f": "Fotima"
+   },
+   "scene_uz": "Fotima Umardan arab tili haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَلْ تَتَكَلَّمُ الْعَرَبِيَّةَ يَا عُمَرُ؟",
+     "uz": "Arabcha gapirasanmi, Umar?",
+     "audio": "dlg/a1-22-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَفْهَمُ قَلِيلًا، لَكِنْ لَا أَتَكَلَّمُ جَيِّدًا.",
+     "uz": "Ozgina tushunaman, lekin yaxshi gapirmayman.",
+     "audio": "dlg/a1-22-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لِمَاذَا لَا تَدْرُسُ كَثِيرًا؟",
+     "uz": "Nega ko'p o'qimaysan?",
+     "audio": "dlg/a1-22-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "أَعْمَلُ كُلَّ يَوْمٍ، وَلَا أَقْدِرُ أَنْ أَدْرُسَ كَثِيرًا.",
+     "uz": "Har kuni ishlayman, ko'p o'qiy olmayman.",
+     "audio": "dlg/a1-22-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "اِقْرَأْ قَلِيلًا كُلَّ يَوْمٍ!",
+     "uz": "Har kuni ozgina o'qi!",
+     "audio": "dlg/a1-22-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Umar arabchani qanday biladi?",
+     "options": [
+      "Ozgina tushunadi, yaxshi gapirmaydi",
+      "Yaxshi gapiradi",
+      "Umuman tushunmaydi"
+     ],
+     "a": "Ozgina tushunadi, yaxshi gapirmaydi"
+    },
+    {
+     "q_uz": "Nega Umar ko'p o'qiy olmaydi?",
+     "options": [
+      "Har kuni ishlaydi",
+      "Kasal",
+      "Kitobi yo'q"
+     ],
+     "a": "Har kuni ishlaydi"
+    },
+    {
+     "q_uz": "Fotima nima maslahat berdi?",
+     "options": [
+      "Har kuni ozgina o'qishni",
+      "Kutubxonaga borishni",
+      "Ishni tashlashni"
+     ],
+     "a": "Har kuni ozgina o'qishni"
+    }
+   ]
+  },
+  "a1-23": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Oysha"
+   },
+   "scene_uz": "Ahmad ertaga safarga chiqadi.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "مَاذَا سَتَفْعَلُ غَدًا يَا أَحْمَدُ؟",
+     "uz": "Ertaga nima qilasan, Ahmad?",
+     "audio": "dlg/a1-23-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "سَأُسَافِرُ إِلَى مَكَّةَ.",
+     "uz": "Makkaga safar qilaman.",
+     "audio": "dlg/a1-23-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "مَا شَاءَ اللَّهُ! كَيْفَ سَتَذْهَبُ؟",
+     "uz": "Mashaalloh! Qanday borasan?",
+     "audio": "dlg/a1-23-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "سَأَذْهَبُ بِالطَّائِرَةِ مَعَ أَبِي.",
+     "uz": "Otam bilan samolyotda boraman.",
+     "audio": "dlg/a1-23-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلِ الرِّحْلَةُ طَوِيلَةٌ؟",
+     "uz": "Safar uzoqmi?",
+     "audio": "dlg/a1-23-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، الطَّائِرَةُ سَرِيعَةٌ. سَنَصِلُ فِي الْمَسَاءِ.",
+     "uz": "Yo'q, samolyot tez. Kechqurun yetib boramiz.",
+     "audio": "dlg/a1-23-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ahmad ertaga qayerga boradi?",
+     "options": [
+      "Makkaga",
+      "Madinaga",
+      "Toshkentga"
+     ],
+     "a": "Makkaga"
+    },
+    {
+     "q_uz": "U nima bilan boradi?",
+     "options": [
+      "Samolyotda",
+      "Poyezdda",
+      "Mashinada"
+     ],
+     "a": "Samolyotda"
+    },
+    {
+     "q_uz": "Ular qachon yetib borishadi?",
+     "options": [
+      "Kechqurun",
+      "Ertalab",
+      "Ertaga"
+     ],
+     "a": "Kechqurun"
+    }
+   ]
+  },
+  "a1-24": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Maryam"
+   },
+   "scene_uz": "Yusuf Maryamdan kun tartibi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "مَتَى تَدْرُسِينَ عَادَةً يَا مَرْيَمُ؟",
+     "uz": "Odatda qachon o'qiysan, Maryam?",
+     "audio": "dlg/a1-24-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَدْرُسُ صَبَاحًا، وَأَحْيَانًا مَسَاءً.",
+     "uz": "Ertalab o'qiyman, ba'zan kechqurun.",
+     "audio": "dlg/a1-24-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَأَمْسِ؟",
+     "uz": "Kecha-chi?",
+     "audio": "dlg/a1-24-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "أَمْسِ ذَهَبْتُ إِلَى الْمَكْتَبَةِ وَقَرَأْتُ كِتَابًا.",
+     "uz": "Kecha kutubxonaga bordim va kitob o'qidim.",
+     "audio": "dlg/a1-24-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَغَدًا؟",
+     "uz": "Ertaga-chi?",
+     "audio": "dlg/a1-24-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "غَدًا سَأَذْهَبُ إِلَى الْجَامِعَةِ.",
+     "uz": "Ertaga universitetga boraman.",
+     "audio": "dlg/a1-24-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maryam odatda qachon o'qiydi?",
+     "options": [
+      "Ertalab",
+      "Kechasi",
+      "Peshinda"
+     ],
+     "a": "Ertalab"
+    },
+    {
+     "q_uz": "Kecha nima qildi?",
+     "options": [
+      "Kutubxonada kitob o'qidi",
+      "Universitetga bordi",
+      "Uyda dam oldi"
+     ],
+     "a": "Kutubxonada kitob o'qidi"
+    },
+    {
+     "q_uz": "Ertaga qayerga boradi?",
+     "options": [
+      "Universitetga",
+      "Kutubxonaga",
+      "Bozorga"
+     ],
+     "a": "Universitetga"
+    }
+   ]
+  },
+  "a1-25": {
+   "names": {
+    "m": "Xolid",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Qo'shni Zaynab Xoliddan bolalari haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "كَمْ وَلَدًا عِنْدَكَ يَا خَالِدُ؟",
+     "uz": "Nechta farzanding bor, Xolid?",
+     "audio": "dlg/a1-25-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "عِنْدِي وَلَدَانِ وَبِنْتٌ.",
+     "uz": "Ikkita o'g'lim va bitta qizim bor.",
+     "audio": "dlg/a1-25-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "مَا شَاءَ اللَّهُ! وَأَيْنَ الْوَلَدَانِ؟",
+     "uz": "Mashaalloh! O'g'illaring qayerda?",
+     "audio": "dlg/a1-25-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هُمَا فِي الْمَدْرَسَةِ. اشْتَرَيْتُ لَهُمَا كِتَابَيْنِ جَدِيدَيْنِ.",
+     "uz": "Ikkovi maktabda. Ularga ikkita yangi kitob oldim.",
+     "audio": "dlg/a1-25-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَزَوْجَتُكَ؟",
+     "uz": "Xotining-chi?",
+     "audio": "dlg/a1-25-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "زَوْجَتِي مُدَرِّسَةٌ هُنَاكَ.",
+     "uz": "Xotinim u yerda o'qituvchi.",
+     "audio": "dlg/a1-25-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Xolidning nechta farzandi bor?",
+     "options": [
+      "Ikki o'g'il va bir qiz",
+      "Bitta o'g'il",
+      "Ikki qiz va bir o'g'il"
+     ],
+     "a": "Ikki o'g'il va bir qiz"
+    },
+    {
+     "q_uz": "Xolid o'g'illariga nima oldi?",
+     "options": [
+      "Ikkita yangi kitob",
+      "Ikkita qalam",
+      "Yangi sumka"
+     ],
+     "a": "Ikkita yangi kitob"
+    },
+    {
+     "q_uz": "Xolidning xotini kim?",
+     "options": [
+      "O'qituvchi",
+      "Shifokor",
+      "Talaba"
+     ],
+     "a": "O'qituvchi"
+    }
+   ]
+  },
+  "a1-26": {
+   "names": {
+    "m": "Ali",
+    "f": "Oysha"
+   },
+   "scene_uz": "Ali Oyshadan maktabi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "كَمْ مُعَلِّمًا فِي مَدْرَسَتِكِ؟",
+     "uz": "Maktabingda nechta o'qituvchi bor?",
+     "audio": "dlg/a1-26-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "فِيهَا عَشَرَةُ مُعَلِّمِينَ وَخَمْسُ مُعَلِّمَاتٍ.",
+     "uz": "Unda o'nta erkak va beshta ayol o'qituvchi bor.",
+     "audio": "dlg/a1-26-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَالطَّالِبَاتُ؟",
+     "uz": "Talaba qizlar-chi?",
+     "audio": "dlg/a1-26-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الطَّالِبَاتُ مُجْتَهِدَاتٌ جِدًّا.",
+     "uz": "Talaba qizlar juda tirishqoq.",
+     "audio": "dlg/a1-26-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَالْمُعَلِّمُونَ؟",
+     "uz": "O'qituvchilar-chi?",
+     "audio": "dlg/a1-26-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْمُعَلِّمُونَ مَشْغُولُونَ دَائِمًا!",
+     "uz": "O'qituvchilar doim band!",
+     "audio": "dlg/a1-26-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maktabda nechta erkak o'qituvchi bor?",
+     "options": [
+      "O'nta",
+      "Beshta",
+      "Yigirmata"
+     ],
+     "a": "O'nta"
+    },
+    {
+     "q_uz": "Ayol o'qituvchilar nechta?",
+     "options": [
+      "Beshta",
+      "O'nta",
+      "Uchta"
+     ],
+     "a": "Beshta"
+    },
+    {
+     "q_uz": "Talaba qizlar qanday?",
+     "options": [
+      "Juda tirishqoq",
+      "Dangasa",
+      "Doim band"
+     ],
+     "a": "Juda tirishqoq"
+    }
+   ]
+  },
+  "a1-27": {
+   "names": {
+    "m": "Umar",
+    "f": "Xadicha"
+   },
+   "scene_uz": "Umar Buxorodan qaytdi.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَلْ زُرْتَ بُخَارَى يَا عُمَرُ؟",
+     "uz": "Buxoroga bordingmi, Umar?",
+     "audio": "dlg/a1-27-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ! فِيهَا أَسْوَاقٌ قَدِيمَةٌ وَبُيُوتٌ جَمِيلَةٌ.",
+     "uz": "Ha! Unda qadimiy bozorlar va chiroyli uylar bor.",
+     "audio": "dlg/a1-27-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَالْمَسَاجِدُ؟",
+     "uz": "Masjidlar-chi?",
+     "audio": "dlg/a1-27-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "الْمَسَاجِدُ كَبِيرَةٌ، وَأَبْوَابُهَا قَدِيمَةٌ.",
+     "uz": "Masjidlar katta, eshiklari qadimiy.",
+     "audio": "dlg/a1-27-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلِ اشْتَرَيْتَ شَيْئًا؟",
+     "uz": "Biror narsa sotib oldingmi?",
+     "audio": "dlg/a1-27-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "اشْتَرَيْتُ كُتُبًا وَأَقْلَامًا لِلْأَوْلَادِ.",
+     "uz": "Bolalarga kitoblar va qalamlar oldim.",
+     "audio": "dlg/a1-27-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Buxoroda nimalar bor?",
+     "options": [
+      "Qadimiy bozorlar va chiroyli uylar",
+      "Yangi aeroport",
+      "Katta zavodlar"
+     ],
+     "a": "Qadimiy bozorlar va chiroyli uylar"
+    },
+    {
+     "q_uz": "Masjidlarning eshiklari qanday?",
+     "options": [
+      "Qadimiy",
+      "Yangi",
+      "Kichik"
+     ],
+     "a": "Qadimiy"
+    },
+    {
+     "q_uz": "Umar bolalarga nima oldi?",
+     "options": [
+      "Kitoblar va qalamlar",
+      "Kiyimlar",
+      "Shirinlik"
+     ],
+     "a": "Kitoblar va qalamlar"
+    }
+   ]
+  },
+  "a1-28": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Fotima"
+   },
+   "scene_uz": "Ahmad mashina kalitini qidiryapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "أَيْنَ مِفْتَاحُ السَّيَّارَةِ؟",
+     "uz": "Mashina kaliti qayerda?",
+     "audio": "dlg/a1-28-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "فِي غُرْفَةِ النَّوْمِ، عَلَى الطَّاوِلَةِ.",
+     "uz": "Yotoqxonada, stol ustida.",
+     "audio": "dlg/a1-28-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، مَا وَجَدْتُهُ هُنَاكَ.",
+     "uz": "Yo'q, u yerdan topmadim.",
+     "audio": "dlg/a1-28-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "اُنْظُرْ عِنْدَ بَابِ الْبَيْتِ.",
+     "uz": "Uy eshigi oldiga qara.",
+     "audio": "dlg/a1-28-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، هُوَ هُنَا! شُكْرًا. سَأَذْهَبُ الْآنَ إِلَى مَكْتَبِ الْمُدِيرِ.",
+     "uz": "Ha, shu yerda ekan! Rahmat. Hozir direktorning ofisiga boraman.",
+     "audio": "dlg/a1-28-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ahmad nimani qidiryapti?",
+     "options": [
+      "Mashina kalitini",
+      "Uy kalitini",
+      "Kitobini"
+     ],
+     "a": "Mashina kalitini"
+    },
+    {
+     "q_uz": "Kalit qayerdan topildi?",
+     "options": [
+      "Uy eshigi oldidan",
+      "Yotoqxonadan",
+      "Mashinadan"
+     ],
+     "a": "Uy eshigi oldidan"
+    },
+    {
+     "q_uz": "Ahmad qayerga boradi?",
+     "options": [
+      "Direktorning ofisiga",
+      "Bozorga",
+      "Maktabga"
+     ],
+     "a": "Direktorning ofisiga"
+    }
+   ]
+  },
+  "a1-29": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Stol ustida bir kitob turibdi.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَلْ هَذَا كِتَابُكَ يَا يُوسُفُ؟",
+     "uz": "Bu sening kitobingmi, Yusuf?",
+     "audio": "dlg/a1-29-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، هَذَا كِتَابُ صَدِيقِي عَلِيٍّ.",
+     "uz": "Yo'q, bu do'stim Alining kitobi.",
+     "audio": "dlg/a1-29-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَأَيْنَ كِتَابُكَ؟",
+     "uz": "Sening kitobing qayerda?",
+     "audio": "dlg/a1-29-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "كِتَابِي فِي بَيْتِنَا. وَكِتَابُكِ؟",
+     "uz": "Kitobim uyimizda. Seniki-chi?",
+     "audio": "dlg/a1-29-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "كِتَابِي فِي حَقِيبَتِي.",
+     "uz": "Kitobim sumkamda.",
+     "audio": "dlg/a1-29-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Stoldagi kitob kimniki?",
+     "options": [
+      "Alining",
+      "Yusufning",
+      "Zaynabning"
+     ],
+     "a": "Alining"
+    },
+    {
+     "q_uz": "Yusufning kitobi qayerda?",
+     "options": [
+      "Uyida",
+      "Sumkasida",
+      "Maktabda"
+     ],
+     "a": "Uyida"
+    },
+    {
+     "q_uz": "Zaynabning kitobi qayerda?",
+     "options": [
+      "Sumkasida",
+      "Uyida",
+      "Stol ustida"
+     ],
+     "a": "Sumkasida"
+    }
+   ]
+  },
+  "a1-30": {
+   "names": {
+    "m": "Ali",
+    "f": "Maryam"
+   },
+   "scene_uz": "Ali shaharda joylarni so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "أَيْنَ حَقِيبَتِي؟",
+     "uz": "Sumkam qayerda?",
+     "audio": "dlg/a1-30-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "تَحْتَ الطَّاوِلَةِ.",
+     "uz": "Stol ostida.",
+     "audio": "dlg/a1-30-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "شُكْرًا. هَلِ الْمَسْجِدُ قَرِيبٌ مِنْ هُنَا؟",
+     "uz": "Rahmat. Masjid bu yerdan yaqinmi?",
+     "audio": "dlg/a1-30-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ، قَرِيبٌ. هُوَ أَمَامَ الْمَدْرَسَةِ.",
+     "uz": "Ha, yaqin. U maktab ro'parasida.",
+     "audio": "dlg/a1-30-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَالسُّوقُ؟",
+     "uz": "Bozor-chi?",
+     "audio": "dlg/a1-30-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "السُّوقُ بَعِيدٌ. اِذْهَبْ بِالسَّيَّارَةِ.",
+     "uz": "Bozor uzoq. Mashinada bor.",
+     "audio": "dlg/a1-30-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Sumka qayerda?",
+     "options": [
+      "Stol ostida",
+      "Stol ustida",
+      "Eshik oldida"
+     ],
+     "a": "Stol ostida"
+    },
+    {
+     "q_uz": "Masjid qayerda?",
+     "options": [
+      "Maktab ro'parasida",
+      "Bozor yonida",
+      "Juda uzoqda"
+     ],
+     "a": "Maktab ro'parasida"
+    },
+    {
+     "q_uz": "Bozorga qanday borish kerak?",
+     "options": [
+      "Mashinada",
+      "Piyoda",
+      "Samolyotda"
+     ],
+     "a": "Mashinada"
+    }
+   ]
+  },
+  "a1-31": {
+   "names": {
+    "m": "Umar",
+    "f": "Oysha"
+   },
+   "scene_uz": "Umar darsga kechikdi.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "هَلْ جَاءَ الْمُدَرِّسُ؟",
+     "uz": "O'qituvchi keldimi?",
+     "audio": "dlg/a1-31-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ، جَاءَ. رَأَيْتُ الْمُدَرِّسَ فِي الصَّفِّ.",
+     "uz": "Ha, keldi. O'qituvchini sinfda ko'rdim.",
+     "audio": "dlg/a1-31-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَأَيْنَ الْكِتَابُ؟",
+     "uz": "Kitob qayerda?",
+     "audio": "dlg/a1-31-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْكِتَابُ مَعَ الْمُدَرِّسِ.",
+     "uz": "Kitob o'qituvchida.",
+     "audio": "dlg/a1-31-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "شُكْرًا، سَأَذْهَبُ إِلَى الصَّفِّ.",
+     "uz": "Rahmat, sinfga boraman.",
+     "audio": "dlg/a1-31-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "O'qituvchi keldimi?",
+     "options": [
+      "Ha, keldi",
+      "Yo'q, kelmadi",
+      "Ertaga keladi"
+     ],
+     "a": "Ha, keldi"
+    },
+    {
+     "q_uz": "Oysha o'qituvchini qayerda ko'rdi?",
+     "options": [
+      "Sinfda",
+      "Bozorda",
+      "Kutubxonada"
+     ],
+     "a": "Sinfda"
+    },
+    {
+     "q_uz": "Kitob kimda?",
+     "options": [
+      "O'qituvchida",
+      "Oyshada",
+      "Umarda"
+     ],
+     "a": "O'qituvchida"
+    }
+   ]
+  },
+  "a1-32": {
+   "names": {
+    "m": "Ustoz",
+    "f": "Fotima"
+   },
+   "scene_uz": "Ustoz darsda yo'qlama qilyapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "هَلْ عَلِيٌّ حَاضِرٌ الْيَوْمَ؟",
+     "uz": "Ali bugun shu yerdami?",
+     "audio": "dlg/a1-32-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَا، عَلِيٌّ لَيْسَ حَاضِرًا. هُوَ مَرِيضٌ.",
+     "uz": "Yo'q, Ali yo'q. U kasal.",
+     "audio": "dlg/a1-32-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هَلْ ذَهَبَ إِلَى الطَّبِيبِ؟",
+     "uz": "Shifokorga bordimi?",
+     "audio": "dlg/a1-32-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَمْ يَذْهَبْ أَمْسِ، لَكِنَّهُ سَيَذْهَبُ الْيَوْمَ.",
+     "uz": "Kecha bormadi, lekin bugun boradi.",
+     "audio": "dlg/a1-32-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَغَدًا؟",
+     "uz": "Ertaga-chi?",
+     "audio": "dlg/a1-32-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "لَنْ يَأْتِيَ غَدًا أَيْضًا.",
+     "uz": "Ertaga ham kelmaydi.",
+     "audio": "dlg/a1-32-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ali nega darsda yo'q?",
+     "options": [
+      "Kasal",
+      "Safarda",
+      "Ishda"
+     ],
+     "a": "Kasal"
+    },
+    {
+     "q_uz": "Ali shifokorga qachon boradi?",
+     "options": [
+      "Bugun",
+      "Kecha bordi",
+      "Ertaga"
+     ],
+     "a": "Bugun"
+    },
+    {
+     "q_uz": "Ali ertaga keladimi?",
+     "options": [
+      "Yo'q, kelmaydi",
+      "Ha, keladi",
+      "Kechqurun keladi"
+     ],
+     "a": "Yo'q, kelmaydi"
+    }
+   ]
+  },
+  "a1-33": {
+   "names": {
+    "m": "Xolid",
+    "f": "Maryam"
+   },
+   "scene_uz": "Maryam Xoliddan oilasi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "هَلْ عَائِلَتُكَ كَبِيرَةٌ يَا خَالِدُ؟",
+     "uz": "Oilang kattami, Xolid?",
+     "audio": "dlg/a1-33-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ. جَدِّي وَجَدَّتِي يَسْكُنَانِ مَعَنَا.",
+     "uz": "Ha. Bobom va buvim biz bilan yashaydi.",
+     "audio": "dlg/a1-33-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "مَا شَاءَ اللَّهُ! وَمَاذَا يَعْمَلُ عَمُّكَ؟",
+     "uz": "Mashaalloh! Amaking nima ish qiladi?",
+     "audio": "dlg/a1-33-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "عَمِّي مُهَنْدِسٌ، وَخَالِي طَبِيبٌ.",
+     "uz": "Amakim muhandis, tog'am shifokor.",
+     "audio": "dlg/a1-33-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَكَمْ أَخًا لَكَ؟",
+     "uz": "Nechta aka-ukang bor?",
+     "audio": "dlg/a1-33-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لِي أَخٌ وَاحِدٌ وَأُخْتَانِ.",
+     "uz": "Bitta akam va ikkita opam bor.",
+     "audio": "dlg/a1-33-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Xolid bilan kimlar yashaydi?",
+     "options": [
+      "Bobosi va buvisi",
+      "Amakisi",
+      "Tog'asi"
+     ],
+     "a": "Bobosi va buvisi"
+    },
+    {
+     "q_uz": "Amakisi kim?",
+     "options": [
+      "Muhandis",
+      "Shifokor",
+      "O'qituvchi"
+     ],
+     "a": "Muhandis"
+    },
+    {
+     "q_uz": "Xolidning nechta opa-singlisi bor?",
+     "options": [
+      "Ikkita",
+      "Bitta",
+      "Uchta"
+     ],
+     "a": "Ikkita"
+    }
+   ]
+  },
+  "a1-34": {
+   "names": {
+    "m": "Yusuf",
+    "f": "Oysha"
+   },
+   "scene_uz": "Yusuf va Oysha sinfda narsalarini sanashyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "كَمْ كِتَابًا عِنْدَكَ؟",
+     "uz": "Nechta kitobing bor?",
+     "audio": "dlg/a1-34-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "عِنْدِي ثَلَاثَةُ كُتُبٍ.",
+     "uz": "Menda uchta kitob bor.",
+     "audio": "dlg/a1-34-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "وَكَمْ قَلَمًا؟",
+     "uz": "Qalam-chi, nechta?",
+     "audio": "dlg/a1-34-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "خَمْسَةُ أَقْلَامٍ. وَأَنْتِ؟",
+     "uz": "Beshta qalam. Sen-chi?",
+     "audio": "dlg/a1-34-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "عِنْدِي سَبْعَةُ كُتُبٍ وَقَلَمَانِ.",
+     "uz": "Menda yettita kitob va ikkita qalam bor.",
+     "audio": "dlg/a1-34-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَفِي صَفِّنَا عَشَرَةُ طُلَّابٍ وَأَرْبَعُ طَالِبَاتٍ.",
+     "uz": "Sinfimizda esa o'nta yigit va to'rtta qiz o'qiydi.",
+     "audio": "dlg/a1-34-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Yusufda nechta kitob bor?",
+     "options": [
+      "Uchta",
+      "Beshta",
+      "Yettita"
+     ],
+     "a": "Uchta"
+    },
+    {
+     "q_uz": "Oyshada nechta qalam bor?",
+     "options": [
+      "Ikkita",
+      "Beshta",
+      "Uchta"
+     ],
+     "a": "Ikkita"
+    },
+    {
+     "q_uz": "Sinfda nechta qiz o'qiydi?",
+     "options": [
+      "To'rtta",
+      "O'nta",
+      "Ikkita"
+     ],
+     "a": "To'rtta"
+    }
+   ]
+  },
+  "a1-35": {
+   "names": {
+    "m": "Sotuvchi",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Zaynab bozorda sumka sotib olyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "السَّلَامُ عَلَيْكُمْ. بِكَمْ هَذِهِ الْحَقِيبَةُ؟",
+     "uz": "Assalomu alaykum. Bu sumka qancha turadi?",
+     "audio": "dlg/a1-35-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَعَلَيْكُمُ السَّلَامُ. بِخَمْسِينَ رِيَالًا.",
+     "uz": "Va alaykum assalom. Ellik riyol.",
+     "audio": "dlg/a1-35-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَذَا غَالٍ! بِثَلَاثِينَ؟",
+     "uz": "Bu qimmat! O'ttizga bering?",
+     "audio": "dlg/a1-35-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، بِأَرْبَعِينَ رِيَالًا.",
+     "uz": "Yo'q, qirq riyolga.",
+     "audio": "dlg/a1-35-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "طَيِّبٌ، هَذِهِ أَرْبَعُونَ رِيَالًا.",
+     "uz": "Mayli, mana qirq riyol.",
+     "audio": "dlg/a1-35-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Sotuvchi avval qancha dedi?",
+     "options": [
+      "Ellik riyol",
+      "Qirq riyol",
+      "O'ttiz riyol"
+     ],
+     "a": "Ellik riyol"
+    },
+    {
+     "q_uz": "Zaynab sumkani necha pulga oldi?",
+     "options": [
+      "Qirq riyol",
+      "Ellik riyol",
+      "O'ttiz riyol"
+     ],
+     "a": "Qirq riyol"
+    }
+   ]
+  },
+  "a1-36": {
+   "names": {
+    "m": "Ali",
+    "f": "Xadicha"
+   },
+   "scene_uz": "Ali va Xadicha vaqt haqida gaplashyapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "كَمِ السَّاعَةُ الْآنَ؟",
+     "uz": "Hozir soat necha?",
+     "audio": "dlg/a1-36-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "السَّاعَةُ الثَّانِيَةَ عَشْرَةَ وَالنِّصْفُ.",
+     "uz": "Soat o'n ikki yarim.",
+     "audio": "dlg/a1-36-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "مَتَى صَلَاةُ الظُّهْرِ؟",
+     "uz": "Peshin namozi qachon?",
+     "audio": "dlg/a1-36-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "بَعْدَ نِصْفِ سَاعَةٍ. الْيَوْمَ يَوْمُ الْجُمُعَةِ.",
+     "uz": "Yarim soatdan keyin. Bugun juma kuni.",
+     "audio": "dlg/a1-36-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلْ سَتَذْهَبُ إِلَى الْمَسْجِدِ؟",
+     "uz": "Masjidga borasanmi?",
+     "audio": "dlg/a1-36-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، سَأَذْهَبُ مَعَ أَبِي.",
+     "uz": "Ha, otam bilan boraman.",
+     "audio": "dlg/a1-36-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Hozir soat necha?",
+     "options": [
+      "O'n ikki yarim",
+      "O'n ikki",
+      "Bir yarim"
+     ],
+     "a": "O'n ikki yarim"
+    },
+    {
+     "q_uz": "Peshin namozi qachon?",
+     "options": [
+      "Yarim soatdan keyin",
+      "Bir soatdan keyin",
+      "Hozir"
+     ],
+     "a": "Yarim soatdan keyin"
+    },
+    {
+     "q_uz": "Bugun qaysi kun?",
+     "options": [
+      "Juma",
+      "Shanba",
+      "Dushanba"
+     ],
+     "a": "Juma"
+    }
+   ]
+  },
+  "a1-37": {
+   "names": {
+    "m": "Ofitsiant",
+    "f": "Maryam"
+   },
+   "scene_uz": "Maryam restoranda ovqat buyurtma qilyapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "أَهْلًا وَسَهْلًا! تَفَضَّلِي الْقَائِمَةَ.",
+     "uz": "Xush kelibsiz! Marhamat, menyu.",
+     "audio": "dlg/a1-37-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "شُكْرًا. أُرِيدُ دَجَاجًا وَأَرُزًّا، مِنْ فَضْلِكَ.",
+     "uz": "Rahmat. Tovuq va guruch istayman, iltimos.",
+     "audio": "dlg/a1-37-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "وَمَاذَا تَشْرَبِينَ؟",
+     "uz": "Nima ichasiz?",
+     "audio": "dlg/a1-37-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "عَصِيرًا، مِنْ فَضْلِكَ.",
+     "uz": "Sharbat, iltimos.",
+     "audio": "dlg/a1-37-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هَلْ كَانَ الطَّعَامُ لَذِيذًا؟",
+     "uz": "Ovqat mazali bo'ldimi?",
+     "audio": "dlg/a1-37-5.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ، لَذِيذٌ جِدًّا. الْحِسَابَ، مِنْ فَضْلِكَ.",
+     "uz": "Ha, juda mazali. Hisobni bering, iltimos.",
+     "audio": "dlg/a1-37-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maryam nima buyurtma qildi?",
+     "options": [
+      "Tovuq va guruch",
+      "Go'sht va sabzavot",
+      "Non va sut"
+     ],
+     "a": "Tovuq va guruch"
+    },
+    {
+     "q_uz": "U nima ichdi?",
+     "options": [
+      "Sharbat",
+      "Choy",
+      "Sut"
+     ],
+     "a": "Sharbat"
+    },
+    {
+     "q_uz": "Oxirida nimani so'radi?",
+     "options": [
+      "Hisobni",
+      "Menyuni",
+      "Suvni"
+     ],
+     "a": "Hisobni"
+    }
+   ]
+  },
+  "a1-38": {
+   "names": {
+    "m": "O'tkinchi",
+    "f": "Oysha"
+   },
+   "scene_uz": "Oysha ko'chada yo'l so'rayapti.",
+   "lines": [
+    {
+     "voice": "f",
+     "ar": "عَفْوًا، أَيْنَ مَحَطَّةُ الْحَافِلَاتِ؟",
+     "uz": "Kechirasiz, avtobus bekati qayerda?",
+     "audio": "dlg/a1-38-1.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "اِمْشِي مُسْتَقِيمًا، ثُمَّ عَلَى الْيَمِينِ.",
+     "uz": "To'g'ri yuring, keyin o'ngga.",
+     "audio": "dlg/a1-38-2.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلْ هِيَ بَعِيدَةٌ؟",
+     "uz": "Uzoqmi?",
+     "audio": "dlg/a1-38-3.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "لَا، قَرِيبَةٌ، أَمَامَ الْحَدِيقَةِ.",
+     "uz": "Yo'q, yaqin, bog' ro'parasida.",
+     "audio": "dlg/a1-38-4.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "هَلْ تَذْهَبُ الْحَافِلَةُ إِلَى الْفُنْدُقِ؟",
+     "uz": "Avtobus mehmonxonaga boradimi?",
+     "audio": "dlg/a1-38-5.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "نَعَمْ، الْحَافِلَةُ رَقْمُ خَمْسَةٍ.",
+     "uz": "Ha, beshinchi raqamli avtobus.",
+     "audio": "dlg/a1-38-6.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Oysha nimani qidiryapti?",
+     "options": [
+      "Avtobus bekatini",
+      "Mehmonxonani",
+      "Bog'ni"
+     ],
+     "a": "Avtobus bekatini"
+    },
+    {
+     "q_uz": "Bekat qayerda?",
+     "options": [
+      "Bog' ro'parasida",
+      "Masjid orqasida",
+      "Juda uzoqda"
+     ],
+     "a": "Bog' ro'parasida"
+    },
+    {
+     "q_uz": "Mehmonxonaga qaysi avtobus boradi?",
+     "options": [
+      "5-raqamli",
+      "3-raqamli",
+      "10-raqamli"
+     ],
+     "a": "5-raqamli"
+    }
+   ]
+  },
+  "a1-39": {
+   "names": {
+    "m": "Ahmad",
+    "f": "Zaynab"
+   },
+   "scene_uz": "Ahmad Zaynabdan o'qishi haqida so'rayapti.",
+   "lines": [
+    {
+     "voice": "m",
+     "ar": "كَيْفَ دِرَاسَتُكِ يَا زَيْنَبُ؟",
+     "uz": "O'qishing qanday, Zaynab?",
+     "audio": "dlg/a1-39-1.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "الْحَمْدُ لِلَّهِ، أَنَا تِلْمِيذَةٌ مُجْتَهِدَةٌ!",
+     "uz": "Alhamdulillah, men tirishqoq o'quvchiman!",
+     "audio": "dlg/a1-39-2.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "هَلْ تُرَاجِعِينَ الدُّرُوسَ؟",
+     "uz": "Darslarni takrorlaysanmi?",
+     "audio": "dlg/a1-39-3.mp3"
+    },
+    {
+     "voice": "f",
+     "ar": "نَعَمْ، أُرَاجِعُ كُلَّ يَوْمٍ مَعَ الْمُعَلِّمَةِ.",
+     "uz": "Ha, har kuni o'qituvchi opa bilan takrorlayman.",
+     "audio": "dlg/a1-39-4.mp3"
+    },
+    {
+     "voice": "m",
+     "ar": "الْمُرَاجَعَةُ مُفِيدَةٌ جِدًّا!",
+     "uz": "Takrorlash juda foydali!",
+     "audio": "dlg/a1-39-5.mp3"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Zaynab qanday o'quvchi?",
+     "options": [
+      "Tirishqoq",
+      "Dangasa",
+      "Yangi"
+     ],
+     "a": "Tirishqoq"
+    },
+    {
+     "q_uz": "U kim bilan takrorlaydi?",
+     "options": [
+      "O'qituvchi opa bilan",
+      "Ahmad bilan",
+      "Yolg'iz"
+     ],
+     "a": "O'qituvchi opa bilan"
+    },
+    {
+     "q_uz": "Ahmadning fikricha takrorlash qanday?",
+     "options": [
+      "Juda foydali",
+      "Qiyin",
+      "Keraksiz"
+     ],
+     "a": "Juda foydali"
+    }
+   ]
+  }
+ }
+}

@@ -65,7 +65,7 @@ def test_manifest_matches_content():
     stale = [
         n
         for n, text in build_audio.collect().items()
-        if manifest.get(n) != build_audio._key(text)
+        if manifest.get(n) != build_audio._key(text, n)
     ]
     assert not stale, (
         f"{len(stale)} ta audio eskirgan — `python content/build_audio.py` ishlating: "

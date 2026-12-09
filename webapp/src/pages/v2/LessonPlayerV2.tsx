@@ -15,6 +15,7 @@ import { playAudio } from "../../lib/audio";
 import MashaAllah from "../../components/MashaAllah";
 import ArabicText, { buildLookup, stripHarakat, type RevealInfo } from "./ArabicText";
 import RunQuiz from "./RunQuiz";
+import LessonListen from "./LessonListen";
 import LessonSpeak from "./LessonSpeak";
 import LessonWrite from "./LessonWrite";
 
@@ -80,7 +81,7 @@ export default function LessonPlayerV2({ lessonId, onClose, onFinish, onNext }: 
     if (lesson.hejazi.length) list.push({ k: "hejazi" });
     const s = lesson.skills;
     if (s?.reading?.text_ar) list.push({ k: "skill", i: 0 });
-    if (s?.listening?.audio) list.push({ k: "skill", i: 1 });
+    if (s?.listening?.audio || s?.listening?.dialogue) list.push({ k: "skill", i: 1 });
     if (s?.speaking?.task_uz) list.push({ k: "skill", i: 2 });
     if (s?.writing?.task_uz) list.push({ k: "skill", i: 3 });
     if (lesson.passage?.text_ar) list.push({ k: "passage" });
@@ -735,9 +736,14 @@ function SkillPhase({
   const [revealed, setRevealed] = useState<Set<number>>(new Set());
 
   useEffect(() => {
-    if (which === 1) playAudio(s.listening.audio);
+    if (which === 1 && !s.listening.dialogue) playAudio(s.listening.audio);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [which]);
+
+  // K40: dialog yozilgan darslarda bitta so'z o'rniga ikki kishilik suhbat
+  if (which === 1 && s.listening.dialogue) {
+    return <LessonListen dialogue={s.listening.dialogue} lookup={lookup} onNext={onNext} />;
+  }
 
   if (which === 0) {
     return (

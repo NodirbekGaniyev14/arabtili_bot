@@ -764,9 +764,25 @@ export interface V2SkillQuestion {
   a: string;
 }
 
+/** K40: darsdagi 🎧 TINGLASH dialogi (content/dialogues) — erkak (m) va ayol (f) ovozi */
+export interface V2DialogueLine {
+  voice: "m" | "f";
+  ar: string;
+  uz: string;
+  audio: string;
+}
+
+export interface V2Dialogue {
+  names: { m: string; f: string };
+  scene_uz: string;
+  lines: V2DialogueLine[];
+  /** `a` — to'g'ri javob (options ichida); ball bermaydi, o'z-o'zini tekshirish */
+  questions: { q_uz: string; options: string[]; a: string }[];
+}
+
 export interface V2Skills {
   reading: { text_ar: string; questions: V2SkillQuestion[] };
-  listening: { audio: string; transcript_ar: string; questions: V2SkillQuestion[] };
+  listening: { audio: string; transcript_ar: string; questions: V2SkillQuestion[]; dialogue?: V2Dialogue };
   /** review_from — shu indeksdan boshlab oldingi darslar harflari takrori (#F180, server qo'shadi) */
   speaking: { task_uz: string; target_ar: string[]; eval: string; review_from?: number };
   writing: { task_uz: string; eval: string };
