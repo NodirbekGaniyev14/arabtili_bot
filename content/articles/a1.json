@@ -405,6 +405,414 @@
      "a": "Kitob o'qiydi"
     }
    ]
+  },
+  {
+   "id": "a1-m5",
+   "title_uz": "Mening do'stim",
+   "title_ar": "صَدِيقِي",
+   "cover": "🤝😊",
+   "bg": "violet",
+   "voice": "m",
+   "audio": "art/a1-m5.mp3",
+   "text_ar": "صَدِيقِي اسْمُهُ يُوسُفُ. هُوَ طَوِيلٌ وَقَوِيٌّ، وَعُمْرُهُ عِشْرُونَ سَنَةً. يُوسُفُ طَالِبٌ فِي الْجَامِعَةِ، وَيَدْرُسُ الطِّبَّ. نَلْعَبُ كُرَةَ الْقَدَمِ مَعًا يَوْمَ الْجُمُعَةِ. هُوَ صَدِيقٌ صَادِقٌ، وَأَنَا أُحِبُّهُ.",
+   "sentences": [
+    {
+     "ar": "صَدِيقِي اسْمُهُ يُوسُفُ.",
+     "uz": "Do'stimning ismi Yusuf."
+    },
+    {
+     "ar": "هُوَ طَوِيلٌ وَقَوِيٌّ، وَعُمْرُهُ عِشْرُونَ سَنَةً.",
+     "uz": "U baland bo'yli va kuchli, yoshi yigirmada."
+    },
+    {
+     "ar": "يُوسُفُ طَالِبٌ فِي الْجَامِعَةِ، وَيَدْرُسُ الطِّبَّ.",
+     "uz": "Yusuf universitetda talaba, tibbiyot o'qiydi."
+    },
+    {
+     "ar": "نَلْعَبُ كُرَةَ الْقَدَمِ مَعًا يَوْمَ الْجُمُعَةِ.",
+     "uz": "Juma kuni birga futbol o'ynaymiz."
+    },
+    {
+     "ar": "هُوَ صَدِيقٌ صَادِقٌ، وَأَنَا أُحِبُّهُ.",
+     "uz": "U sodiq do'st, men uni yaxshi ko'raman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "صَدِيقِي",
+     "uz": "do'stim"
+    },
+    {
+     "w": "طَوِيلٌ",
+     "uz": "baland bo'yli"
+    },
+    {
+     "w": "وَقَوِيٌّ",
+     "uz": "va kuchli"
+    },
+    {
+     "w": "وَعُمْرُهُ",
+     "uz": "va yoshi"
+    },
+    {
+     "w": "عِشْرُونَ",
+     "uz": "yigirma"
+    },
+    {
+     "w": "الطِّبَّ",
+     "uz": "tibbiyot"
+    },
+    {
+     "w": "نَلْعَبُ",
+     "uz": "o'ynaymiz"
+    },
+    {
+     "w": "صَادِقٌ",
+     "uz": "rostgo'y, sodiq"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Yusuf necha yoshda?",
+     "options": [
+      "Yigirma",
+      "O'n besh",
+      "O'ttiz"
+     ],
+     "a": "Yigirma"
+    },
+    {
+     "q_uz": "U nima o'qiydi?",
+     "options": [
+      "Tibbiyot",
+      "Arab tili",
+      "Matematika"
+     ],
+     "a": "Tibbiyot"
+    },
+    {
+     "q_uz": "Ular qachon futbol o'ynashadi?",
+     "options": [
+      "Juma kuni",
+      "Har kuni",
+      "Yakshanba kuni"
+     ],
+     "a": "Juma kuni"
+    }
+   ]
+  },
+  {
+   "id": "a1-m6",
+   "title_uz": "Restoranda kechki ovqat",
+   "title_ar": "فِي الْمَطْعَمِ",
+   "cover": "🍽️🍗",
+   "bg": "sun",
+   "voice": "f",
+   "audio": "art/a1-m6.mp3",
+   "text_ar": "ذَهَبْنَا إِلَى الْمَطْعَمِ مَسَاءَ أَمْسِ. طَلَبَ أَبِي لَحْمًا وَأَرُزًّا، وَطَلَبْتُ دَجَاجًا. شَرِبْنَا عَصِيرَ بُرْتُقَالٍ بَارِدًا. كَانَ الطَّعَامُ لَذِيذًا جِدًّا. فِي النِّهَايَةِ دَفَعَ أَبِي الْحِسَابَ، وَقُلْنَا لِلنَّادِلِ: شُكْرًا!",
+   "sentences": [
+    {
+     "ar": "ذَهَبْنَا إِلَى الْمَطْعَمِ مَسَاءَ أَمْسِ.",
+     "uz": "Kecha kechqurun restoranga bordik."
+    },
+    {
+     "ar": "طَلَبَ أَبِي لَحْمًا وَأَرُزًّا، وَطَلَبْتُ دَجَاجًا.",
+     "uz": "Otam go'sht va guruch, men esa tovuq buyurtma qildim."
+    },
+    {
+     "ar": "شَرِبْنَا عَصِيرَ بُرْتُقَالٍ بَارِدًا.",
+     "uz": "Sovuq apelsin sharbati ichdik."
+    },
+    {
+     "ar": "كَانَ الطَّعَامُ لَذِيذًا جِدًّا.",
+     "uz": "Ovqat juda mazali edi."
+    },
+    {
+     "ar": "فِي النِّهَايَةِ دَفَعَ أَبِي الْحِسَابَ، وَقُلْنَا لِلنَّادِلِ: شُكْرًا!",
+     "uz": "Oxirida otam hisobni to'ladi, biz ofitsiantga «rahmat» dedik."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الْمَطْعَمِ",
+     "uz": "restoran"
+    },
+    {
+     "w": "طَلَبَ",
+     "uz": "buyurtma qildi"
+    },
+    {
+     "w": "لَحْمًا",
+     "uz": "go'sht"
+    },
+    {
+     "w": "وَأَرُزًّا",
+     "uz": "va guruch"
+    },
+    {
+     "w": "دَجَاجًا",
+     "uz": "tovuq"
+    },
+    {
+     "w": "بُرْتُقَالٍ",
+     "uz": "apelsin"
+    },
+    {
+     "w": "لَذِيذًا",
+     "uz": "mazali"
+    },
+    {
+     "w": "دَفَعَ",
+     "uz": "to'ladi"
+    },
+    {
+     "w": "الْحِسَابَ",
+     "uz": "hisob"
+    },
+    {
+     "w": "لِلنَّادِلِ",
+     "uz": "ofitsiantga"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ular qachon restoranga borishdi?",
+     "options": [
+      "Kecha kechqurun",
+      "Bugun ertalab",
+      "Juma kuni"
+     ],
+     "a": "Kecha kechqurun"
+    },
+    {
+     "q_uz": "Otasi nima buyurtma qildi?",
+     "options": [
+      "Go'sht va guruch",
+      "Tovuq",
+      "Baliq"
+     ],
+     "a": "Go'sht va guruch"
+    },
+    {
+     "q_uz": "Hisobni kim to'ladi?",
+     "options": [
+      "Otasi",
+      "Onasi",
+      "Ofitsiant"
+     ],
+     "a": "Otasi"
+    }
+   ]
+  },
+  {
+   "id": "a1-m7",
+   "title_uz": "Toshkent",
+   "title_ar": "طَشْقَنْدُ",
+   "cover": "🏙️🌳",
+   "bg": "sky",
+   "voice": "m",
+   "audio": "art/a1-m7.mp3",
+   "text_ar": "طَشْقَنْدُ عَاصِمَةُ أُوزْبَكِسْتَانَ. هِيَ أَكْبَرُ مَدِينَةٍ فِي الْبِلَادِ. فِيهَا حَدَائِقُ جَمِيلَةٌ وَشَوَارِعُ وَاسِعَةٌ. وَفِيهَا أَسْوَاقٌ قَدِيمَةٌ وَمَسَاجِدُ كَثِيرَةٌ. يَسْكُنُ فِي طَشْقَنْدَ أَكْثَرُ مِنْ ثَلَاثَةِ مَلَايِينِ شَخْصٍ. أَنَا أُحِبُّ هَذِهِ الْمَدِينَةَ كَثِيرًا.",
+   "sentences": [
+    {
+     "ar": "طَشْقَنْدُ عَاصِمَةُ أُوزْبَكِسْتَانَ.",
+     "uz": "Toshkent — O'zbekiston poytaxti."
+    },
+    {
+     "ar": "هِيَ أَكْبَرُ مَدِينَةٍ فِي الْبِلَادِ.",
+     "uz": "U mamlakatdagi eng katta shahar."
+    },
+    {
+     "ar": "فِيهَا حَدَائِقُ جَمِيلَةٌ وَشَوَارِعُ وَاسِعَةٌ.",
+     "uz": "Unda chiroyli bog'lar va keng ko'chalar bor."
+    },
+    {
+     "ar": "وَفِيهَا أَسْوَاقٌ قَدِيمَةٌ وَمَسَاجِدُ كَثِيرَةٌ.",
+     "uz": "Unda qadimiy bozorlar va ko'plab masjidlar ham bor."
+    },
+    {
+     "ar": "يَسْكُنُ فِي طَشْقَنْدَ أَكْثَرُ مِنْ ثَلَاثَةِ مَلَايِينِ شَخْصٍ.",
+     "uz": "Toshkentda uch milliondan ortiq kishi yashaydi."
+    },
+    {
+     "ar": "أَنَا أُحِبُّ هَذِهِ الْمَدِينَةَ كَثِيرًا.",
+     "uz": "Men bu shaharni juda yaxshi ko'raman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "عَاصِمَةُ",
+     "uz": "poytaxt"
+    },
+    {
+     "w": "أَكْبَرُ",
+     "uz": "eng katta"
+    },
+    {
+     "w": "الْبِلَادِ",
+     "uz": "mamlakat"
+    },
+    {
+     "w": "حَدَائِقُ",
+     "uz": "bog'lar"
+    },
+    {
+     "w": "وَشَوَارِعُ",
+     "uz": "va ko'chalar"
+    },
+    {
+     "w": "وَاسِعَةٌ",
+     "uz": "keng"
+    },
+    {
+     "w": "أَسْوَاقٌ",
+     "uz": "bozorlar"
+    },
+    {
+     "w": "وَمَسَاجِدُ",
+     "uz": "va masjidlar"
+    },
+    {
+     "w": "مَلَايِينِ",
+     "uz": "millionlar"
+    },
+    {
+     "w": "شَخْصٍ",
+     "uz": "kishi"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Toshkent qanday shahar?",
+     "options": [
+      "O'zbekiston poytaxti",
+      "Kichik qishloq",
+      "Dengiz bo'yidagi shahar"
+     ],
+     "a": "O'zbekiston poytaxti"
+    },
+    {
+     "q_uz": "Toshkentda qancha odam yashaydi?",
+     "options": [
+      "Uch milliondan ortiq",
+      "Bir million",
+      "Besh yuz ming"
+     ],
+     "a": "Uch milliondan ortiq"
+    },
+    {
+     "q_uz": "Toshkentda nimalar bor?",
+     "options": [
+      "Bog'lar, keng ko'chalar, bozorlar",
+      "Faqat zavodlar",
+      "Dengiz va orollar"
+     ],
+     "a": "Bog'lar, keng ko'chalar, bozorlar"
+    }
+   ]
+  },
+  {
+   "id": "a1-m8",
+   "title_uz": "Juma kuni",
+   "title_ar": "يَوْمُ الْجُمُعَةِ",
+   "cover": "🕌🤲",
+   "bg": "mint",
+   "voice": "f",
+   "audio": "art/a1-m8.mp3",
+   "text_ar": "يَوْمُ الْجُمُعَةِ يَوْمٌ مُهِمٌّ عِنْدَ الْمُسْلِمِينَ. يَذْهَبُ الرِّجَالُ إِلَى الْمَسْجِدِ لِصَلَاةِ الْجُمُعَةِ. يَلْبَسُونَ ثِيَابًا نَظِيفَةً، وَيَسْمَعُونَ الْخُطْبَةَ. بَعْدَ الصَّلَاةِ تَجْتَمِعُ الْعَائِلَةُ عَلَى الْغَدَاءِ. أُمِّي تَطْبُخُ الْأَرُزَّ بِاللَّحْمِ فِي هَذَا الْيَوْمِ.",
+   "sentences": [
+    {
+     "ar": "يَوْمُ الْجُمُعَةِ يَوْمٌ مُهِمٌّ عِنْدَ الْمُسْلِمِينَ.",
+     "uz": "Juma kuni musulmonlar uchun muhim kun."
+    },
+    {
+     "ar": "يَذْهَبُ الرِّجَالُ إِلَى الْمَسْجِدِ لِصَلَاةِ الْجُمُعَةِ.",
+     "uz": "Erkaklar juma namoziga masjidga boradi."
+    },
+    {
+     "ar": "يَلْبَسُونَ ثِيَابًا نَظِيفَةً، وَيَسْمَعُونَ الْخُطْبَةَ.",
+     "uz": "Ular toza kiyim kiyishadi va xutbani tinglashadi."
+    },
+    {
+     "ar": "بَعْدَ الصَّلَاةِ تَجْتَمِعُ الْعَائِلَةُ عَلَى الْغَدَاءِ.",
+     "uz": "Namozdan keyin oila tushlikka yig'iladi."
+    },
+    {
+     "ar": "أُمِّي تَطْبُخُ الْأَرُزَّ بِاللَّحْمِ فِي هَذَا الْيَوْمِ.",
+     "uz": "Onam bu kuni go'shtli palov pishiradi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "مُهِمٌّ",
+     "uz": "muhim"
+    },
+    {
+     "w": "الرِّجَالُ",
+     "uz": "erkaklar"
+    },
+    {
+     "w": "لِصَلَاةِ",
+     "uz": "namozi uchun"
+    },
+    {
+     "w": "يَلْبَسُونَ",
+     "uz": "kiyishadi"
+    },
+    {
+     "w": "ثِيَابًا",
+     "uz": "kiyimlar"
+    },
+    {
+     "w": "نَظِيفَةً",
+     "uz": "toza"
+    },
+    {
+     "w": "الْخُطْبَةَ",
+     "uz": "xutba"
+    },
+    {
+     "w": "تَجْتَمِعُ",
+     "uz": "yig'iladi"
+    },
+    {
+     "w": "الْغَدَاءِ",
+     "uz": "tushlik"
+    },
+    {
+     "w": "تَطْبُخُ",
+     "uz": "pishiradi"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Erkaklar juma kuni qayerga boradi?",
+     "options": [
+      "Masjidga",
+      "Bozorga",
+      "Ishga"
+     ],
+     "a": "Masjidga"
+    },
+    {
+     "q_uz": "Namozdan keyin oila nima qiladi?",
+     "options": [
+      "Tushlikka yig'iladi",
+      "Uxlaydi",
+      "Sayohatga chiqadi"
+     ],
+     "a": "Tushlikka yig'iladi"
+    },
+    {
+     "q_uz": "Onasi bu kuni nima pishiradi?",
+     "options": [
+      "Go'shtli palov",
+      "Sho'rva",
+      "Non"
+     ],
+     "a": "Go'shtli palov"
+    }
+   ]
   }
  ]
 }

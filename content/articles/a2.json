@@ -429,6 +429,422 @@
      "a": "Ramazon hayiti"
     }
    ]
+  },
+  {
+   "id": "a2-m5",
+   "title_uz": "Xiva — ochiq osmon ostidagi muzey",
+   "title_ar": "خِيوَةُ",
+   "cover": "🏰🧱",
+   "bg": "sand",
+   "voice": "m",
+   "audio": "art/a2-m5.mp3",
+   "text_ar": "خِيوَةُ مَدِينَةٌ تَارِيخِيَّةٌ فِي غَرْبِ أُوزْبَكِسْتَانَ. فِي وَسَطِهَا مَدِينَةٌ دَاخِلِيَّةٌ قَدِيمَةٌ يُحِيطُ بِهَا سُورٌ عَالٍ. فِيهَا مَسَاجِدُ وَمَدَارِسُ وَقُصُورٌ وَمَآذِنُ جَمِيلَةٌ. وَلِذَلِكَ يُسَمِّيهَا النَّاسُ مُتْحَفًا تَحْتَ السَّمَاءِ. يَأْتِي السُّيَّاحُ إِلَيْهَا فِي الرَّبِيعِ وَالْخَرِيفِ، لِأَنَّ الصَّيْفَ هُنَاكَ حَارٌّ جِدًّا.",
+   "sentences": [
+    {
+     "ar": "خِيوَةُ مَدِينَةٌ تَارِيخِيَّةٌ فِي غَرْبِ أُوزْبَكِسْتَانَ.",
+     "uz": "Xiva — O'zbekiston g'arbidagi tarixiy shahar."
+    },
+    {
+     "ar": "فِي وَسَطِهَا مَدِينَةٌ دَاخِلِيَّةٌ قَدِيمَةٌ يُحِيطُ بِهَا سُورٌ عَالٍ.",
+     "uz": "Uning markazida baland devor bilan o'ralgan qadimiy ichki shahar — Ichan qal'a bor."
+    },
+    {
+     "ar": "فِيهَا مَسَاجِدُ وَمَدَارِسُ وَقُصُورٌ وَمَآذِنُ جَمِيلَةٌ.",
+     "uz": "Unda masjidlar, madrasalar, saroylar va chiroyli minoralar bor."
+    },
+    {
+     "ar": "وَلِذَلِكَ يُسَمِّيهَا النَّاسُ مُتْحَفًا تَحْتَ السَّمَاءِ.",
+     "uz": "Shuning uchun odamlar uni ochiq osmon ostidagi muzey deb atashadi."
+    },
+    {
+     "ar": "يَأْتِي السُّيَّاحُ إِلَيْهَا فِي الرَّبِيعِ وَالْخَرِيفِ، لِأَنَّ الصَّيْفَ هُنَاكَ حَارٌّ جِدًّا.",
+     "uz": "Sayyohlar unga bahor va kuzda kelishadi, chunki u yerda yoz juda issiq."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "تَارِيخِيَّةٌ",
+     "uz": "tarixiy"
+    },
+    {
+     "w": "غَرْبِ",
+     "uz": "g'arb"
+    },
+    {
+     "w": "وَسَطِهَا",
+     "uz": "uning markazi"
+    },
+    {
+     "w": "دَاخِلِيَّةٌ",
+     "uz": "ichki"
+    },
+    {
+     "w": "يُحِيطُ",
+     "uz": "o'rab turadi"
+    },
+    {
+     "w": "سُورٌ",
+     "uz": "qal'a devori"
+    },
+    {
+     "w": "عَالٍ",
+     "uz": "baland"
+    },
+    {
+     "w": "وَقُصُورٌ",
+     "uz": "va saroylar"
+    },
+    {
+     "w": "وَمَآذِنُ",
+     "uz": "va minoralar"
+    },
+    {
+     "w": "مُتْحَفًا",
+     "uz": "muzey"
+    },
+    {
+     "w": "الرَّبِيعِ",
+     "uz": "bahor"
+    },
+    {
+     "w": "وَالْخَرِيفِ",
+     "uz": "va kuz"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Xiva qayerda joylashgan?",
+     "options": [
+      "O'zbekiston g'arbida",
+      "O'zbekiston sharqida",
+      "Poytaxt yonida"
+     ],
+     "a": "O'zbekiston g'arbida"
+    },
+    {
+     "q_uz": "Odamlar Xivani nima deb atashadi?",
+     "options": [
+      "Ochiq osmon ostidagi muzey",
+      "Bog'lar shahri",
+      "Ilm shahri"
+     ],
+     "a": "Ochiq osmon ostidagi muzey"
+    },
+    {
+     "q_uz": "Nega sayyohlar yozda kam keladi?",
+     "options": [
+      "Yoz juda issiq",
+      "Yo'llar yopiq",
+      "Yomg'ir ko'p"
+     ],
+     "a": "Yoz juda issiq"
+    }
+   ]
+  },
+  {
+   "id": "a2-m6",
+   "title_uz": "Kitob — eng yaxshi hamroh",
+   "title_ar": "الْكِتَابُ",
+   "cover": "📖💡",
+   "bg": "violet",
+   "voice": "f",
+   "audio": "art/a2-m6.mp3",
+   "text_ar": "قَالَ الشَّاعِرُ الْعَرَبِيُّ الْمُتَنَبِّي: وَخَيْرُ جَلِيسٍ فِي الزَّمَانِ كِتَابُ. الْقِرَاءَةُ تَفْتَحُ لَنَا أَبْوَابَ الْعِلْمِ، وَتُعَلِّمُنَا كَلِمَاتٍ جَدِيدَةً. مَنْ يَقْرَأُ كَثِيرًا يَكْتُبُ جَيِّدًا وَيَتَكَلَّمُ بِثِقَةٍ. اِقْرَأْ عَشْرَ صَفَحَاتٍ كُلَّ يَوْمٍ، وَبَعْدَ سَنَةٍ تَكُونُ قَدْ قَرَأْتَ أَكْثَرَ مِنْ عَشَرَةِ كُتُبٍ.",
+   "sentences": [
+    {
+     "ar": "قَالَ الشَّاعِرُ الْعَرَبِيُّ الْمُتَنَبِّي: وَخَيْرُ جَلِيسٍ فِي الزَّمَانِ كِتَابُ.",
+     "uz": "Arab shoiri Mutanabbiy aytgan: «Zamonning eng yaxshi hamsuhbati — kitob»."
+    },
+    {
+     "ar": "الْقِرَاءَةُ تَفْتَحُ لَنَا أَبْوَابَ الْعِلْمِ، وَتُعَلِّمُنَا كَلِمَاتٍ جَدِيدَةً.",
+     "uz": "O'qish bizga ilm eshiklarini ochadi va yangi so'zlarni o'rgatadi."
+    },
+    {
+     "ar": "مَنْ يَقْرَأُ كَثِيرًا يَكْتُبُ جَيِّدًا وَيَتَكَلَّمُ بِثِقَةٍ.",
+     "uz": "Ko'p o'qigan yaxshi yozadi va ishonch bilan gapiradi."
+    },
+    {
+     "ar": "اِقْرَأْ عَشْرَ صَفَحَاتٍ كُلَّ يَوْمٍ، وَبَعْدَ سَنَةٍ تَكُونُ قَدْ قَرَأْتَ أَكْثَرَ مِنْ عَشَرَةِ كُتُبٍ.",
+     "uz": "Har kuni o'n sahifa o'qi — bir yildan keyin o'ntadan ortiq kitob o'qigan bo'lasan."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الشَّاعِرُ",
+     "uz": "shoir"
+    },
+    {
+     "w": "جَلِيسٍ",
+     "uz": "hamsuhbat"
+    },
+    {
+     "w": "الزَّمَانِ",
+     "uz": "zamon"
+    },
+    {
+     "w": "الْقِرَاءَةُ",
+     "uz": "o'qish"
+    },
+    {
+     "w": "تَفْتَحُ",
+     "uz": "ochadi"
+    },
+    {
+     "w": "وَتُعَلِّمُنَا",
+     "uz": "va bizga o'rgatadi"
+    },
+    {
+     "w": "وَيَتَكَلَّمُ",
+     "uz": "va gapiradi"
+    },
+    {
+     "w": "بِثِقَةٍ",
+     "uz": "ishonch bilan"
+    },
+    {
+     "w": "صَفَحَاتٍ",
+     "uz": "sahifalar"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Mutanabbiyga ko'ra eng yaxshi hamsuhbat kim?",
+     "options": [
+      "Kitob",
+      "Do'st",
+      "O'qituvchi"
+     ],
+     "a": "Kitob"
+    },
+    {
+     "q_uz": "Ko'p o'qigan odam qanday bo'ladi?",
+     "options": [
+      "Yaxshi yozadi, ishonch bilan gapiradi",
+      "Ko'p uxlaydi",
+      "Tez charchaydi"
+     ],
+     "a": "Yaxshi yozadi, ishonch bilan gapiradi"
+    },
+    {
+     "q_uz": "Kuniga o'n sahifa o'qisang, bir yilda nechta kitob bo'ladi?",
+     "options": [
+      "O'ntadan ortiq",
+      "Bitta",
+      "Ikkita"
+     ],
+     "a": "O'ntadan ortiq"
+    }
+   ]
+  },
+  {
+   "id": "a2-m7",
+   "title_uz": "Ota-onaga hurmat",
+   "title_ar": "بِرُّ الْوَالِدَيْنِ",
+   "cover": "👵👴❤️",
+   "bg": "rose",
+   "voice": "m",
+   "audio": "art/a2-m7.mp3",
+   "text_ar": "فِي ثَقَافَتِنَا لِلْوَالِدَيْنِ مَكَانَةٌ عَظِيمَةٌ. نَحْنُ نُسَلِّمُ عَلَيْهِمَا أَوَّلًا، وَنَسْتَمِعُ إِلَى نَصِيحَتِهِمَا. وَعِنْدَمَا يَكْبُرَانِ، نُسَاعِدُهُمَا فِي الْبَيْتِ وَنَزُورُهُمَا كَثِيرًا. قَالَ اللَّهُ تَعَالَى: وَبِالْوَالِدَيْنِ إِحْسَانًا. رِضَا الْوَالِدَيْنِ مِفْتَاحُ النَّجَاحِ فِي الْحَيَاةِ.",
+   "sentences": [
+    {
+     "ar": "فِي ثَقَافَتِنَا لِلْوَالِدَيْنِ مَكَانَةٌ عَظِيمَةٌ.",
+     "uz": "Madaniyatimizda ota-onaning o'rni juda ulug'."
+    },
+    {
+     "ar": "نَحْنُ نُسَلِّمُ عَلَيْهِمَا أَوَّلًا، وَنَسْتَمِعُ إِلَى نَصِيحَتِهِمَا.",
+     "uz": "Biz ularga birinchi bo'lib salom beramiz va nasihatlariga quloq solamiz."
+    },
+    {
+     "ar": "وَعِنْدَمَا يَكْبُرَانِ، نُسَاعِدُهُمَا فِي الْبَيْتِ وَنَزُورُهُمَا كَثِيرًا.",
+     "uz": "Ular keksayganda uyda yordam beramiz va tez-tez ziyorat qilamiz."
+    },
+    {
+     "ar": "قَالَ اللَّهُ تَعَالَى: وَبِالْوَالِدَيْنِ إِحْسَانًا.",
+     "uz": "Alloh taolo: «Ota-onaga yaxshilik qilinglar», degan."
+    },
+    {
+     "ar": "رِضَا الْوَالِدَيْنِ مِفْتَاحُ النَّجَاحِ فِي الْحَيَاةِ.",
+     "uz": "Ota-ona roziligi — hayotdagi muvaffaqiyat kaliti."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "ثَقَافَتِنَا",
+     "uz": "madaniyatimiz"
+    },
+    {
+     "w": "لِلْوَالِدَيْنِ",
+     "uz": "ota-ona uchun"
+    },
+    {
+     "w": "مَكَانَةٌ",
+     "uz": "o'rin, maqom"
+    },
+    {
+     "w": "نُسَلِّمُ",
+     "uz": "salom beramiz"
+    },
+    {
+     "w": "نَصِيحَتِهِمَا",
+     "uz": "ularning nasihati"
+    },
+    {
+     "w": "يَكْبُرَانِ",
+     "uz": "(ikkovi) keksayadi"
+    },
+    {
+     "w": "وَنَزُورُهُمَا",
+     "uz": "va ularni ziyorat qilamiz"
+    },
+    {
+     "w": "إِحْسَانًا",
+     "uz": "yaxshilik"
+    },
+    {
+     "w": "رِضَا",
+     "uz": "rozilik"
+    },
+    {
+     "w": "مِفْتَاحُ",
+     "uz": "kalit"
+    },
+    {
+     "w": "النَّجَاحِ",
+     "uz": "muvaffaqiyat"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Matnga ko'ra kim birinchi salom beradi?",
+     "options": [
+      "Farzandlar",
+      "Mehmonlar",
+      "Qo'shnilar"
+     ],
+     "a": "Farzandlar"
+    },
+    {
+     "q_uz": "Ota-ona keksayganda nima qilamiz?",
+     "options": [
+      "Yordam berib, tez-tez ziyorat qilamiz",
+      "Kamroq ko'ramiz",
+      "Boshqa shaharga ketamiz"
+     ],
+     "a": "Yordam berib, tez-tez ziyorat qilamiz"
+    },
+    {
+     "q_uz": "Matnga ko'ra muvaffaqiyat kaliti nima?",
+     "options": [
+      "Ota-ona roziligi",
+      "Pul",
+      "Omad"
+     ],
+     "a": "Ota-ona roziligi"
+    }
+   ]
+  },
+  {
+   "id": "a2-m8",
+   "title_uz": "Sport va sog'liq",
+   "title_ar": "الرِّيَاضَةُ وَالصِّحَّةُ",
+   "cover": "⚽🏃",
+   "bg": "mint",
+   "voice": "f",
+   "audio": "art/a2-m8.mp3",
+   "text_ar": "الرِّيَاضَةُ مُهِمَّةٌ لِلْجِسْمِ وَالْعَقْلِ. يَنْصَحُ الْأَطِبَّاءُ بِالْمَشْيِ نِصْفَ سَاعَةٍ كُلَّ يَوْمٍ. كُرَةُ الْقَدَمِ أَشْهَرُ رِيَاضَةٍ فِي أُوزْبَكِسْتَانَ، وَيُحِبُّهَا الْكِبَارُ وَالصِّغَارُ. وَالسِّبَاحَةُ أَيْضًا رِيَاضَةٌ مُفِيدَةٌ جِدًّا. مَنْ يُمَارِسُ الرِّيَاضَةَ يَنَامُ جَيِّدًا، وَيَشْعُرُ بِالنَّشَاطِ.",
+   "sentences": [
+    {
+     "ar": "الرِّيَاضَةُ مُهِمَّةٌ لِلْجِسْمِ وَالْعَقْلِ.",
+     "uz": "Sport tana va aql uchun muhim."
+    },
+    {
+     "ar": "يَنْصَحُ الْأَطِبَّاءُ بِالْمَشْيِ نِصْفَ سَاعَةٍ كُلَّ يَوْمٍ.",
+     "uz": "Shifokorlar har kuni yarim soat piyoda yurishni maslahat beradi."
+    },
+    {
+     "ar": "كُرَةُ الْقَدَمِ أَشْهَرُ رِيَاضَةٍ فِي أُوزْبَكِسْتَانَ، وَيُحِبُّهَا الْكِبَارُ وَالصِّغَارُ.",
+     "uz": "Futbol O'zbekistondagi eng mashhur sport, uni katta-kichik yaxshi ko'radi."
+    },
+    {
+     "ar": "وَالسِّبَاحَةُ أَيْضًا رِيَاضَةٌ مُفِيدَةٌ جِدًّا.",
+     "uz": "Suzish ham juda foydali sport."
+    },
+    {
+     "ar": "مَنْ يُمَارِسُ الرِّيَاضَةَ يَنَامُ جَيِّدًا، وَيَشْعُرُ بِالنَّشَاطِ.",
+     "uz": "Sport bilan shug'ullangan odam yaxshi uxlaydi va o'zini tetik his qiladi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الرِّيَاضَةُ",
+     "uz": "sport"
+    },
+    {
+     "w": "لِلْجِسْمِ",
+     "uz": "tana uchun"
+    },
+    {
+     "w": "وَالْعَقْلِ",
+     "uz": "va aql"
+    },
+    {
+     "w": "يَنْصَحُ",
+     "uz": "maslahat beradi"
+    },
+    {
+     "w": "بِالْمَشْيِ",
+     "uz": "piyoda yurish"
+    },
+    {
+     "w": "أَشْهَرُ",
+     "uz": "eng mashhur"
+    },
+    {
+     "w": "وَالسِّبَاحَةُ",
+     "uz": "va suzish"
+    },
+    {
+     "w": "مُفِيدَةٌ",
+     "uz": "foydali"
+    },
+    {
+     "w": "يُمَارِسُ",
+     "uz": "shug'ullanadi"
+    },
+    {
+     "w": "بِالنَّشَاطِ",
+     "uz": "tetiklik bilan"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Shifokorlar har kuni nima qilishni maslahat beradi?",
+     "options": [
+      "Yarim soat yurishni",
+      "Ikki soat yugurishni",
+      "Ko'proq uxlashni"
+     ],
+     "a": "Yarim soat yurishni"
+    },
+    {
+     "q_uz": "O'zbekistonda eng mashhur sport qaysi?",
+     "options": [
+      "Futbol",
+      "Suzish",
+      "Tennis"
+     ],
+     "a": "Futbol"
+    },
+    {
+     "q_uz": "Sport bilan shug'ullangan odam qanday bo'ladi?",
+     "options": [
+      "Yaxshi uxlaydi, tetik yuradi",
+      "Tez charchaydi",
+      "Ko'p ovqat yeydi"
+     ],
+     "a": "Yaxshi uxlaydi, tetik yuradi"
+    }
+   ]
   }
  ]
 }

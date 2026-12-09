@@ -477,6 +477,470 @@
      "a": "Bir soat oldin telefonni qo'yishni"
     }
    ]
+  },
+  {
+   "id": "b1-m5",
+   "title_uz": "Mirzo Ulug'bek — osmon olimi",
+   "title_ar": "مِيرْزَا أُولُوغ بِيك",
+   "cover": "🔭✨",
+   "bg": "night",
+   "voice": "m",
+   "audio": "art/b1-m5.mp3",
+   "text_ar": "كان ميرزا أولوغ بيك حفيد الأمير تيمور، وحكم سمرقند نحو أربعين سنة. لكنه لم يكن حاكمًا فقط، بل كان عالمًا كبيرًا في الفلك والرياضيات. بنى في سمرقند مدرسة مشهورة في ساحة ريجستان، ودرّس فيها بنفسه. ثم بنى مرصدًا كبيرًا لمراقبة النجوم. وأعدّ مع علمائه جدولًا لأكثر من ألف نجم، وكان من أدق الجداول في عصره. وما زال السياح يزورون بقايا مرصده في سمرقند حتى اليوم.",
+   "sentences": [
+    {
+     "ar": "كان ميرزا أولوغ بيك حفيد الأمير تيمور، وحكم سمرقند نحو أربعين سنة.",
+     "uz": "Mirzo Ulug'bek Amir Temurning nabirasi bo'lib, Samarqandni qariyb qirq yil boshqargan."
+    },
+    {
+     "ar": "لكنه لم يكن حاكمًا فقط، بل كان عالمًا كبيرًا في الفلك والرياضيات.",
+     "uz": "Lekin u faqat hukmdor emas, astronomiya va matematika bo'yicha buyuk olim ham edi."
+    },
+    {
+     "ar": "بنى في سمرقند مدرسة مشهورة في ساحة ريجستان، ودرّس فيها بنفسه.",
+     "uz": "U Samarqanddagi Registon maydonida mashhur madrasa qurdirib, unda o'zi dars bergan."
+    },
+    {
+     "ar": "ثم بنى مرصدًا كبيرًا لمراقبة النجوم.",
+     "uz": "Keyin yulduzlarni kuzatish uchun katta rasadxona qurdirgan."
+    },
+    {
+     "ar": "وأعدّ مع علمائه جدولًا لأكثر من ألف نجم، وكان من أدق الجداول في عصره.",
+     "uz": "Olimlari bilan mingdan ortiq yulduz jadvalini tuzgan; bu o'z davrining eng aniq jadvallaridan biri edi."
+    },
+    {
+     "ar": "وما زال السياح يزورون بقايا مرصده في سمرقند حتى اليوم.",
+     "uz": "Sayyohlar uning rasadxonasi qoldiqlarini bugungacha ziyorat qilishadi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "حفيد",
+     "uz": "nabira"
+    },
+    {
+     "w": "وحكم",
+     "uz": "va boshqardi"
+    },
+    {
+     "w": "حاكمًا",
+     "uz": "hukmdor"
+    },
+    {
+     "w": "الفلك",
+     "uz": "astronomiya, falakiyot"
+    },
+    {
+     "w": "ساحة",
+     "uz": "maydon"
+    },
+    {
+     "w": "بنفسه",
+     "uz": "o'zi"
+    },
+    {
+     "w": "مرصدًا",
+     "uz": "rasadxona"
+    },
+    {
+     "w": "لمراقبة",
+     "uz": "kuzatish uchun"
+    },
+    {
+     "w": "النجوم",
+     "uz": "yulduzlar"
+    },
+    {
+     "w": "وأعدّ",
+     "uz": "va tayyorladi"
+    },
+    {
+     "w": "جدولًا",
+     "uz": "jadval"
+    },
+    {
+     "w": "أدق",
+     "uz": "eng aniq"
+    },
+    {
+     "w": "بقايا",
+     "uz": "qoldiqlar"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ulug'bek kimning nabirasi?",
+     "options": [
+      "Amir Temurning",
+      "Bobur Mirzoning",
+      "Ibn Sinoning"
+     ],
+     "a": "Amir Temurning"
+    },
+    {
+     "q_uz": "U Samarqandda nimalar qurdirgan?",
+     "options": [
+      "Madrasa va rasadxona",
+      "Ko'prik va qal'a",
+      "Bozor va hammom"
+     ],
+     "a": "Madrasa va rasadxona"
+    },
+    {
+     "q_uz": "Uning jadvalida nechta yulduz bor?",
+     "options": [
+      "Mingdan ortiq",
+      "Yuzta",
+      "O'n mingta"
+     ],
+     "a": "Mingdan ortiq"
+    }
+   ]
+  },
+  {
+   "id": "b1-m6",
+   "title_uz": "Internetda xavfsizlik",
+   "title_ar": "الْأَمَانُ عَلَى الْإِنْتَرْنِتْ",
+   "cover": "🔒💻",
+   "bg": "sky",
+   "voice": "f",
+   "audio": "art/b1-m6.mp3",
+   "text_ar": "أصبح الإنترنت جزءًا من حياتنا، لكنه يحمل أخطارًا أيضًا. فبعض الناس يحاولون سرقة كلمات المرور والأموال عبر رسائل مزيفة. لذلك لا تعطِ رقمك السري أو رمز التحقق لأي شخص، حتى لو قال إنه موظف في البنك. ولا تفتح الروابط الغريبة التي تصلك من أرقام لا تعرفها. واستخدم كلمة مرور قوية ومختلفة لكل حساب. فالحذر اليوم أفضل من الندم غدًا.",
+   "sentences": [
+    {
+     "ar": "أصبح الإنترنت جزءًا من حياتنا، لكنه يحمل أخطارًا أيضًا.",
+     "uz": "Internet hayotimizning bir qismiga aylandi, lekin uning xavflari ham bor."
+    },
+    {
+     "ar": "فبعض الناس يحاولون سرقة كلمات المرور والأموال عبر رسائل مزيفة.",
+     "uz": "Ba'zilar soxta xabarlar orqali parol va pullarni o'g'irlashga urinadi."
+    },
+    {
+     "ar": "لذلك لا تعطِ رقمك السري أو رمز التحقق لأي شخص، حتى لو قال إنه موظف في البنك.",
+     "uz": "Shuning uchun PIN kod yoki tasdiqlash kodini hech kimga berma, hatto u o'zini bank xodimi desa ham."
+    },
+    {
+     "ar": "ولا تفتح الروابط الغريبة التي تصلك من أرقام لا تعرفها.",
+     "uz": "Notanish raqamlardan kelgan g'alati havolalarni ochma."
+    },
+    {
+     "ar": "واستخدم كلمة مرور قوية ومختلفة لكل حساب.",
+     "uz": "Har bir akkaunt uchun kuchli va har xil parol ishlat."
+    },
+    {
+     "ar": "فالحذر اليوم أفضل من الندم غدًا.",
+     "uz": "Bugungi ehtiyotkorlik ertangi pushaymondan yaxshiroq."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "أخطارًا",
+     "uz": "xavflar"
+    },
+    {
+     "w": "يحاولون",
+     "uz": "urinishadi"
+    },
+    {
+     "w": "سرقة",
+     "uz": "o'g'irlash"
+    },
+    {
+     "w": "المرور",
+     "uz": "o'tish (كلمة المرور — parol)"
+    },
+    {
+     "w": "مزيفة",
+     "uz": "soxta"
+    },
+    {
+     "w": "التحقق",
+     "uz": "tasdiqlash"
+    },
+    {
+     "w": "موظف",
+     "uz": "xodim"
+    },
+    {
+     "w": "الروابط",
+     "uz": "havolalar"
+    },
+    {
+     "w": "الغريبة",
+     "uz": "g'alati, begona"
+    },
+    {
+     "w": "حساب",
+     "uz": "akkaunt, hisob"
+    },
+    {
+     "w": "فالحذر",
+     "uz": "ehtiyotkorlik"
+    },
+    {
+     "w": "الندم",
+     "uz": "pushaymonlik"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Firibgarlar nimani o'g'irlashga urinadi?",
+     "options": [
+      "Parol va pullarni",
+      "Telefonlarni",
+      "Kitoblarni"
+     ],
+     "a": "Parol va pullarni"
+    },
+    {
+     "q_uz": "O'zini bank xodimi degan odamga tasdiqlash kodini berish kerakmi?",
+     "options": [
+      "Yo'q, hech kimga",
+      "Ha, beriladi",
+      "Faqat bir marta"
+     ],
+     "a": "Yo'q, hech kimga"
+    },
+    {
+     "q_uz": "Parol qanday bo'lishi kerak?",
+     "options": [
+      "Kuchli va har akkauntga boshqa",
+      "Qisqa va oson",
+      "Hamma joyda bir xil"
+     ],
+     "a": "Kuchli va har akkauntga boshqa"
+    }
+   ]
+  },
+  {
+   "id": "b1-m7",
+   "title_uz": "Ko'ngillilik va hashar",
+   "title_ar": "الْعَمَلُ التَّطَوُّعِيُّ",
+   "cover": "🤲🌱",
+   "bg": "mint",
+   "voice": "m",
+   "audio": "art/b1-m7.mp3",
+   "text_ar": "العمل التطوعي هو أن تساعد الناس دون أن تنتظر أجرًا. يمكن أن تنظف حديقة الحي مع جيرانك، أو تعلّم الأطفال القراءة، أو تزور المرضى في المستشفى. وفي ثقافتنا الأوزبكية تقليد جميل اسمه هَشَر، حيث يجتمع أهل المحلة لمساعدة بعضهم في البناء والتنظيف. والمتطوع يشعر بالسعادة، لأنه يرى أثر عمله في وجوه الناس. قال النبي صلى الله عليه وسلم: خير الناس أنفعهم للناس.",
+   "sentences": [
+    {
+     "ar": "العمل التطوعي هو أن تساعد الناس دون أن تنتظر أجرًا.",
+     "uz": "Ko'ngillilik — haq kutmasdan odamlarga yordam berish."
+    },
+    {
+     "ar": "يمكن أن تنظف حديقة الحي مع جيرانك، أو تعلّم الأطفال القراءة، أو تزور المرضى في المستشفى.",
+     "uz": "Qo'shnilaring bilan mahalla bog'ini tozalashing, bolalarga o'qishni o'rgatishing yoki kasalxonadagi bemorlarni ko'rgani borishing mumkin."
+    },
+    {
+     "ar": "وفي ثقافتنا الأوزبكية تقليد جميل اسمه هَشَر، حيث يجتمع أهل المحلة لمساعدة بعضهم في البناء والتنظيف.",
+     "uz": "O'zbek madaniyatida «hashar» degan go'zal an'ana bor: mahalla ahli qurilish va tozalashda bir-biriga yordam berish uchun yig'iladi."
+    },
+    {
+     "ar": "والمتطوع يشعر بالسعادة، لأنه يرى أثر عمله في وجوه الناس.",
+     "uz": "Ko'ngilli baxtni his qiladi, chunki o'z mehnatining natijasini odamlar yuzida ko'radi."
+    },
+    {
+     "ar": "قال النبي صلى الله عليه وسلم: خير الناس أنفعهم للناس.",
+     "uz": "Payg'ambarimiz (s.a.v.): «Odamlarning yaxshisi — odamlarga eng foydalisi», deganlar."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "التطوعي",
+     "uz": "ko'ngillilik, ixtiyoriy"
+    },
+    {
+     "w": "أجرًا",
+     "uz": "haq, mukofot"
+    },
+    {
+     "w": "تنظف",
+     "uz": "tozalaysan"
+    },
+    {
+     "w": "الحي",
+     "uz": "mahalla, tuman"
+    },
+    {
+     "w": "الأطفال",
+     "uz": "bolalar"
+    },
+    {
+     "w": "المرضى",
+     "uz": "bemorlar"
+    },
+    {
+     "w": "تقليد",
+     "uz": "an'ana"
+    },
+    {
+     "w": "المحلة",
+     "uz": "mahalla"
+    },
+    {
+     "w": "البناء",
+     "uz": "qurilish"
+    },
+    {
+     "w": "والمتطوع",
+     "uz": "va ko'ngilli"
+    },
+    {
+     "w": "أثر",
+     "uz": "iz, natija"
+    },
+    {
+     "w": "وجوه",
+     "uz": "yuzlar"
+    },
+    {
+     "w": "أنفعهم",
+     "uz": "eng foydalisi"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ko'ngillilik nima?",
+     "options": [
+      "Haq kutmasdan yordam berish",
+      "Pullik ish",
+      "Majburiy vazifa"
+     ],
+     "a": "Haq kutmasdan yordam berish"
+    },
+    {
+     "q_uz": "Hasharda nima qilinadi?",
+     "options": [
+      "Mahalla ahli bir-biriga yordam beradi",
+      "Bozor ochiladi",
+      "Musobaqa o'tkaziladi"
+     ],
+     "a": "Mahalla ahli bir-biriga yordam beradi"
+    },
+    {
+     "q_uz": "Hadisga ko'ra odamlarning yaxshisi kim?",
+     "options": [
+      "Odamlarga eng foydalisi",
+      "Eng boyi",
+      "Eng kuchlisi"
+     ],
+     "a": "Odamlarga eng foydalisi"
+    }
+   ]
+  },
+  {
+   "id": "b1-m8",
+   "title_uz": "Arab tili — dunyo tili",
+   "title_ar": "الْعَرَبِيَّةُ لُغَةُ الْعَالَمِ",
+   "cover": "🌍🗣️",
+   "bg": "sun",
+   "voice": "f",
+   "audio": "art/b1-m8.mp3",
+   "text_ar": "يتحدث العربية أكثر من أربعمئة مليون إنسان في العالم. وهي اللغة الرسمية في أكثر من عشرين دولة، وإحدى اللغات الست الرسمية في الأمم المتحدة. ويحتفل العالم باليوم العالمي للغة العربية في الثامن عشر من ديسمبر كل عام. تُكتب العربية من اليمين إلى اليسار، وحروفها ثمانية وعشرون حرفًا. وفي اللغة الأوزبكية كلمات عربية كثيرة، مثل كتاب ومكتب وعلم وقلم. فأنت تعرف كلمات عربية كثيرة قبل أن تبدأ الدراسة!",
+   "sentences": [
+    {
+     "ar": "يتحدث العربية أكثر من أربعمئة مليون إنسان في العالم.",
+     "uz": "Dunyoda to'rt yuz milliondan ortiq odam arabcha gapiradi."
+    },
+    {
+     "ar": "وهي اللغة الرسمية في أكثر من عشرين دولة، وإحدى اللغات الست الرسمية في الأمم المتحدة.",
+     "uz": "U yigirmadan ortiq davlatning rasmiy tili va BMTning oltita rasmiy tilidan biri."
+    },
+    {
+     "ar": "ويحتفل العالم باليوم العالمي للغة العربية في الثامن عشر من ديسمبر كل عام.",
+     "uz": "Dunyo har yili 18-dekabrda Xalqaro arab tili kunini nishonlaydi."
+    },
+    {
+     "ar": "تُكتب العربية من اليمين إلى اليسار، وحروفها ثمانية وعشرون حرفًا.",
+     "uz": "Arabcha o'ngdan chapga yoziladi, harflari yigirma sakkizta."
+    },
+    {
+     "ar": "وفي اللغة الأوزبكية كلمات عربية كثيرة، مثل كتاب ومكتب وعلم وقلم.",
+     "uz": "O'zbek tilida kitob, maktab, ilm, qalam kabi arabcha so'zlar ko'p."
+    },
+    {
+     "ar": "فأنت تعرف كلمات عربية كثيرة قبل أن تبدأ الدراسة!",
+     "uz": "Demak, sen o'qishni boshlamasdan oldin ham ko'p arabcha so'z bilasan!"
+    }
+   ],
+   "glossary": [
+    {
+     "w": "يتحدث",
+     "uz": "gapiradi"
+    },
+    {
+     "w": "مليون",
+     "uz": "million"
+    },
+    {
+     "w": "الرسمية",
+     "uz": "rasmiy"
+    },
+    {
+     "w": "دولة",
+     "uz": "davlat"
+    },
+    {
+     "w": "وإحدى",
+     "uz": "va biri"
+    },
+    {
+     "w": "الأمم",
+     "uz": "millatlar (الأمم المتحدة — BMT)"
+    },
+    {
+     "w": "المتحدة",
+     "uz": "birlashgan"
+    },
+    {
+     "w": "ويحتفل",
+     "uz": "va nishonlaydi"
+    },
+    {
+     "w": "اليمين",
+     "uz": "o'ng"
+    },
+    {
+     "w": "اليسار",
+     "uz": "chap"
+    },
+    {
+     "w": "وحروفها",
+     "uz": "va harflari"
+    },
+    {
+     "w": "تبدأ",
+     "uz": "boshlaysan"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Arabcha necha million odam gapiradi?",
+     "options": [
+      "To'rt yuz milliondan ortiq",
+      "Yuz million",
+      "Bir milliard"
+     ],
+     "a": "To'rt yuz milliondan ortiq"
+    },
+    {
+     "q_uz": "Xalqaro arab tili kuni qachon?",
+     "options": [
+      "18-dekabr",
+      "21-mart",
+      "1-sentabr"
+     ],
+     "a": "18-dekabr"
+    },
+    {
+     "q_uz": "Arabcha qanday yoziladi?",
+     "options": [
+      "O'ngdan chapga",
+      "Chapdan o'ngga",
+      "Yuqoridan pastga"
+     ],
+     "a": "O'ngdan chapga"
+    }
+   ]
   }
  ]
 }

@@ -533,6 +533,502 @@
      "a": "Masofaviy ish tufayli"
     }
    ]
+  },
+  {
+   "id": "b2-m5",
+   "title_uz": "Iqlim o'zgarishi",
+   "title_ar": "تَغَيُّرُ الْمُنَاخِ",
+   "cover": "🌡️🌍",
+   "bg": "sun",
+   "voice": "m",
+   "audio": "art/b2-m5.mp3",
+   "text_ar": "يشهد كوكبنا في العقود الأخيرة ارتفاعًا ملحوظًا في درجات الحرارة. ويرى أغلب العلماء أن السبب الرئيسي هو الغازات الناتجة عن حرق الفحم والنفط والغاز. ومن نتائج هذا التغير ذوبان الأنهار الجليدية، وارتفاع مستوى البحار، وكثرة موجات الجفاف والفيضانات. وتتأثر آسيا الوسطى بشكل خاص، لأن أنهارها تعتمد على ثلوج الجبال. ولمواجهة هذه المشكلة تسعى الدول إلى استخدام الطاقة الشمسية وطاقة الرياح بدلًا من الوقود التقليدي. لكن الحل لا يقتصر على الحكومات، فكل واحد منا يستطيع أن يقلل استهلاك الكهرباء والماء ويزرع شجرة.",
+   "sentences": [
+    {
+     "ar": "يشهد كوكبنا في العقود الأخيرة ارتفاعًا ملحوظًا في درجات الحرارة.",
+     "uz": "So'nggi o'n yilliklarda sayyoramizda harorat sezilarli darajada ko'tarilmoqda."
+    },
+    {
+     "ar": "ويرى أغلب العلماء أن السبب الرئيسي هو الغازات الناتجة عن حرق الفحم والنفط والغاز.",
+     "uz": "Olimlarning ko'pchiligi asosiy sabab ko'mir, neft va gaz yoqilganda chiqadigan gazlar, deb hisoblaydi."
+    },
+    {
+     "ar": "ومن نتائج هذا التغير ذوبان الأنهار الجليدية، وارتفاع مستوى البحار، وكثرة موجات الجفاف والفيضانات.",
+     "uz": "Bu o'zgarishning oqibatlari — muzliklarning erishi, dengiz sathining ko'tarilishi, qurg'oqchilik va toshqinlarning ko'payishi."
+    },
+    {
+     "ar": "وتتأثر آسيا الوسطى بشكل خاص، لأن أنهارها تعتمد على ثلوج الجبال.",
+     "uz": "Markaziy Osiyo ayniqsa ta'sirlanadi, chunki uning daryolari tog' qorlariga bog'liq."
+    },
+    {
+     "ar": "ولمواجهة هذه المشكلة تسعى الدول إلى استخدام الطاقة الشمسية وطاقة الرياح بدلًا من الوقود التقليدي.",
+     "uz": "Bu muammoga qarshi davlatlar an'anaviy yoqilg'i o'rniga quyosh va shamol energiyasidan foydalanishga intilmoqda."
+    },
+    {
+     "ar": "لكن الحل لا يقتصر على الحكومات، فكل واحد منا يستطيع أن يقلل استهلاك الكهرباء والماء ويزرع شجرة.",
+     "uz": "Lekin yechim faqat hukumatlar zimmasida emas: har birimiz elektr va suv sarfini kamaytirib, daraxt eka olamiz."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "كوكبنا",
+     "uz": "sayyoramiz"
+    },
+    {
+     "w": "العقود",
+     "uz": "o'n yilliklar"
+    },
+    {
+     "w": "ملحوظًا",
+     "uz": "sezilarli"
+    },
+    {
+     "w": "الحرارة",
+     "uz": "harorat"
+    },
+    {
+     "w": "الغازات",
+     "uz": "gazlar"
+    },
+    {
+     "w": "حرق",
+     "uz": "yoqish"
+    },
+    {
+     "w": "الفحم",
+     "uz": "ko'mir"
+    },
+    {
+     "w": "والنفط",
+     "uz": "va neft"
+    },
+    {
+     "w": "ذوبان",
+     "uz": "erish"
+    },
+    {
+     "w": "الجليدية",
+     "uz": "muzli (الأنهار الجليدية — muzliklar)"
+    },
+    {
+     "w": "مستوى",
+     "uz": "sath, daraja"
+    },
+    {
+     "w": "الجفاف",
+     "uz": "qurg'oqchilik"
+    },
+    {
+     "w": "والفيضانات",
+     "uz": "va toshqinlar"
+    },
+    {
+     "w": "ثلوج",
+     "uz": "qorlar"
+    },
+    {
+     "w": "الطاقة",
+     "uz": "energiya"
+    },
+    {
+     "w": "الوقود",
+     "uz": "yoqilg'i"
+    },
+    {
+     "w": "استهلاك",
+     "uz": "iste'mol, sarf"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Olimlarga ko'ra isishning asosiy sababi nima?",
+     "options": [
+      "Ko'mir, neft va gaz yoqishdan chiqadigan gazlar",
+      "Quyoshning kattalashishi",
+      "Aholining kamayishi"
+     ],
+     "a": "Ko'mir, neft va gaz yoqishdan chiqadigan gazlar"
+    },
+    {
+     "q_uz": "Nega Markaziy Osiyo ayniqsa ta'sirlanadi?",
+     "options": [
+      "Daryolari tog' qorlariga bog'liq",
+      "Dengizga juda yaqin",
+      "O'rmonlari ko'p"
+     ],
+     "a": "Daryolari tog' qorlariga bog'liq"
+    },
+    {
+     "q_uz": "Har birimiz nima qila olamiz?",
+     "options": [
+      "Elektr va suvni tejab, daraxt ekish",
+      "Hech narsa",
+      "Faqat hukumatni kutish"
+     ],
+     "a": "Elektr va suvni tejab, daraxt ekish"
+    }
+   ]
+  },
+  {
+   "id": "b2-m6",
+   "title_uz": "Sabr va muvaffaqiyat",
+   "title_ar": "الصَّبْرُ وَالنَّجَاحُ",
+   "cover": "🧗🏔️",
+   "bg": "violet",
+   "voice": "f",
+   "audio": "art/b2-m6.mp3",
+   "text_ar": "كثيرًا ما نرى الناجحين ونظن أن النجاح جاءهم بسهولة. لكن الحقيقة أن وراء كل نجاح سنوات من التعب والمحاولات الفاشلة. فتعلم لغة جديدة مثلًا يشبه تسلق جبل عالٍ: الخطوات الأولى سهلة، ثم يصبح الطريق صعبًا. وفي هذه المرحلة يتوقف كثيرون، لأنهم لا يرون تقدمًا سريعًا. أما من يواصل كل يوم ولو قليلًا، فإنه يصل إلى القمة في النهاية. وقد قيل قديمًا: من جدّ وجد، ومن زرع حصد. فلا تقارن بدايتك بنهاية غيرك.",
+   "sentences": [
+    {
+     "ar": "كثيرًا ما نرى الناجحين ونظن أن النجاح جاءهم بسهولة.",
+     "uz": "Ko'pincha muvaffaqiyatli odamlarni ko'rib, muvaffaqiyat ularga oson kelgan deb o'ylaymiz."
+    },
+    {
+     "ar": "لكن الحقيقة أن وراء كل نجاح سنوات من التعب والمحاولات الفاشلة.",
+     "uz": "Lekin aslida har bir muvaffaqiyat ortida yillab mehnat va muvaffaqiyatsiz urinishlar turadi."
+    },
+    {
+     "ar": "فتعلم لغة جديدة مثلًا يشبه تسلق جبل عالٍ: الخطوات الأولى سهلة، ثم يصبح الطريق صعبًا.",
+     "uz": "Masalan, yangi til o'rganish baland tog'ga chiqishga o'xshaydi: dastlabki qadamlar oson, keyin yo'l qiyinlashadi."
+    },
+    {
+     "ar": "وفي هذه المرحلة يتوقف كثيرون، لأنهم لا يرون تقدمًا سريعًا.",
+     "uz": "Shu bosqichda ko'pchilik to'xtab qoladi, chunki tez natija ko'rmaydi."
+    },
+    {
+     "ar": "أما من يواصل كل يوم ولو قليلًا، فإنه يصل إلى القمة في النهاية.",
+     "uz": "Har kuni oz bo'lsa ham davom etgan esa oxir-oqibat cho'qqiga yetadi."
+    },
+    {
+     "ar": "وقد قيل قديمًا: من جدّ وجد، ومن زرع حصد.",
+     "uz": "Qadimdan aytiladi: «Kim harakat qilsa, topadi; kim eksa, o'radi»."
+    },
+    {
+     "ar": "فلا تقارن بدايتك بنهاية غيرك.",
+     "uz": "Shuning uchun o'z boshlanishingni boshqalarning natijasi bilan solishtirma."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "الناجحين",
+     "uz": "muvaffaqiyatli odamlar"
+    },
+    {
+     "w": "ونظن",
+     "uz": "va o'ylaymiz"
+    },
+    {
+     "w": "بسهولة",
+     "uz": "osonlik bilan"
+    },
+    {
+     "w": "وراء",
+     "uz": "ortida"
+    },
+    {
+     "w": "والمحاولات",
+     "uz": "va urinishlar"
+    },
+    {
+     "w": "الفاشلة",
+     "uz": "muvaffaqiyatsiz"
+    },
+    {
+     "w": "تسلق",
+     "uz": "chiqish (tog'ga)"
+    },
+    {
+     "w": "المرحلة",
+     "uz": "bosqich"
+    },
+    {
+     "w": "يتوقف",
+     "uz": "to'xtaydi"
+    },
+    {
+     "w": "تقدمًا",
+     "uz": "siljish, taraqqiyot"
+    },
+    {
+     "w": "يواصل",
+     "uz": "davom etadi"
+    },
+    {
+     "w": "القمة",
+     "uz": "cho'qqi"
+    },
+    {
+     "w": "جدّ",
+     "uz": "harakat qildi"
+    },
+    {
+     "w": "حصد",
+     "uz": "o'rdi"
+    },
+    {
+     "w": "تقارن",
+     "uz": "solishtirasan"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Muallif til o'rganishni nimaga o'xshatadi?",
+     "options": [
+      "Baland tog'ga chiqishga",
+      "Dengizda suzishga",
+      "Uy qurishga"
+     ],
+     "a": "Baland tog'ga chiqishga"
+    },
+    {
+     "q_uz": "Ko'pchilik nega yarim yo'lda to'xtaydi?",
+     "options": [
+      "Tez natija ko'rmagani uchun",
+      "Pul yetmagani uchun",
+      "Kitob topolmagani uchun"
+     ],
+     "a": "Tez natija ko'rmagani uchun"
+    },
+    {
+     "q_uz": "«Man jadda vajada» maqolining ma'nosi nima?",
+     "options": [
+      "Harakat qilgan topadi",
+      "Omad hammaga keladi",
+      "Ko'p gapirgan yutadi"
+     ],
+     "a": "Harakat qilgan topadi"
+    }
+   ]
+  },
+  {
+   "id": "b2-m7",
+   "title_uz": "Ibn Battuta — buyuk sayyoh",
+   "title_ar": "ابْنُ بَطُّوطَةَ",
+   "cover": "🧭🗺️",
+   "bg": "sand",
+   "voice": "m",
+   "audio": "art/b2-m7.mp3",
+   "text_ar": "وُلِد ابن بطوطة في مدينة طنجة بالمغرب سنة ١٣٠٤ للميلاد. وفي الحادية والعشرين من عمره خرج للحج، لكنه لم يرجع إلى بلده إلا بعد نحو ثلاثين سنة. زار خلال رحلاته بلادًا كثيرة من أفريقيا إلى الهند والصين، وقطع أكثر من مئة ألف كيلومتر. ومرّ أيضًا ببخارى وسمرقند، ووصف ما رآه فيهما. وعندما عاد، أملى قصة رحلاته على كاتب، فصارت كتابًا مشهورًا يُعرف باسم رحلة ابن بطوطة. ويُعدّ هذا الكتاب اليوم مصدرًا مهمًا لمعرفة حياة الناس في القرن الرابع عشر.",
+   "sentences": [
+    {
+     "ar": "وُلِد ابن بطوطة في مدينة طنجة بالمغرب سنة ١٣٠٤ للميلاد.",
+     "uz": "Ibn Battuta milodiy 1304-yilda Marokashning Tanja shahrida tug'ilgan."
+    },
+    {
+     "ar": "وفي الحادية والعشرين من عمره خرج للحج، لكنه لم يرجع إلى بلده إلا بعد نحو ثلاثين سنة.",
+     "uz": "Yigirma bir yoshida hajga chiqqan, lekin yurtiga qariyb o'ttiz yildan keyingina qaytgan."
+    },
+    {
+     "ar": "زار خلال رحلاته بلادًا كثيرة من أفريقيا إلى الهند والصين، وقطع أكثر من مئة ألف كيلومتر.",
+     "uz": "Safarlari davomida Afrikadan Hindiston va Xitoygacha ko'plab yurtlarni ko'rib, yuz ming kilometrdan ortiq yo'l bosgan."
+    },
+    {
+     "ar": "ومرّ أيضًا ببخارى وسمرقند، ووصف ما رآه فيهما.",
+     "uz": "U Buxoro va Samarqanddan ham o'tib, ularda ko'rganlarini tasvirlagan."
+    },
+    {
+     "ar": "وعندما عاد، أملى قصة رحلاته على كاتب، فصارت كتابًا مشهورًا يُعرف باسم رحلة ابن بطوطة.",
+     "uz": "Qaytgach, safar hikoyasini kotibga aytib yozdirgan va u «Ibn Battuta sayohatnomasi» nomli mashhur kitobga aylangan."
+    },
+    {
+     "ar": "ويُعدّ هذا الكتاب اليوم مصدرًا مهمًا لمعرفة حياة الناس في القرن الرابع عشر.",
+     "uz": "Bu kitob bugun XIV asr odamlari hayotini bilish uchun muhim manba hisoblanadi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "طنجة",
+     "uz": "Tanja (shahar)"
+    },
+    {
+     "w": "بالمغرب",
+     "uz": "Marokashda"
+    },
+    {
+     "w": "للحج",
+     "uz": "hajga"
+    },
+    {
+     "w": "رحلاته",
+     "uz": "safarlari"
+    },
+    {
+     "w": "وقطع",
+     "uz": "va bosib o'tdi"
+    },
+    {
+     "w": "كيلومتر",
+     "uz": "kilometr"
+    },
+    {
+     "w": "ووصف",
+     "uz": "va tasvirladi"
+    },
+    {
+     "w": "أملى",
+     "uz": "aytib yozdirdi"
+    },
+    {
+     "w": "كاتب",
+     "uz": "kotib"
+    },
+    {
+     "w": "مصدرًا",
+     "uz": "manba"
+    },
+    {
+     "w": "القرن",
+     "uz": "asr"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Ibn Battuta qayerda tug'ilgan?",
+     "options": [
+      "Marokashning Tanja shahrida",
+      "Bag'dodda",
+      "Buxoroda"
+     ],
+     "a": "Marokashning Tanja shahrida"
+    },
+    {
+     "q_uz": "U safarni nima maqsadda boshlagan?",
+     "options": [
+      "Hajga borish uchun",
+      "Savdo uchun",
+      "Urush uchun"
+     ],
+     "a": "Hajga borish uchun"
+    },
+    {
+     "q_uz": "U yurtiga qancha vaqtdan keyin qaytgan?",
+     "options": [
+      "Qariyb o'ttiz yildan keyin",
+      "Besh yildan keyin",
+      "Umuman qaytmagan"
+     ],
+     "a": "Qariyb o'ttiz yildan keyin"
+    }
+   ]
+  },
+  {
+   "id": "b2-m8",
+   "title_uz": "Samarqand qog'ozi",
+   "title_ar": "الْوَرَقُ السَّمَرْقَنْدِيُّ",
+   "cover": "📜🖋️",
+   "bg": "rose",
+   "voice": "f",
+   "audio": "art/b2-m8.mp3",
+   "text_ar": "في القرن الثامن الميلادي كانت سمرقند من أشهر مدن صناعة الورق في العالم. وتقول الروايات إن أهلها تعلموا هذه الصناعة من أسرى صينيين بعد معركة تالاس سنة ٧٥١. وكان الورق السمرقندي ناعمًا وقويًا، فاشتهر في بلاد الإسلام كلها. ثم انتقلت صناعة الورق إلى بغداد، وانتشرت منها إلى الشام ومصر والأندلس، ومن الأندلس إلى أوروبا. وبفضل الورق الرخيص انتشرت الكتب، وازدهرت حركة الترجمة والعلم. ولذلك يمكن القول إن ورقة صغيرة من سمرقند غيّرت تاريخ المعرفة في العالم.",
+   "sentences": [
+    {
+     "ar": "في القرن الثامن الميلادي كانت سمرقند من أشهر مدن صناعة الورق في العالم.",
+     "uz": "Milodiy VIII asrda Samarqand dunyodagi eng mashhur qog'oz ishlab chiqaruvchi shaharlardan biri edi."
+    },
+    {
+     "ar": "وتقول الروايات إن أهلها تعلموا هذه الصناعة من أسرى صينيين بعد معركة تالاس سنة ٧٥١.",
+     "uz": "Rivoyatlarga ko'ra, aholi bu hunarni 751-yilgi Talas jangidan keyin xitoylik asirlardan o'rgangan."
+    },
+    {
+     "ar": "وكان الورق السمرقندي ناعمًا وقويًا، فاشتهر في بلاد الإسلام كلها.",
+     "uz": "Samarqand qog'ozi silliq va pishiq bo'lgani uchun butun islom o'lkalarida mashhur bo'lgan."
+    },
+    {
+     "ar": "ثم انتقلت صناعة الورق إلى بغداد، وانتشرت منها إلى الشام ومصر والأندلس، ومن الأندلس إلى أوروبا.",
+     "uz": "Keyin qog'oz ishlab chiqarish Bag'dodga ko'chgan, u yerdan Shom, Misr va Andalusiyaga, Andalusiyadan Yevropaga tarqalgan."
+    },
+    {
+     "ar": "وبفضل الورق الرخيص انتشرت الكتب، وازدهرت حركة الترجمة والعلم.",
+     "uz": "Arzon qog'oz tufayli kitoblar ko'paydi, tarjima va ilm harakati gullab-yashnadi."
+    },
+    {
+     "ar": "ولذلك يمكن القول إن ورقة صغيرة من سمرقند غيّرت تاريخ المعرفة في العالم.",
+     "uz": "Shu bois Samarqanddan chiqqan kichik bir varaq dunyo bilimlari tarixini o'zgartirgan, deyish mumkin."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "صناعة",
+     "uz": "ishlab chiqarish, hunar"
+    },
+    {
+     "w": "الروايات",
+     "uz": "rivoyatlar"
+    },
+    {
+     "w": "أسرى",
+     "uz": "asirlar"
+    },
+    {
+     "w": "صينيين",
+     "uz": "xitoyliklar"
+    },
+    {
+     "w": "معركة",
+     "uz": "jang"
+    },
+    {
+     "w": "ناعمًا",
+     "uz": "silliq, mayin"
+    },
+    {
+     "w": "فاشتهر",
+     "uz": "mashhur bo'ldi"
+    },
+    {
+     "w": "وانتشرت",
+     "uz": "va tarqaldi"
+    },
+    {
+     "w": "والأندلس",
+     "uz": "va Andalusiya"
+    },
+    {
+     "w": "وبفضل",
+     "uz": "tufayli"
+    },
+    {
+     "w": "وازدهرت",
+     "uz": "va gullab-yashnadi"
+    },
+    {
+     "w": "الترجمة",
+     "uz": "tarjima"
+    },
+    {
+     "w": "المعرفة",
+     "uz": "bilim"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Rivoyatga ko'ra samarqandliklar qog'oz qilishni kimdan o'rgangan?",
+     "options": [
+      "Xitoylik asirlardan",
+      "Arab savdogarlardan",
+      "Yevropaliklardan"
+     ],
+     "a": "Xitoylik asirlardan"
+    },
+    {
+     "q_uz": "Samarqand qog'ozi qanday bo'lgan?",
+     "options": [
+      "Silliq va pishiq",
+      "Qalin va qora",
+      "Qimmat va mo'rt"
+     ],
+     "a": "Silliq va pishiq"
+    },
+    {
+     "q_uz": "Qog'oz Yevropaga qayerdan o'tgan?",
+     "options": [
+      "Andalusiyadan",
+      "To'g'ridan-to'g'ri Xitoydan",
+      "Hindistondan"
+     ],
+     "a": "Andalusiyadan"
+    }
+   ]
   }
  ]
 }

@@ -353,6 +353,362 @@
      "a": "Xursand"
     }
    ]
+  },
+  {
+   "id": "a0-m5",
+   "title_uz": "Bizning maktab",
+   "title_ar": "مَدْرَسَتُنَا",
+   "cover": "🏫✏️",
+   "bg": "mint",
+   "voice": "m",
+   "audio": "art/a0-m5.mp3",
+   "text_ar": "هَذِهِ مَدْرَسَةٌ. الْمَدْرَسَةُ كَبِيرَةٌ وَجَمِيلَةٌ. فِي الصَّفِّ مُدَرِّسٌ وَطُلَّابٌ. الْمُدَرِّسُ طَيِّبٌ. أَنَا أُحِبُّ الْمَدْرَسَةَ.",
+   "sentences": [
+    {
+     "ar": "هَذِهِ مَدْرَسَةٌ.",
+     "uz": "Bu maktab."
+    },
+    {
+     "ar": "الْمَدْرَسَةُ كَبِيرَةٌ وَجَمِيلَةٌ.",
+     "uz": "Maktab katta va chiroyli."
+    },
+    {
+     "ar": "فِي الصَّفِّ مُدَرِّسٌ وَطُلَّابٌ.",
+     "uz": "Sinfda o'qituvchi va talabalar bor."
+    },
+    {
+     "ar": "الْمُدَرِّسُ طَيِّبٌ.",
+     "uz": "O'qituvchi mehribon."
+    },
+    {
+     "ar": "أَنَا أُحِبُّ الْمَدْرَسَةَ.",
+     "uz": "Men maktabni yaxshi ko'raman."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "مَدْرَسَةٌ",
+     "uz": "maktab"
+    },
+    {
+     "w": "وَجَمِيلَةٌ",
+     "uz": "va chiroyli"
+    },
+    {
+     "w": "الصَّفِّ",
+     "uz": "sinf"
+    },
+    {
+     "w": "مُدَرِّسٌ",
+     "uz": "o'qituvchi"
+    },
+    {
+     "w": "وَطُلَّابٌ",
+     "uz": "va talabalar"
+    },
+    {
+     "w": "طَيِّبٌ",
+     "uz": "yaxshi, mehribon"
+    },
+    {
+     "w": "أُحِبُّ",
+     "uz": "yaxshi ko'raman"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Maktab qanday?",
+     "options": [
+      "Katta va chiroyli",
+      "Kichik va eski",
+      "Yangi va kichik"
+     ],
+     "a": "Katta va chiroyli"
+    },
+    {
+     "q_uz": "Sinfda kimlar bor?",
+     "options": [
+      "O'qituvchi va talabalar",
+      "Ota va ona",
+      "Faqat talabalar"
+     ],
+     "a": "O'qituvchi va talabalar"
+    },
+    {
+     "q_uz": "O'qituvchi qanday?",
+     "options": [
+      "Mehribon",
+      "Qattiqqo'l",
+      "Kasal"
+     ],
+     "a": "Mehribon"
+    }
+   ]
+  },
+  {
+   "id": "a0-m6",
+   "title_uz": "Mushukcha Lulu",
+   "title_ar": "الْقِطَّةُ",
+   "cover": "🐈🧶",
+   "bg": "rose",
+   "voice": "f",
+   "audio": "art/a0-m6.mp3",
+   "text_ar": "هَذِهِ قِطَّةٌ. الْقِطَّةُ صَغِيرَةٌ وَبَيْضَاءُ. اسْمُهَا لُولُو. لُولُو تَلْعَبُ فِي الْبَيْتِ. الْوَلَدُ يُحِبُّ لُولُو.",
+   "sentences": [
+    {
+     "ar": "هَذِهِ قِطَّةٌ.",
+     "uz": "Bu mushuk."
+    },
+    {
+     "ar": "الْقِطَّةُ صَغِيرَةٌ وَبَيْضَاءُ.",
+     "uz": "Mushuk kichkina va oppoq."
+    },
+    {
+     "ar": "اسْمُهَا لُولُو.",
+     "uz": "Uning ismi Lulu."
+    },
+    {
+     "ar": "لُولُو تَلْعَبُ فِي الْبَيْتِ.",
+     "uz": "Lulu uyda o'ynaydi."
+    },
+    {
+     "ar": "الْوَلَدُ يُحِبُّ لُولُو.",
+     "uz": "Bola Luluni yaxshi ko'radi."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "قِطَّةٌ",
+     "uz": "mushuk"
+    },
+    {
+     "w": "صَغِيرَةٌ",
+     "uz": "kichkina"
+    },
+    {
+     "w": "وَبَيْضَاءُ",
+     "uz": "va oq"
+    },
+    {
+     "w": "اسْمُهَا",
+     "uz": "uning ismi"
+    },
+    {
+     "w": "تَلْعَبُ",
+     "uz": "o'ynaydi"
+    },
+    {
+     "w": "يُحِبُّ",
+     "uz": "yaxshi ko'radi"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Mushuk qanday?",
+     "options": [
+      "Kichkina va oq",
+      "Katta va qora",
+      "Kichkina va qora"
+     ],
+     "a": "Kichkina va oq"
+    },
+    {
+     "q_uz": "Mushukning ismi nima?",
+     "options": [
+      "Lulu",
+      "Mimi",
+      "Pishak"
+     ],
+     "a": "Lulu"
+    },
+    {
+     "q_uz": "Lulu qayerda o'ynaydi?",
+     "options": [
+      "Uyda",
+      "Bog'da",
+      "Maktabda"
+     ],
+     "a": "Uyda"
+    }
+   ]
+  },
+  {
+   "id": "a0-m7",
+   "title_uz": "Nonushta",
+   "title_ar": "الْفَطُورُ",
+   "cover": "🍞🥛",
+   "bg": "sun",
+   "voice": "m",
+   "audio": "art/a0-m7.mp3",
+   "text_ar": "أَنَا جَائِعٌ. عَلَى الطَّاوِلَةِ خُبْزٌ وَحَلِيبٌ. الْخُبْزُ طَيِّبٌ. وَالْحَلِيبُ بَارِدٌ. شُكْرًا يَا أُمِّي!",
+   "sentences": [
+    {
+     "ar": "أَنَا جَائِعٌ.",
+     "uz": "Men ochman."
+    },
+    {
+     "ar": "عَلَى الطَّاوِلَةِ خُبْزٌ وَحَلِيبٌ.",
+     "uz": "Stol ustida non va sut bor."
+    },
+    {
+     "ar": "الْخُبْزُ طَيِّبٌ.",
+     "uz": "Non mazali."
+    },
+    {
+     "ar": "وَالْحَلِيبُ بَارِدٌ.",
+     "uz": "Sut esa sovuq."
+    },
+    {
+     "ar": "شُكْرًا يَا أُمِّي!",
+     "uz": "Rahmat, onajon!"
+    }
+   ],
+   "glossary": [
+    {
+     "w": "جَائِعٌ",
+     "uz": "och"
+    },
+    {
+     "w": "الطَّاوِلَةِ",
+     "uz": "stol"
+    },
+    {
+     "w": "خُبْزٌ",
+     "uz": "non"
+    },
+    {
+     "w": "وَحَلِيبٌ",
+     "uz": "va sut"
+    },
+    {
+     "w": "طَيِّبٌ",
+     "uz": "mazali, yaxshi"
+    },
+    {
+     "w": "بَارِدٌ",
+     "uz": "sovuq"
+    },
+    {
+     "w": "أُمِّي",
+     "uz": "onam"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Bola qanday ahvolda?",
+     "options": [
+      "Och",
+      "To'q",
+      "Charchagan"
+     ],
+     "a": "Och"
+    },
+    {
+     "q_uz": "Stol ustida nima bor?",
+     "options": [
+      "Non va sut",
+      "Choy va olma",
+      "Guruch"
+     ],
+     "a": "Non va sut"
+    },
+    {
+     "q_uz": "Sut qanday?",
+     "options": [
+      "Sovuq",
+      "Issiq",
+      "Shirin"
+     ],
+     "a": "Sovuq"
+    }
+   ]
+  },
+  {
+   "id": "a0-m8",
+   "title_uz": "Masjid",
+   "title_ar": "الْمَسْجِدُ",
+   "cover": "🕌✨",
+   "bg": "sky",
+   "voice": "f",
+   "audio": "art/a0-m8.mp3",
+   "text_ar": "هَذَا مَسْجِدٌ. الْمَسْجِدُ كَبِيرٌ وَجَمِيلٌ. بَابُ الْمَسْجِدِ كَبِيرٌ. فِي الْمَسْجِدِ نُورٌ. أَبِي وَأَخِي فِي الْمَسْجِدِ.",
+   "sentences": [
+    {
+     "ar": "هَذَا مَسْجِدٌ.",
+     "uz": "Bu masjid."
+    },
+    {
+     "ar": "الْمَسْجِدُ كَبِيرٌ وَجَمِيلٌ.",
+     "uz": "Masjid katta va chiroyli."
+    },
+    {
+     "ar": "بَابُ الْمَسْجِدِ كَبِيرٌ.",
+     "uz": "Masjidning eshigi katta."
+    },
+    {
+     "ar": "فِي الْمَسْجِدِ نُورٌ.",
+     "uz": "Masjidda nur bor."
+    },
+    {
+     "ar": "أَبِي وَأَخِي فِي الْمَسْجِدِ.",
+     "uz": "Otam va akam masjidda."
+    }
+   ],
+   "glossary": [
+    {
+     "w": "مَسْجِدٌ",
+     "uz": "masjid"
+    },
+    {
+     "w": "وَجَمِيلٌ",
+     "uz": "va chiroyli"
+    },
+    {
+     "w": "بَابُ",
+     "uz": "eshik"
+    },
+    {
+     "w": "نُورٌ",
+     "uz": "nur"
+    },
+    {
+     "w": "أَبِي",
+     "uz": "otam"
+    },
+    {
+     "w": "وَأَخِي",
+     "uz": "va akam"
+    }
+   ],
+   "questions": [
+    {
+     "q_uz": "Masjid qanday?",
+     "options": [
+      "Katta va chiroyli",
+      "Kichik",
+      "Eski"
+     ],
+     "a": "Katta va chiroyli"
+    },
+    {
+     "q_uz": "Masjidda nima bor?",
+     "options": [
+      "Nur",
+      "Bozor",
+      "Sinf"
+     ],
+     "a": "Nur"
+    },
+    {
+     "q_uz": "Masjidda kimlar bor?",
+     "options": [
+      "Otasi va akasi",
+      "Onasi",
+      "Do'stlari"
+     ],
+     "a": "Otasi va akasi"
+    }
+   ]
   }
  ]
 }
