@@ -38,13 +38,14 @@ def test_files_exist():
     assert any(f.stem == "a1" for f in FILES)
 
 
-def test_a1_covers_every_lesson():
-    a1 = {lid for lid, m in load_curriculum().items() if m["level"] == "A1"}
-    have = set(dialogues.load_level("a1"))
-    # curriculum'dagi A1 ning yozilgan darslari (fayli bor) — hammasida dialog bo'lsin
-    written = {p.stem for p in (ROOT / "content" / "modules" / "a1").glob("*.json")}
-    missing = sorted((a1 & written) - have)
-    assert not missing, f"dialogsiz A1 darslari: {missing}"
+@pytest.mark.parametrize("f", FILES, ids=lambda f: f.stem)
+def test_level_covers_every_lesson(f):
+    """Dialog fayli bor daraja — shu darajaning yozilgan HAMMA darsida dialog bo'lsin (yarim daraja emas)."""
+    level = f.stem
+    in_level = {lid for lid, m in load_curriculum().items() if m["level"] == level.upper()}
+    written = {p.stem for p in (ROOT / "content" / "modules" / level).glob("*.json")}
+    missing = sorted((in_level & written) - set(dialogues.load_level(level)))
+    assert not missing, f"dialogsiz {level.upper()} darslari: {missing}"
 
 
 @pytest.mark.parametrize("level,lid,d", list(_all()), ids=lambda v: v if isinstance(v, str) else "")
