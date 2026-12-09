@@ -59,6 +59,9 @@ _MIGRATIONS = {
     "user_words": {
         "card_type": "VARCHAR(16) DEFAULT 'word'",
         "deck": "VARCHAR(8) DEFAULT 'msa'",
+        # K42 Zaif so'zlar: dam olish sanasi va ketma-ket to'g'ri javoblar
+        "weak_ok": "VARCHAR(10) DEFAULT ''",
+        "weak_wins": "INTEGER DEFAULT 0",
     },
     "plans": {
         "start_lesson": "VARCHAR(12) DEFAULT 'a0-01'",

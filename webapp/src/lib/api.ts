@@ -1411,7 +1411,9 @@ export const api = {
       body: JSON.stringify(payload),
     }),
   getWeakPractice: () =>
-    request<{ items: QuizQuestion[]; run?: RunInfo; reason?: string }>("/api/practice/weak?v=2"),
+    request<{ items: QuizQuestion[]; run?: RunInfo; reason?: string; mode?: "weak" | "mixed" | "fresh" }>(
+      "/api/practice/weak?v=2"
+    ),
   completeWeakPractice: (runId: number) =>
     request<{ xp_earned: number; correct: number; total: number }>("/api/practice/weak/complete", {
       method: "POST",

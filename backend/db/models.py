@@ -140,6 +140,10 @@ class UserWord(Base):
     due_date: Mapped[str] = mapped_column(String(10), index=True)  # YYYY-MM-DD
     reps: Mapped[int] = mapped_column(Integer, default=0)
     lapses: Mapped[int] = mapped_column(Integer, default=0)
+    # K42 «Zaif so'zlar»: shu testda oxirgi to'g'ri javob sanasi (3 kun dam) va ketma-ket to'g'ri javoblar
+    # (zaiflik balini kamaytiradi; har qanday xatoda 0 ga qaytadi — srs.reset_words / apply_grade)
+    weak_ok: Mapped[str] = mapped_column(String(10), default="")
+    weak_wins: Mapped[int] = mapped_column(Integer, default=0)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=utcnow)
 
 

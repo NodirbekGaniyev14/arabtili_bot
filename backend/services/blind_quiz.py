@@ -182,7 +182,12 @@ def check_item(item: dict, given: str) -> bool:
 
 
 def _wrong_word(item: dict) -> str:
-    """Xato so'z takrorga (SRS) qaytadi: arabcha javob, bo'lmasa arabcha savol (QuizRunner bilan bir xil)."""
+    """Xato so'z takrorga (SRS) qaytadi: arabcha javob, bo'lmasa arabcha savol (QuizRunner bilan bir xil).
+
+    K42: «Zaif so'zlar»ning «faqat ovoz» savolida arabcha matn ko'rsatilmaydi — karta `srs_word` da
+    (u mijozga berilmaydi: public_item maydonlarni alohida tanlaydi)."""
+    if item.get("srs_word"):
+        return item["srs_word"]
     if is_arabic(item.get("answer", "")):
         return item["answer"]
     return item["q_ar"] if is_arabic(item.get("q_ar", "")) else ""

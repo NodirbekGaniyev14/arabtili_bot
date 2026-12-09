@@ -174,6 +174,7 @@ async def reset_words(
     for w in rows:
         w.reps = 0
         w.lapses += 1
+        w.weak_wins = 0  # K42: yana adashdi — «Zaif so'zlar»da qayta yuqoriga
         w.interval_days = 0
         w.due_date = today
         w.ease = max(MIN_EASE, w.ease - 0.2)
@@ -194,6 +195,7 @@ def apply_grade(word: UserWord, grade: str) -> None:
     if grade == "again":
         word.reps = 0
         word.lapses += 1
+        word.weak_wins = 0
         word.interval_days = 0
         word.ease = max(MIN_EASE, word.ease - 0.2)
     elif grade == "hard":

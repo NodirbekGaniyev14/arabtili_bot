@@ -47,7 +47,9 @@ export default function RunQuiz({
   }, [idx, items.length]);
 
   useEffect(() => {
-    if (q?.audio && (q.type === "dictation" || q.type === "shadowing")) playAudio(q.audio);
+    // K42: «Zaif so'zlar»ning «faqat ovoz» savoli (mcq, arabcha matnsiz) — ovoz o'zi chalinsin
+    if (q?.audio && (q.type === "dictation" || q.type === "shadowing" || (q.type === "mcq" && !q.q_ar)))
+      playAudio(q.audio);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idx]);
 

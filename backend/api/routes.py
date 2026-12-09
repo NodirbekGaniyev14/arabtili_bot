@@ -578,49 +578,27 @@ async def practice_weak(
     user: User = Depends(get_current_user),
     session: AsyncSession = Depends(get_session),
 ):
-    """Zaif so'zlar testi — eng ko'p adashilgan/kechikkan kartalardan mcq.
+    """Zaif so'zlar testi (K42: services/weak.py) — zaiflik bali, 3 kunlik dam, 3 xil savol.
 
     K33.2: v=2 — savollar javobsiz, ball serverda (services/quiz_run.py)."""
     import random as _random
 
-    from services import blind_quiz, quiz_run
+    from services import blind_quiz, quiz_run, weak
+    from services.stats import _today
 
     if v < 2:
         raise HTTPException(status_code=426, detail="Ilova yangilangan — Telegram'ni yopib qayta oching")
 
-    rows = (
+    cards = (
         await session.execute(
-            select(UserWord)
-            .where(UserWord.user_id == user.id, UserWord.card_type.in_(["word", "phrase"]))
-            .order_by(UserWord.lapses.desc(), UserWord.due_date)
-            .limit(30)
+            select(UserWord).where(UserWord.user_id == user.id, UserWord.card_type.in_(["word", "phrase"]))
         )
     ).scalars().all()
-
-    if len(rows) < 4:
+    words, mode = weak.pick(list(cards), _today())
+    if not words:
         return {"items": [], "reason": "kam_soz"}
 
-    picked = rows[:10]
-    all_uz = [w.uz.split("·")[0].strip() for w in rows if w.uz]
-    items = []
-    for w in picked:
-        correct = w.uz.split("·")[0].strip()
-        distractors = [u for u in all_uz if u and u != correct]
-        _random.shuffle(distractors)
-        items.append(
-            {
-                "type": "mcq",
-                "q_uz": "Bu so'zning ma'nosi?",
-                "q_ar": w.ar,
-                "audio": w.audio or "",
-                "options": [correct, *distractors[:3]],
-                "answer": correct,
-                "explain_uz": "",
-                "root": "",
-                "pattern": "",
-                "words": [],
-            }
-        )
+    items = weak.build(words, list(cards), _random.Random())
     _random.shuffle(items)
     items = [i for i in items if blind_quiz.supported(i)]
     try:
@@ -630,6 +608,7 @@ async def practice_weak(
     return {
         "items": blind_quiz.public_items(quiz_run.items_of(run)),
         "run": {"id": run.id, "passage_offset": 0},
+        "mode": mode,
     }
 
 
@@ -660,7 +639,33 @@ async def practice_weak_complete(
     session.add(XpLog(user_id=user.id, amount=xp, source="practice:weak"))
     await session.commit()
     await reset_words(session, user.id, graded["wrong_words"])
+    await _mark_weak_ok(session, user.id, run)
     return {"xp_earned": xp, "correct": graded["correct"], "total": graded["total"]}
+
+
+async def _mark_weak_ok(session: AsyncSession, user_id: int, run) -> None:
+    """K42: to'g'ri topilgan so'z — 3 kun dam (`weak_ok`) va zaiflik bali pasayadi (`weak_wins`)."""
+    import json as _json
+
+    from services import quiz_run
+    from services.stats import _today
+
+    answers = _json.loads(run.answers_json or "{}")
+    ok_words = [
+        it.get("srs_word")
+        for i, it in enumerate(quiz_run.items_of(run))
+        if it.get("srs_word") and answers.get(str(i), {}).get("ok")
+    ]
+    if not ok_words:
+        return
+    rows = (
+        await session.execute(select(UserWord).where(UserWord.user_id == user_id, UserWord.ar.in_(ok_words)))
+    ).scalars().all()
+    today = _today().isoformat()
+    for w in rows:
+        w.weak_ok = today
+        w.weak_wins = (w.weak_wins or 0) + 1
+    await session.commit()
 
 
 class FeedbackBody(BaseModel):

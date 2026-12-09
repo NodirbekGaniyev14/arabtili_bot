@@ -1,4 +1,5 @@
-/** Maxsus test — zaif so'zlaringiz (eng ko'p adashilganlar) bo'yicha tez mashq. */
+/** Maxsus test — zaif so'zlaringiz bo'yicha tez mashq.
+ *  K42: server zaiflik bali + 3 kunlik dam bilan tanlaydi, 3 xil savol (ma'no / arabchasi / faqat ovoz). */
 
 import { useEffect, useState } from "react";
 import { api, type QuizQuestion, type RunInfo } from "../lib/api";
@@ -8,6 +9,7 @@ export default function WeakPractice({ onClose }: { onClose: () => void }) {
   const [items, setItems] = useState<QuizQuestion[] | null>(null);
   const [run, setRun] = useState<RunInfo | null>(null);
   const [empty, setEmpty] = useState(false);
+  const [mode, setMode] = useState<"weak" | "mixed" | "fresh">("weak");
   const [result, setResult] = useState<{ correct: number; total: number; xp: number } | null>(null);
 
   useEffect(() => {
@@ -18,6 +20,7 @@ export default function WeakPractice({ onClose }: { onClose: () => void }) {
         else {
           setItems(r.items);
           setRun(r.run);
+          setMode(r.mode ?? "weak");
         }
       })
       .catch(() => setEmpty(true));
@@ -49,6 +52,13 @@ export default function WeakPractice({ onClose }: { onClose: () => void }) {
 
         {items && run && !result && (
           <div className="pt-2">
+            {mode !== "weak" && (
+              <p className="mb-3 rounded-xl bg-gold-soft border border-gold/30 px-3 py-2 text-xs font-semibold leading-snug">
+                {mode === "fresh"
+                  ? "Hali adashgan so'zlaringiz yo'q 👍 Hozircha endi o'rganayotgan so'zlaringizdan mashq."
+                  : "Zaif so'zlaringiz kam — qolgan savollar endi o'rganayotgan so'zlaringizdan."}
+              </p>
+            )}
             <RunQuiz
               runId={run.id}
               items={items}
@@ -77,7 +87,7 @@ export default function WeakPractice({ onClose }: { onClose: () => void }) {
               </span>
             </div>
             <p className="text-xs text-ink-soft font-semibold px-8">
-              Xato so'zlar takror kartotekasida bugunga qaytarildi
+              Xato so'zlar takror kartotekasida bugunga qaytarildi. To'g'ri topilganlari 3 kun bu testga chiqmaydi.
             </p>
             <button
               onClick={onClose}
