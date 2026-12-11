@@ -25,6 +25,8 @@ async def year_info(
 ):
     """Joriy yil hisoboti; `open` — oyna ochiqmi (dekabr o'rtasi — yanvar oxiri)."""
     data = await year_review.compute(session, user, year_review.YEAR)
+    if not data["empty"]:
+        await year_review.mark(session, user.id, "opened_at")  # endi o'zi qayta ochilmaydi
     return {**data, "open": year_review.is_open(_today())}
 
 
@@ -68,6 +70,7 @@ async def year_share(
             )
             await bot.send_photo(user.tg_id, FSInputFile(path), caption=cap, reply_markup=kb)
             sent = True
+            await year_review.mark(session, user.id, "shared_at")  # do'stlarga forward uchun botga oldi
         except Exception as e:  # botni bloklagan / vaqtinchalik xato
             log.info("yil kartasi yuborilmadi (%s): %r", user.tg_id, e)
     return {

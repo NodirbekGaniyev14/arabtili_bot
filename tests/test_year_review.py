@@ -137,3 +137,59 @@ async def test_api(client, session, make_user, tmp_path, monkeypatch):
 
     state["user"] = await make_user("Bosh")
     assert (await c.post("/api/v2/year/share", json={"send": False})).status_code == 404
+
+
+@pytest.mark.asyncio
+async def test_pending_and_opened(client, session, make_user, monkeypatch):
+    from api import year as year_api
+
+    c, state = client
+    state["user"] = u = await make_user("Ochuvchi")
+    assert not await year_review.pending(session, u, date(2026, 12, 20)), "XP yo'q — o'zi ochilmaydi"
+    await _xp(session, u.id, datetime(2026, 8, 1, 12), 30)
+    await session.commit()
+    assert not await year_review.pending(session, u, date(2026, 12, 1)), "oyna hali ochilmagan"
+    assert await year_review.pending(session, u, date(2026, 12, 20))
+    monkeypatch.setattr(year_api, "_today", lambda: date(2026, 12, 20))
+    assert (await c.get("/api/v2/year")).status_code == 200
+    assert not await year_review.pending(session, u, date(2026, 12, 20)), "ochildi — qayta o'zi ochilmaydi"
+
+
+class _Bot:
+    def __init__(self, blocked: set[int]):
+        self.blocked, self.sent = blocked, []
+
+    async def send_message(self, chat_id, text, **kw):
+        if chat_id in self.blocked:
+            raise RuntimeError("Forbidden: bot was blocked by the user")
+        self.sent.append((chat_id, text))
+
+
+@pytest.mark.asyncio
+async def test_broadcast_once_and_respects_settings(session, make_user, monkeypatch):
+    from services import winback
+
+    monkeypatch.setattr(winback, "_kb", lambda rows: None)  # webapp URL yo'q — tugmasiz
+    ok = await make_user("<b>Ali</b>")
+    blk = await make_user("Vali")
+    off = await make_user("Soli")
+    off.notify_off = "news"
+    opened = await make_user("Gani")
+    lazy = await make_user("Yo'q")  # bu yil XP yo'q
+    for u in (ok, blk, off, opened):
+        await _xp(session, u.id, datetime(2026, 9, 1, 12), 25)
+    await session.commit()
+    await year_review.mark(session, opened.id, "opened_at")
+
+    ids = {u.id for u in await year_review.audience(session)}
+    assert ok.id in ids and blk.id in ids
+    assert off.id not in ids and opened.id not in ids and lazy.id not in ids
+
+    bot = _Bot(blocked={blk.tg_id})
+    res = await year_review.send_all(session, bot)
+    assert res == {"sent": 1, "blocked": 1, "failed": 0}
+    (chat, text), = bot.sent
+    assert chat == ok.tg_id and "&lt;b&gt;Ali" in text and "25 XP" in text, "ism HTML-escape"
+    assert await year_review.audience(session) == [], "ikkinchi marta hech kimga bormaydi"
+    rep = await year_review.results_text(session)
+    assert "yetdi 1" in rep and "bloklagan 1" in rep and "Ilovada ochdi: <b>1</b>" in rep

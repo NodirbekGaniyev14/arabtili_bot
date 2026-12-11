@@ -454,6 +454,49 @@ async def cmd_vip_reset(message: Message):
     await message.answer("\n".join(lines), parse_mode="HTML")
 
 
+@router.message(Command("yil", "year"))
+async def cmd_year(message: Message, bot: Bot):
+    """K43 «Mening 2026 yilim»: `/yil` — kimga boradi + namuna (faqat sizga); `yubor` — hammaga; `natija` — natija."""
+    if not _is_admin(message):
+        return
+    from db.models import utcnow
+    from services import comeback, year_review
+
+    arg = ((message.text or "").split(maxsplit=1) + [""])[1].strip().lower()
+    async with SessionLocal() as session:
+        if arg in ("natija", "result"):
+            await message.answer(await year_review.results_text(session), parse_mode="HTML")
+            return
+        n = len(await year_review.audience(session))
+        if arg in ("yubor", "send"):
+            if not comeback.in_send_hours(utcnow()):
+                await message.answer(
+                    f"⏰ Faqat kunduzi {comeback.SEND_FROM}:00–{comeback.SEND_TO}:00 (Toshkent) — kechasi xabar bloklashga undaydi."
+                )
+                return
+            if not n:
+                await message.answer("Hozir xabar oladigan o'quvchi yo'q (hammasi olgan yoki ochib bo'lgan).")
+                return
+            started = year_review.start_background(bot, message.chat.id)
+            await message.answer(
+                f"🚀 Boshlandi: {n} kishiga yuborilmoqda. Tugagach hisobot keladi." if started else "Yuborish allaqachon ketyapti."
+            )
+            return
+        me = (await session.execute(select(User).where(User.tg_id == message.from_user.id))).scalar_one_or_none()
+        if me is not None:
+            await year_review.sample_for_admin(session, bot, me)
+        hours = "" if comeback.in_send_hours(utcnow()) else (
+            f"\n⏰ Hozir yuborilmaydi — faqat {comeback.SEND_FROM}:00–{comeback.SEND_TO}:00 (Toshkent)."
+        )
+        await message.answer(
+            f"🎁 <b>«Mening {year_review.YEAR} yilim» xabari</b>\n\n"
+            f"Oladi: <b>{n}</b> kishi — bu yil XP olgan, «Ilova yangiliklari» yoqilgan, hali olmagan va ilovada "
+            f"ochmagan. Har kimga bir marta.{hours}\n\n"
+            "Yuborish: <code>/yil yubor</code> · Natija: <code>/yil natija</code>",
+            parse_mode="HTML",
+        )
+
+
 @router.message(Command("qaytarish", "comeback"))
 async def cmd_comeback(message: Message, bot: Bot):
     """K34 qaytish kampaniyasi: `/qaytarish` — kim tushadi + namuna; `yubor` — yuborish; `natija` — natija."""

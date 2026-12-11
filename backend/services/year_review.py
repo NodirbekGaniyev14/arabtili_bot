@@ -300,3 +300,209 @@ def caption(data: dict, ref_link: str) -> str:
         f"🎁 Mening {data['year']}-yilim Arabiy'da: {' · '.join(parts)}{tail}.\n"
         f"Arab tilini men bilan o'rganing:\n{ref_link}"
     )
+
+
+# ─────────────── Kuzatuv: ochildi / ulashildi (year_reviews) ───────────────
+
+
+async def _row(session: AsyncSession, user_id: int, year: int = YEAR):
+    from db.models import YearReviewLog
+
+    row = (
+        await session.execute(
+            select(YearReviewLog).where(YearReviewLog.user_id == user_id, YearReviewLog.year == year)
+        )
+    ).scalar_one_or_none()
+    if row is None:
+        row = YearReviewLog(user_id=user_id, year=year)
+        session.add(row)
+        await session.flush()
+    return row
+
+
+async def mark(session: AsyncSession, user_id: int, field: str, year: int = YEAR) -> None:
+    """opened_at / shared_at — birinchi marta yoziladi (keyingilari o'zgartirmaydi)."""
+    from db.models import utcnow
+
+    row = await _row(session, user_id, year)
+    if getattr(row, field) is None:
+        setattr(row, field, utcnow())
+    await session.commit()
+
+
+async def has_year_xp(session: AsyncSession, user_id: int, year: int = YEAR) -> bool:
+    lo, hi = _bounds(year)
+    return (
+        await session.execute(
+            select(XpLog.id)
+            .where(XpLog.user_id == user_id, XpLog.amount > 0, XpLog.created_at >= lo, XpLog.created_at < hi)
+            .limit(1)
+        )
+    ).scalar_one_or_none() is not None
+
+
+async def pending(session: AsyncSession, user: User, today: date) -> bool:
+    """Ilovada story O'ZI ochilsinmi: oyna ochiq, bu yil XP bor va hali ochmagan (qaysi qurilmadan bo'lsa ham)."""
+    from db.models import YearReviewLog
+
+    if not is_open(today):
+        return False
+    opened = (
+        await session.execute(
+            select(YearReviewLog.opened_at).where(YearReviewLog.user_id == user.id, YearReviewLog.year == YEAR)
+        )
+    ).scalar_one_or_none()
+    return opened is None and await has_year_xp(session, user.id)
+
+
+# ─────────────── Bot xabari: «Sizning 2026-yilingiz tayyor!» (admin /yil) ───────────────
+# Egasi 2026-12-11: «Ikkalasi ham» (ilovada o'zi ochilsin + botdan xabar). Ommaviy xabar ehtiyoti (bloklash):
+# faqat bir marta, faqat bu yil XP olganlar, «news» bildirishnomasi yoqilgan, ochib bo'lganlar chiqariladi,
+# faqat kunduzi (comeback.SEND_FROM–SEND_TO), Telegram 429 da kutib qayta urinadi.
+
+import asyncio  # noqa: E402
+import logging  # noqa: E402
+
+log = logging.getLogger(__name__)
+SEND_PAUSE = 0.05
+_running: dict[str, asyncio.Task] = {}
+
+
+async def audience(session: AsyncSession, year: int = YEAR) -> list[User]:
+    from db.models import YearReviewLog
+    from services import notify_prefs
+
+    lo, hi = _bounds(year)
+    ids = set(
+        (
+            await session.execute(
+                select(XpLog.user_id).where(XpLog.amount > 0, XpLog.created_at >= lo, XpLog.created_at < hi).distinct()
+            )
+        ).scalars()
+    )
+    done = set(
+        (
+            await session.execute(
+                select(YearReviewLog.user_id).where(
+                    YearReviewLog.year == year,
+                    or_(YearReviewLog.notice.in_(["sent", "blocked"]), YearReviewLog.opened_at.is_not(None)),
+                )
+            )
+        ).scalars()
+    )
+    if not ids - done:
+        return []
+    users = (await session.execute(select(User).where(User.id.in_(ids - done)))).scalars().all()
+    return [u for u in users if not u.is_demo and u.tg_id and notify_prefs.enabled(u, "news")]
+
+
+FRIEND = "Do'stim"
+
+
+def notice_text(user: User, d: dict) -> str:
+    from services.names import show
+
+    lines = [
+        f"🎁 <b>{show(user.name, FRIEND)}, sizning {d['year']}-yilingiz tayyor!</b>",
+        "",
+        f"📅 {d['active_days']} kun arab tili bilan",
+        f"⚡ {d['total_xp']} XP",
+    ]
+    extra = [x for x in (f"📚 {d['lessons']} dars" if d["lessons"] else "", f"🧠 {d['words']} so'z" if d["words"] else "") if x]
+    if extra:
+        lines.append(" · ".join(extra))
+    lines += [
+        "",
+        "Yilning eng qaysar so'zi, qanday o'quvchi ekaningiz va boshqa qiziq natijalar — ichkarida. "
+        "Do'stlaringiz bilan ulashing! 👇",
+    ]
+    return "\n".join(lines)
+
+
+def _open_kb():
+    from services.winback import _kb
+
+    return _kb([("🎁 Yilimni ko'rish", "#year")])
+
+
+async def _deliver(bot, user: User, text: str) -> str:
+    from services.comeback import BLOCKED_HINTS
+
+    for attempt in range(2):
+        try:
+            await bot.send_message(user.tg_id, text, parse_mode="HTML", reply_markup=_open_kb())
+            return "sent"
+        except Exception as e:  # noqa: BLE001
+            wait = getattr(e, "retry_after", None)
+            if wait is not None and attempt == 0:
+                await asyncio.sleep(min(float(wait), 60) + 1)
+                continue
+            log.info("yil xabari yetmadi (%s): %r", user.tg_id, e)
+            if type(e).__name__ == "TelegramForbiddenError" or any(h in str(e).lower() for h in BLOCKED_HINTS):
+                return "blocked"
+            return "failed"
+    return "failed"
+
+
+async def send_all(session: AsyncSession, bot) -> dict:
+    from db.models import utcnow
+
+    out = {"sent": 0, "blocked": 0, "failed": 0}
+    for user in await audience(session):
+        d = await compute(session, user)
+        if d["empty"]:
+            continue
+        status = await _deliver(bot, user, notice_text(user, d))
+        row = await _row(session, user.id)
+        row.notice, row.notice_at = status, utcnow()
+        out[status] += 1
+        await session.commit()
+        await asyncio.sleep(SEND_PAUSE)
+    return out
+
+
+def start_background(bot, admin_chat: int) -> bool:
+    task = _running.get("send")
+    if task and not task.done():
+        return False
+
+    async def run():
+        from db.session import SessionLocal
+
+        try:
+            async with SessionLocal() as session:
+                res = await send_all(session, bot)
+            await bot.send_message(
+                admin_chat,
+                f"🎁 «Mening {YEAR} yilim» xabari: yetdi {res['sent']}, bloklagan {res['blocked']}, "
+                f"boshqa xato {res['failed']}.\nNatija: /yil natija",
+            )
+        except Exception as e:  # noqa: BLE001
+            log.warning("yil xabari xatosi: %r", e)
+
+    _running["send"] = asyncio.create_task(run())
+    return True
+
+
+async def sample_for_admin(session: AsyncSession, bot, admin: User) -> None:
+    d = await compute(session, admin)
+    if d["empty"]:
+        d = {**d, "active_days": 120, "total_xp": 4350, "lessons": 38, "words": 410}
+    await bot.send_message(admin.tg_id, "👇 Namuna (faqat sizga):\n\n" + notice_text(admin, d), parse_mode="HTML",
+                           reply_markup=_open_kb())
+
+
+async def results_text(session: AsyncSession, year: int = YEAR) -> str:
+    from db.models import YearReviewLog
+
+    rows = (await session.execute(select(YearReviewLog).where(YearReviewLog.year == year))).scalars().all()
+    by = Counter(r.notice for r in rows if r.notice)
+    opened = sum(1 for r in rows if r.opened_at)
+    after = sum(1 for r in rows if r.notice == "sent" and r.opened_at and r.notice_at and r.opened_at >= r.notice_at)
+    shared = sum(1 for r in rows if r.shared_at)
+    return (
+        f"🎁 <b>«Mening {year} yilim» — natija</b>\n\n"
+        f"Xabar: yetdi {by.get('sent', 0)} · bloklagan {by.get('blocked', 0)} · xato {by.get('failed', 0)}\n"
+        f"Ilovada ochdi: <b>{opened}</b> (xabardan keyin: {after})\n"
+        f"Rasmni botga oldi (do'stlarga yuborish uchun): <b>{shared}</b>"
+    )

@@ -105,7 +105,19 @@ async def me(
         "vip_price": billing.price_summary(user),  # K29: odamning haqiqiy narxi
         # Kunlik speaking savoli (bosh sahifa kartasi): bajarildimi, streak
         "daily": await daily.status(session, user.id),
+        # K43 🎁 «Mening yilim»: hali ochmagan bo'lsa ilovada story bir marta o'zi ochiladi
+        "year_pending": await _year_pending(session, user),
     }
+
+
+async def _year_pending(session: AsyncSession, user: User) -> bool:
+    from services import year_review
+    from services.stats import _today
+
+    try:
+        return await year_review.pending(session, user, _today())
+    except Exception:  # noqa: BLE001 — bosh sahifani hech qachon yiqitmasin
+        return False
 
 
 @router.get("/modules")

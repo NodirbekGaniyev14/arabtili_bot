@@ -71,6 +71,8 @@ export type ReviewGrade = "again" | "hard" | "good" | "easy";
 export interface MeResponse {
   name: string;
   has_plan: boolean;
+  /** K43: «Mening yilim» hali ochilmagan — ilovada bir marta o'zi ochiladi */
+  year_pending?: boolean;
   plan: PlanData | null;
   stats: Stats;
   /** VIP tarif (AI ustoz) faolmi */

@@ -26,7 +26,7 @@ REQUIRED_TABLES = (
     "users", "tutor_turns", "mock_results", "payment_requests", "ai_usage",
     "tutor_mistakes", "drill_results", "daily_speaking", "testimonials", "certificates",
     "listening_results", "tutor_ratings", "writing_results", "trace_results", "answer_log", "battles", "battle_awards", "live_sessions",
-    "lesson_visits", "comeback_offers",
+    "lesson_visits", "comeback_offers", "year_reviews",
 )
 REQUIRED_COLUMNS = {
     "users": ("vip_until", "paywall_seen_at", "vip_notice", "discount_notified", "trial_until", "speak_report_key", "writing_notice", "winback_stage", "winback_at", "day2_notice", "first_nudge", "survey_pending", "battle_points", "battle_games", "battle_wins", "notify_off"),
@@ -35,6 +35,7 @@ REQUIRED_COLUMNS = {
     "mock_results": ("vocab", "grammar", "content", "pron"),
     "ai_usage": ("model",),
     "battles": ("mode",),
+    "user_words": ("weak_ok", "weak_wins"),  # K42 Zaif so'zlar
 }
 
 

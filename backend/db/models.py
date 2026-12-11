@@ -718,3 +718,20 @@ class ComebackOffer(Base):
     claimed_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)  # dars o'tdi — sovg'a berildi
     xp: Mapped[int] = mapped_column(Integer, default=0)
     restored: Mapped[int] = mapped_column(Integer, default=0)  # sovg'adan keyingi streak
+
+
+class YearReviewLog(Base):
+    """K43 «Mening yilim» (services/year_review.py): bot xabari (bir marta), ilovada ochilgani va ulashilgani.
+
+    `opened_at` bor — story qayta o'zi ochilmaydi (qaysi qurilmadan kirsa ham). Admin: /yil."""
+
+    __tablename__ = "year_reviews"
+    __table_args__ = (UniqueConstraint("user_id", "year", name="uq_year_review_user"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
+    year: Mapped[int] = mapped_column(Integer, index=True)
+    notice: Mapped[str] = mapped_column(String(8), default="")  # "" | sent | blocked | failed
+    notice_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    opened_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    shared_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)

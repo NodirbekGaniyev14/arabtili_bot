@@ -121,6 +121,9 @@ export default function App() {
         setPhase(m.has_plan ? "app" : "onboarding");
         // Yo'riqnoma hammaga bir marta (eski o'quvchilar ham — bilmagan bo'limini ko'radi)
         if (m.has_plan) shouldShowTour().then(setTourOn);
+        // K43 🎁 «Mening yilim» — hali ochmaganlarga bir marta o'zi ochiladi (server biladi: year_reviews.opened_at).
+        // Havola bilan kirgan bo'lsa (#lesson=…, #duel=…) — o'sha ochiladi, story keyingi safar.
+        if (m.has_plan && m.year_pending && !window.location.hash) setShowYear(true);
       })
       .catch(() => setPhase("offline"));
   };
