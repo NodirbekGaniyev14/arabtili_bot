@@ -22,6 +22,7 @@ import Tutor from "./pages/Tutor";
 import Paywall from "./pages/Paywall";
 import Reference from "./pages/Reference";
 import Articles from "./pages/Articles";
+import YearReview from "./pages/YearReview";
 import SpeakingLog from "./pages/SpeakingLog";
 import Writing from "./pages/Writing";
 import Trace from "./pages/Trace";
@@ -73,6 +74,7 @@ export default function App() {
   const [showPaywall, setShowPaywall] = useState(() => window.location.hash === "#vip");
   const [showReference, setShowReference] = useState(false);
   const [showArticles, setShowArticles] = useState(() => window.location.hash === "#articles");
+  const [showYear, setShowYear] = useState(() => window.location.hash === "#year");
   const [showSpeaking, setShowSpeaking] = useState<"mistakes" | "results" | null>(null);
   // Bot eslatmasidagi tugma (#daily) — to'g'ri kunlik savolga
   const [showDaily, setShowDaily] = useState(() => window.location.hash === "#daily");
@@ -195,7 +197,7 @@ export default function App() {
   // Bosh sahifa ustida biror oyna ochiqmi — yo'riqnoma shu paytda chiqmaydi
   const overlayOpen =
     !!activeLessonV2 || showRootLab || showExam || checkpointPct !== null || showChallenge || showWeak ||
-    showRolePlay || showTutor || showPaywall || showReference || showArticles || !!showSpeaking || showDaily || showWriting ||
+    showRolePlay || showTutor || showPaywall || showReference || showArticles || showYear || !!showSpeaking || showDaily || showWriting ||
     showTrace || showBattle || showStats || showWords;
   const stats = me?.stats ?? EMPTY_STATS;
 
@@ -264,6 +266,7 @@ export default function App() {
             onOpenBattle={() => setShowBattle(true)}
             onOpenReference={() => setShowReference(true)}
             onOpenArticles={() => setShowArticles(true)}
+            onOpenYear={() => setShowYear(true)}
             onOpenVocab={() => setTab("vocab")}
             onOpenWords={() => setShowWords(true)}
             onOpenDrill={() => {
@@ -349,6 +352,7 @@ export default function App() {
 
       {showReference && <Reference onClose={() => setShowReference(false)} />}
       {showArticles && <Articles onClose={() => setShowArticles(false)} />}
+      {showYear && <YearReview onClose={() => setShowYear(false)} />}
 
       {showSpeaking && (
         <SpeakingLog initialTab={showSpeaking} onClose={() => setShowSpeaking(null)} />

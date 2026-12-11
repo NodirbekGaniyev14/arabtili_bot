@@ -131,6 +131,41 @@ export interface RecentWordsDay {
 }
 
 /** K21.5 ulashish kartasi */
+/** K43 🎁 «Mening 2026 yilim» */
+export interface YearReview {
+  year: number;
+  open: boolean;
+  name: string;
+  empty: boolean;
+  active_days: number;
+  first_day: string;
+  total_xp: number;
+  months: { month: number; name: string; xp: number }[];
+  best_month: { name: string; xp: number } | null;
+  longest_streak: number;
+  lessons: number;
+  levels: string[];
+  level_now: string;
+  level_from: string;
+  words: number;
+  hardest: { ar: string; uz: string; lapses: number; beaten: boolean } | null;
+  skills: { speak: number; write: number; listen: number; read: number };
+  favorite: "" | "speak" | "write" | "listen" | "read";
+  battles: number;
+  wins: number;
+  certificates: number;
+  top_pct: number | null;
+  persona: { key: string; emoji: string; title: string; desc: string };
+}
+
+export interface YearShareInfo {
+  url: string;
+  path: string;
+  sent: boolean;
+  caption: string;
+  ref_link: string;
+}
+
 export interface ShareCardInfo {
   url: string;
   path: string;
@@ -1322,6 +1357,10 @@ export const api = {
     }),
   // K33.2: v=2 — savollar javobsiz; har javob serverda qulflanadi (runAnswer), ball shundan hisoblanadi
   getLessonV2: (id: string) => request<LessonV2Data>(`/api/v2/lessons/${id}?v=2`),
+  // K43 🎁 Mening 2026 yilim
+  year: () => request<YearReview>("/api/v2/year"),
+  yearShare: (send: boolean) =>
+    request<YearShareInfo>("/api/v2/year/share", { method: "POST", body: JSON.stringify({ send }) }),
   // K41 📰 Maqolalar
   articles: () => request<ArticleList>("/api/v2/articles"),
   article: (id: string) => request<Article>(`/api/v2/articles/${encodeURIComponent(id)}`),

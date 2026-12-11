@@ -40,6 +40,7 @@ interface HomeProps {
   onOpenBattle?: () => void;
   onOpenReference: () => void;
   onOpenArticles: () => void;
+  onOpenYear: () => void;
   onOpenVocab: () => void;
   /** K22.4 «Yangi so'zlarim» sahifasi */
   onOpenWords?: () => void;
@@ -81,6 +82,7 @@ export default function Home({
   onOpenBattle,
   onOpenReference,
   onOpenArticles,
+  onOpenYear,
   onOpenVocab,
   onOpenWords,
   onOpenDrill,
@@ -147,6 +149,21 @@ export default function Home({
             </div>
           </div>
           <span className="shrink-0 rounded-xl bg-white px-3 py-2 text-[12px] font-extrabold text-terracotta">Boshlash ›</span>
+        </button>
+      )}
+
+      {/* K43 🎁 «Mening 2026 yilim» — dekabr o'rtasidan yanvar oxirigacha (server ham shu oynani biladi) */}
+      {yearOpen() && (
+        <button
+          onClick={onOpenYear}
+          className="w-full flex items-center gap-3 rounded-3xl bg-gradient-to-r from-emerald-dark via-emerald-deep to-gold p-4 text-left text-white shadow-lg active:scale-[0.98] transition-transform"
+        >
+          <div className="w-12 h-12 shrink-0 rounded-2xl bg-white/20 flex items-center justify-center text-2xl">🎁</div>
+          <div className="min-w-0 flex-1">
+            <div className="text-[15px] font-extrabold leading-tight">Sizning 2026 yilingiz tayyor!</div>
+            <div className="text-[11px] text-white/85 font-semibold">Necha kun o'qidingiz, qancha so'z, eng qaysar so'z…</div>
+          </div>
+          <span className="shrink-0 rounded-xl bg-white px-3 py-2 text-[12px] font-extrabold text-emerald-deep">Ko'rish ›</span>
         </button>
       )}
 
@@ -545,4 +562,10 @@ function ModeCard({
       </div>
     </button>
   );
+}
+
+/** K43: yil yakuni banneri oynasi (Toshkent sanasi; services/year_review.py OPEN_FROM/OPEN_UNTIL bilan bir xil) */
+function yearOpen(now = new Date()): boolean {
+  const t = new Date(now.getTime() + 5 * 3600_000).toISOString().slice(0, 10);
+  return t >= "2026-12-11" && t <= "2027-01-31";
 }
